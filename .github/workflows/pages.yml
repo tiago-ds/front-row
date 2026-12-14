@@ -1,0 +1,47 @@
+name: Deploy app to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Require the API URL
+        # Without it the build would silently point at http://localhost:8787.
+        run: test -n "${{ vars.PUBLIC_API_BASE }}" || { echo "Set the PUBLIC_API_BASE repository variable"; exit 1; }
+      - name: Build app
+        run: npm run build -w app
+        env:
+          # Public URL of the deployed worker, set as a repository variable.
+          PUBLIC_API_BASE: ${{ vars.PUBLIC_API_BASE }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: app/build
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
