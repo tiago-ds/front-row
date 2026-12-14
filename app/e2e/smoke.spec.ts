@@ -1,0 +1,110 @@
+import { expect, test } from '@playwright/test';
+import { MARE_ALTA, MARE_ALTA_COVER_BAND, importDemoFan, watchErrors } from './helpers.ts';
+
+/**
+ * Smoke tests over every route with the mock worker's fixtures: key content renders and the
+ * console stays free of errors.
+ */
+
+test('home: search finds Maré Alta and opens its Tonight page', async ({ page }) => {
+	const errors = watchErrors(page);
+	await page.goto('/');
+	await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+	await page.getByRole('searchbox', { name: /search an artist/i }).fill('mare alta');
+	await page.getByRole('button', { name: /^search$/i }).click();
+	await expect(page).toHaveURL(/\?q=mare\+alta/);
+	await page.getByRole('link', { name: /^Maré Alta Brazilian/ }).click();
+	await expect(page).toHaveURL(new RegExp(`/artist/${MARE_ALTA}$`));
+	await expect(page.getByRole('heading', { level: 1, name: 'Maré Alta' })).toBeVisible();
+	expect(errors).toEqual([]);
+});
+
+test('artist Tonight renders every statistic', async ({ page }) => {
+	const errors = watchErrors(page);
+	await page.goto(`/artist/${MARE_ALTA}`);
+	await expect(page.getByText(/all 63 shows are loaded/i)).toBeVisible();
+	await expect(page.getByRole('heading', { level: 2, name: /farol tour/i })).toBeVisible();
+	for (const id of ['chances', 'likely', 'positions', 'variation', 'events', 'regional'])
+		await expect(page.locator(`section#${id} h2`)).toBeVisible();
+	await expect(page.locator('section#events')).toContainText('Maré Cheia');
+	await expect(page.locator('section#regional')).toContainText('Itapuã');
+	await expect(page.getByText(/couldn't|could not compute/i)).toHaveCount(0);
+	await expect(page.getByRole('link', { name: 'Artists' })).toHaveAttribute('aria-current', 'page');
+	expect(errors).toEqual([]);
+});
+
+test('artist History renders the catalog statistics', async ({ page }) => {
+	const errors = watchErrors(page);
+	await page.goto(`/artist/${MARE_ALTA}`);
+	await page.getByRole('link', { name: /^history$/i }).click();
+	await expect(page).toHaveURL(new RegExp(`/artist/${MARE_ALTA}/history$`));
+	await expect(page.getByRole('img', { name: /albums on stage/i })).toBeVisible();
+	await expect(page.getByText(/studio songs? (was|were) never played live/i)).toBeVisible();
+	await expect(page.getByText(/is the most played song/i)).toBeVisible();
+	await expect(page.getByText(/is the most played cover/i)).toBeVisible();
+	expect(errors).toEqual([]);
+});
+
+test('an unknown artist shows a not-found message', async ({ page }) => {
+	await page.goto('/artist/00000000-0000-4000-8000-000000000000');
+	await expect(page.getByText(/artist not found/i)).toBeVisible();
+});
+
+test('an artist without setlists (a 404 upstream) shows an empty state, not an error', async ({
+	page
+}) => {
+	const errors = watchErrors(page);
+	await page.goto(`/artist/${MARE_ALTA_COVER_BAND}`);
+	await expect(page.getByText(/no setlists yet/i)).toBeVisible();
+	await expect(page.getByText(/something went wrong/i)).toHaveCount(0);
+	// The browser logs the 404 response itself; nothing else may fail.
+	expect(errors.filter((e) => !/status of 404/.test(e))).toEqual([]);
+});
+
+test('I Was There: empty, import demo-fan, artist page and comparison', async ({ page }) => {
+	const errors = watchErrors(page);
+	await page.goto('/me');
+	await expect(page.getByText(/no shows yet/i)).toBeVisible();
+	await expect(page.getByRole('link', { name: 'I Was There' })).toHaveAttribute(
+		'aria-current',
+		'page'
+	);
+
+	await importDemoFan(page);
+	await expect(page.getByText('Shows', { exact: true }).first()).toBeVisible();
+	await expect(page.getByRole('heading', { name: /where and when/i })).toBeVisible();
+	await expect(page.getByRole('img', { name: /where you saw your shows/i })).toBeVisible();
+	await expect(page.getByRole('heading', { name: /first times/i })).toBeVisible();
+
+	await page
+		.getByRole('link', { name: /^Maré Alta/ })
+		.first()
+		.click();
+	await expect(page).toHaveURL(new RegExp(`/me/artist/${MARE_ALTA}$`));
+	await expect(page.getByText(/songs heard/i).first()).toBeVisible();
+	await expect(page.getByText(/all 63 shows are loaded/i)).toBeVisible();
+	await expect(page.locator('section[aria-labelledby="wishlist"] li').first()).toBeVisible();
+	await expect(page.locator('section[aria-labelledby="luck"] li').first()).toBeVisible();
+
+	await page.goto('/me/compare');
+	await page.getByLabel(/friend's setlist\.fm username/i).fill('friend-fan');
+	await page.getByRole('button', { name: /^compare$/i }).click();
+	await expect(page.getByRole('heading', { name: /you and friend-fan/i })).toBeVisible();
+	await expect(page.getByRole('heading', { name: /shows you both went to/i })).toBeVisible();
+	expect(errors).toEqual([]);
+});
+
+test('the language switch translates the interface and is remembered', async ({ page }) => {
+	const errors = watchErrors(page);
+	await page.goto(`/artist/${MARE_ALTA}`);
+	await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+	await page.getByRole('button', { name: /portugu/i }).click();
+	await expect(page.locator('html')).toHaveAttribute('lang', 'pt-br');
+	await expect(page.getByRole('link', { name: 'Eu Estava Lá' })).toBeVisible();
+	await expect(page.getByText(/todos os 63 shows estão carregados/i)).toBeVisible();
+	await page.reload();
+	await expect(page.getByRole('link', { name: 'Artistas' })).toBeVisible();
+	await page.getByRole('button', { name: /english/i }).click();
+	await expect(page.getByRole('link', { name: 'Artists' })).toBeVisible();
+	expect(errors).toEqual([]);
+});
