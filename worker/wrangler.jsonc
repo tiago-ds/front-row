@@ -1,0 +1,22 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "front-row-api",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-12-01",
+	"observability": { "enabled": true },
+	"kv_namespaces": [
+		{
+			// Built MusicBrainz catalogs (30 days). Create it with `npx wrangler kv namespace create CATALOG`
+			// and put the returned id here before the first deploy. Local dev and tests ignore the id.
+			"binding": "CATALOG",
+			"id": "00000000000000000000000000000000"
+		}
+	],
+	"vars": {
+		// Comma-separated list of origins allowed by CORS.
+		"ALLOWED_ORIGINS": "https://frontrow.tiago-campelo.dev,http://localhost:5173",
+		// "1" serves everything from fixtures/ (no network, no key). `npm run dev` sets it.
+		"MOCK_UPSTREAM": "0"
+	}
+	// Secret: SETLISTFM_API_KEY (`npx wrangler secret put SETLISTFM_API_KEY`, or worker/.dev.vars locally).
+}

@@ -1,0 +1,2 @@
+# Copy to .dev.vars (git-ignored) for `npm run dev -w worker`. Never commit a real key.
+SETLISTFM_API_KEY=
