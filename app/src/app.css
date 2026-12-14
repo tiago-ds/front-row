@@ -1,0 +1,59 @@
+/*
+ * The only custom CSS of the app: Tailwind, self-hosted fonts, theme tokens and base styles.
+ * Everything else is Tailwind utilities in components (see SPEC.md "Visual identity").
+ */
+@import 'tailwindcss';
+@import '@fontsource/rubik/800.css';
+@import '@fontsource-variable/inter';
+
+@theme {
+	/* Riso gig poster palette */
+	--color-paper: #f4f1ea;
+	--color-ink: #121212;
+	--color-pink: #ff3f9a;
+	--color-blue: #2546d0;
+	--color-muted: #4a4a4a;
+	--color-line: #e3dfd6;
+	--color-track: #f0ece3;
+
+	/* Rubik 800 for display (titles, big numbers, buttons, caps labels), Inter for the rest */
+	--font-display: 'Rubik', ui-sans-serif, system-ui, sans-serif;
+	--font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+
+	/* Hard offset poster shadows: `shadow-poster-blue`, `shadow-poster-pink` (and -sm) */
+	--shadow-poster-blue: 10px 10px 0 0 var(--color-blue);
+	--shadow-poster-pink: 10px 10px 0 0 var(--color-pink);
+	--shadow-poster-sm-blue: 5px 5px 0 0 var(--color-blue);
+	--shadow-poster-sm-pink: 5px 5px 0 0 var(--color-pink);
+	--shadow-poster-sm-ink: 4px 4px 0 0 var(--color-ink);
+}
+
+@layer base {
+	html {
+		background-color: var(--color-paper);
+		color: var(--color-ink);
+		font-family: var(--font-sans);
+		-webkit-font-smoothing: antialiased;
+	}
+
+	:focus-visible {
+		outline: 3px solid var(--color-blue);
+		outline-offset: 3px;
+	}
+
+	::selection {
+		background-color: var(--color-pink);
+		color: var(--color-ink);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		*::before,
+		*::after {
+			animation-duration: 0.01ms !important;
+			animation-iteration-count: 1 !important;
+			transition-duration: 0.01ms !important;
+			scroll-behavior: auto !important;
+		}
+	}
+}
