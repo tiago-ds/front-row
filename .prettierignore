@@ -1,0 +1,14 @@
+node_modules
+package-lock.json
+.svelte-kit
+build
+dist
+.wrangler
+app/src/lib/paraglide
+app/project.inlang/cache
+fixtures/setlistfm
+fixtures/musicbrainz
+worker/worker-configuration.d.ts
+fixtures/index.ts
+test-results
+playwright-report
