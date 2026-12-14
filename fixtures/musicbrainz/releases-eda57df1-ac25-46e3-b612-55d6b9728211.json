@@ -1,0 +1,124 @@
+{
+	"release-count": 1,
+	"release-offset": 0,
+	"releases": [
+		{
+			"id": "9b2a3352-2abf-4572-b1e2-1d12937afa31",
+			"title": "Céu Cinza",
+			"status": "Official",
+			"status-id": "a25c4596-9231-44e3-ad3e-b92bb4212f4e",
+			"date": "2022-05-13",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 7,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "bbdcd466-cd2f-4069-b84b-606d9bce2ed1",
+							"number": "1",
+							"position": 1,
+							"title": "Céu Cinza",
+							"length": 305000,
+							"recording": {
+								"id": "c713a62d-30a6-4e64-b985-902e054ac05a",
+								"title": "Céu Cinza",
+								"length": 223000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "c6bee28f-18c8-42e6-aff4-47da817ec3eb",
+							"number": "2",
+							"position": 2,
+							"title": "Lareira",
+							"length": 204000,
+							"recording": {
+								"id": "d94df350-157b-4962-9143-ef1299f4000d",
+								"title": "Lareira",
+								"length": 190000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "9e6ed1ec-d608-4ab3-9d65-208869482d0c",
+							"number": "3",
+							"position": 3,
+							"title": "Vapor",
+							"length": 217000,
+							"recording": {
+								"id": "df86add3-cbc5-4863-8714-fc761f909652",
+								"title": "Vapor",
+								"length": 245000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "8b2b49d5-5061-456b-bb3f-ee7f01942c85",
+							"number": "4",
+							"position": 4,
+							"title": "Trem Fantasma",
+							"length": 298000,
+							"recording": {
+								"id": "c4ae5e7c-3e98-4378-b0a3-b4e5d70da55c",
+								"title": "Trem Fantasma",
+								"length": 224000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "a54969f9-d349-432e-b809-76fcfbfae59c",
+							"number": "5",
+							"position": 5,
+							"title": "Neblina",
+							"length": 156000,
+							"recording": {
+								"id": "69a605d7-7c84-40da-8e13-6064bbaaf576",
+								"title": "Neblina",
+								"length": 220000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "d5a87c9f-ec74-4456-9939-8e6a84ad613c",
+							"number": "6",
+							"position": 6,
+							"title": "Cerração",
+							"length": 162000,
+							"recording": {
+								"id": "f2b8ce04-75a4-43b3-81ca-2ded6819f2a1",
+								"title": "Cerração",
+								"length": 268000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "23e98fbe-348f-46bb-bd91-e8febe3e9974",
+							"number": "7",
+							"position": 7,
+							"title": "Barulho Branco",
+							"length": 292000,
+							"recording": {
+								"id": "966d1172-b682-4e91-b993-d8f08ccd8315",
+								"title": "Barulho Branco",
+								"length": 215000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

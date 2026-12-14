@@ -1,0 +1,96 @@
+{
+	"release-count": 1,
+	"release-offset": 0,
+	"releases": [
+		{
+			"id": "9d777520-9f24-4433-96a3-ed3997b57d37",
+			"title": "Grandes Marés",
+			"status": "Official",
+			"status-id": "eb82f18e-c8dd-4383-9a9c-56e5022cc1d0",
+			"date": "2023-05-05",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 5,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "e2acfff2-e4c2-4986-9abc-341360c0bb5b",
+							"number": "1",
+							"position": 1,
+							"title": "Ressaca",
+							"length": 315000,
+							"recording": {
+								"id": "e9203c6c-e20c-4610-85ed-bda7daaab725",
+								"title": "Ressaca",
+								"length": 233000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "6264af44-7cd8-40b1-ae4b-1afeae77613d",
+							"number": "2",
+							"position": 2,
+							"title": "Água Viva",
+							"length": 159000,
+							"recording": {
+								"id": "58195c74-00a6-4b44-8410-79b243cf714d",
+								"title": "Água Viva",
+								"length": 236000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "2a7bea2d-5d9d-4b6d-a283-91e082797f1e",
+							"number": "3",
+							"position": 3,
+							"title": "Neon",
+							"length": 206000,
+							"recording": {
+								"id": "ba46ab97-2ee6-4683-a34f-2d71b3d52d2e",
+								"title": "Neon",
+								"length": 176000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "e64142d6-bdfc-4739-8d7d-016bf80708c0",
+							"number": "4",
+							"position": 4,
+							"title": "Corais",
+							"length": 189000,
+							"recording": {
+								"id": "2a25b37f-be8c-4b4c-a7b9-0705d3857f83",
+								"title": "Corais",
+								"length": 225000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "0cfae2ea-82b5-4efa-868e-0f8c0df3c406",
+							"number": "5",
+							"position": 5,
+							"title": "Inédita de Coletânea",
+							"length": 273000,
+							"recording": {
+								"id": "d8420a3a-9f2c-4a07-83e5-cb88bbe391c0",
+								"title": "Inédita de Coletânea",
+								"length": 299000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

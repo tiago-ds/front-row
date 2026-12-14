@@ -1,0 +1,1201 @@
+{
+	"type": "setlists",
+	"itemsPerPage": 20,
+	"page": 1,
+	"total": 14,
+	"setlist": [
+		{
+			"id": "4026c952",
+			"versionId": "f5625446",
+			"eventDate": "17-04-2026",
+			"lastUpdated": "2026-04-27T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "88350b02",
+				"name": "Circo Voador",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/circo-voador-rio-de-janeiro-brazil-88350b02.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Garoa",
+								"info": "snippet"
+							},
+							{
+								"name": "Geada",
+								"info": "acoustic"
+							},
+							{
+								"name": "Céu Cinza"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Ressaca",
+								"cover": {
+									"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+									"name": "Maré Alta",
+									"sortName": "Maré Alta",
+									"disambiguation": "Brazilian indie band from Niterói",
+									"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+								}
+							},
+							{
+								"name": "Trem Fantasma"
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Neblina"
+							},
+							{
+								"name": "Cerração"
+							},
+							{
+								"name": "Vapor"
+							},
+							{
+								"name": "Barulho Branco"
+							},
+							{
+								"name": "Lareira"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2026/circo-voador-rio-de-janeiro-brazil-4026c952.html"
+		},
+		{
+			"id": "ef973677",
+			"versionId": "9cde891e",
+			"eventDate": "20-06-2025",
+			"lastUpdated": "2025-07-06T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "5cebdb93",
+				"name": "Audio",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/audio-sao-paulo-brazil-5cebdb93.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Céu Cinza"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Neblina",
+								"info": "acoustic"
+							},
+							{
+								"name": "Ressaca",
+								"cover": {
+									"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+									"name": "Maré Alta",
+									"sortName": "Maré Alta",
+									"disambiguation": "Brazilian indie band from Niterói",
+									"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+								}
+							},
+							{
+								"name": "Trem Fantasma"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Cerração"
+							},
+							{
+								"name": "Vapor"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2025/audio-sao-paulo-brazil-ef973677.html"
+		},
+		{
+			"id": "2458ba32",
+			"versionId": "a3f1bdbc",
+			"eventDate": "12-07-2024",
+			"lastUpdated": "2024-07-30T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "04a2cc40",
+				"name": "Ópera de Arame",
+				"city": {
+					"id": "3464975",
+					"name": "Curitiba",
+					"state": "Paraná",
+					"stateCode": "18",
+					"coords": {
+						"lat": -25.4278,
+						"long": -49.2731
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/opera-de-arame-curitiba-brazil-04a2cc40.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Céu Cinza"
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Neblina"
+							},
+							{
+								"name": "Trem Fantasma"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Cerração"
+							},
+							{
+								"name": "Vapor"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2024/opera-de-arame-curitiba-brazil-2458ba32.html"
+		},
+		{
+			"id": "3b3f2316",
+			"versionId": "477c3791",
+			"eventDate": "10-03-2023",
+			"lastUpdated": "2023-03-19T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "eb5317dd",
+				"name": "Sesc Palladium",
+				"city": {
+					"id": "3470127",
+					"name": "Belo Horizonte",
+					"state": "Minas Gerais",
+					"stateCode": "15",
+					"coords": {
+						"lat": -19.9208,
+						"long": -43.9378
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/sesc-palladium-belo-horizonte-brazil-eb5317dd.html"
+			},
+			"tour": {
+				"name": "Céu Cinza Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Céu Cinza"
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Trem Fantasma"
+							},
+							{
+								"name": "Cerração"
+							},
+							{
+								"name": "Vapor"
+							},
+							{
+								"name": "Lareira"
+							},
+							{
+								"name": "Barulho Branco"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2023/sesc-palladium-belo-horizonte-brazil-3b3f2316.html"
+		},
+		{
+			"id": "350fca40",
+			"versionId": "c8eb1391",
+			"eventDate": "19-08-2022",
+			"lastUpdated": "2022-08-31T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "75a861a9",
+				"name": "Opinião",
+				"city": {
+					"id": "3452925",
+					"name": "Porto Alegre",
+					"state": "Rio Grande do Sul",
+					"stateCode": "23",
+					"coords": {
+						"lat": -30.0331,
+						"long": -51.23
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/opiniao-porto-alegre-brazil-75a861a9.html"
+			},
+			"tour": {
+				"name": "Céu Cinza Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Céu Cinza"
+							},
+							{
+								"name": "Neblina"
+							},
+							{
+								"name": "Trem Fantasma"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Vapor"
+							},
+							{
+								"name": "Lareira"
+							},
+							{
+								"name": "Barulho Branco"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2022/opiniao-porto-alegre-brazil-350fca40.html"
+		},
+		{
+			"id": "8b2680b9",
+			"versionId": "2d67b65f",
+			"eventDate": "05-08-2022",
+			"lastUpdated": "2022-08-25T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "491d9724",
+				"name": "John Bull Pub",
+				"city": {
+					"id": "3463237",
+					"name": "Florianópolis",
+					"state": "Santa Catarina",
+					"stateCode": "26",
+					"coords": {
+						"lat": -27.5967,
+						"long": -48.5492
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/john-bull-pub-florianopolis-brazil-491d9724.html"
+			},
+			"tour": {
+				"name": "Céu Cinza Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Céu Cinza"
+							},
+							{
+								"name": "Trem Fantasma"
+							},
+							{
+								"name": "Neblina",
+								"info": "acoustic"
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Garoa",
+								"info": "acoustic"
+							},
+							{
+								"name": "Cerração"
+							},
+							{
+								"name": "Lareira"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2022/john-bull-pub-florianopolis-brazil-8b2680b9.html"
+		},
+		{
+			"id": "2749fa00",
+			"versionId": "82b3e52a",
+			"eventDate": "08-07-2022",
+			"lastUpdated": "2022-07-09T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "88350b02",
+				"name": "Circo Voador",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/circo-voador-rio-de-janeiro-brazil-88350b02.html"
+			},
+			"tour": {
+				"name": "Céu Cinza Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Céu Cinza"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Neblina"
+							},
+							{
+								"name": "Trem Fantasma"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Vapor"
+							},
+							{
+								"name": "Cerração"
+							},
+							{
+								"name": "Barulho Branco"
+							},
+							{
+								"name": "Lareira"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2022/circo-voador-rio-de-janeiro-brazil-2749fa00.html"
+		},
+		{
+			"id": "91189a2d",
+			"versionId": "97490569",
+			"eventDate": "24-06-2022",
+			"lastUpdated": "2022-07-10T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "5cebdb93",
+				"name": "Audio",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/audio-sao-paulo-brazil-5cebdb93.html"
+			},
+			"tour": {
+				"name": "Céu Cinza Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Céu Cinza"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Neblina"
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Trem Fantasma"
+							},
+							{
+								"name": "Cerração"
+							},
+							{
+								"name": "Vapor"
+							},
+							{
+								"name": "Lareira"
+							},
+							{
+								"name": "Barulho Branco"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2022/audio-sao-paulo-brazil-91189a2d.html"
+		},
+		{
+			"id": "507ce531",
+			"versionId": "933481f3",
+			"eventDate": "10-06-2022",
+			"lastUpdated": "2022-06-16T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "04a2cc40",
+				"name": "Ópera de Arame",
+				"city": {
+					"id": "3464975",
+					"name": "Curitiba",
+					"state": "Paraná",
+					"stateCode": "18",
+					"coords": {
+						"lat": -25.4278,
+						"long": -49.2731
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/opera-de-arame-curitiba-brazil-04a2cc40.html"
+			},
+			"tour": {
+				"name": "Céu Cinza Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Céu Cinza"
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Neblina"
+							},
+							{
+								"name": "Trem Fantasma"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Cerração"
+							},
+							{
+								"name": "Lareira"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2022/opera-de-arame-curitiba-brazil-507ce531.html"
+		},
+		{
+			"id": "5eea092d",
+			"versionId": "3c085e43",
+			"eventDate": "04-12-2021",
+			"lastUpdated": "2021-12-06T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "52ad2576",
+				"name": "Tork n’ Roll",
+				"city": {
+					"id": "3464975",
+					"name": "Curitiba",
+					"state": "Paraná",
+					"stateCode": "18",
+					"coords": {
+						"lat": -25.4278,
+						"long": -49.2731
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/tork-n-roll-curitiba-brazil-52ad2576.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Ressaca",
+								"cover": {
+									"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+									"name": "Maré Alta",
+									"sortName": "Maré Alta",
+									"disambiguation": "Brazilian indie band from Niterói",
+									"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+								}
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2021/tork-n-roll-curitiba-brazil-5eea092d.html"
+		},
+		{
+			"id": "12ef0295",
+			"versionId": "32353a64",
+			"eventDate": "13-09-2019",
+			"lastUpdated": "2019-09-28T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "75a861a9",
+				"name": "Opinião",
+				"city": {
+					"id": "3452925",
+					"name": "Porto Alegre",
+					"state": "Rio Grande do Sul",
+					"stateCode": "23",
+					"coords": {
+						"lat": -30.0331,
+						"long": -51.23
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/opiniao-porto-alegre-brazil-75a861a9.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Ressaca",
+								"cover": {
+									"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+									"name": "Maré Alta",
+									"sortName": "Maré Alta",
+									"disambiguation": "Brazilian indie band from Niterói",
+									"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+								}
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2019/opiniao-porto-alegre-brazil-12ef0295.html"
+		},
+		{
+			"id": "bfbd250f",
+			"versionId": "d6cd504d",
+			"eventDate": "29-03-2019",
+			"lastUpdated": "2019-04-09T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "222fb64f",
+				"name": "Cine Joia",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/cine-joia-sao-paulo-brazil-222fb64f.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Ressaca",
+								"cover": {
+									"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+									"name": "Maré Alta",
+									"sortName": "Maré Alta",
+									"disambiguation": "Brazilian indie band from Niterói",
+									"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+								}
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro",
+								"info": "acoustic"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"info": "Opening for Maré Alta",
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2019/cine-joia-sao-paulo-brazil-bfbd250f.html"
+		},
+		{
+			"id": "9718e88f",
+			"versionId": "2c2620e3",
+			"eventDate": "22-06-2018",
+			"lastUpdated": "2018-07-09T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "222fb64f",
+				"name": "Cine Joia",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/cine-joia-sao-paulo-brazil-222fb64f.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Ressaca",
+								"cover": {
+									"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+									"name": "Maré Alta",
+									"sortName": "Maré Alta",
+									"disambiguation": "Brazilian indie band from Niterói",
+									"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+								}
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2018/cine-joia-sao-paulo-brazil-9718e88f.html"
+		},
+		{
+			"id": "6f2f200a",
+			"versionId": "b98f98d8",
+			"eventDate": "10-02-2018",
+			"lastUpdated": "2018-02-13T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "04a2cc40",
+				"name": "Ópera de Arame",
+				"city": {
+					"id": "3464975",
+					"name": "Curitiba",
+					"state": "Paraná",
+					"stateCode": "18",
+					"coords": {
+						"lat": -25.4278,
+						"long": -49.2731
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/opera-de-arame-curitiba-brazil-04a2cc40.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Ressaca",
+								"cover": {
+									"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+									"name": "Maré Alta",
+									"sortName": "Maré Alta",
+									"disambiguation": "Brazilian indie band from Niterói",
+									"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+								}
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Rua XV",
+								"info": "snippet"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Fumaça",
+								"info": "snippet"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2018/opera-de-arame-curitiba-brazil-6f2f200a.html"
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+	"type": "artists",
+	"itemsPerPage": 30,
+	"page": 1,
+	"total": 2,
+	"artist": [
+		{
+			"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+			"name": "Maré Alta",
+			"sortName": "Maré Alta",
+			"disambiguation": "Brazilian indie band from Niterói",
+			"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+		},
+		{
+			"mbid": "0e9d8c7b-6a5f-4e3d-9c1b-0a9f8e7d6c5b",
+			"name": "Maré Alta Cover Band",
+			"sortName": "Maré Alta Cover Band",
+			"disambiguation": "tribute band",
+			"url": "https://www.setlist.fm/setlists/mare-alta-cover-band-0e9d8c7b.html"
+		}
+	]
+}

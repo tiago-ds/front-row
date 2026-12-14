@@ -1,0 +1,15 @@
+{
+	"type": "artists",
+	"itemsPerPage": 30,
+	"page": 1,
+	"total": 1,
+	"artist": [
+		{
+			"mbid": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+			"name": "Os Ventiladores",
+			"sortName": "Ventiladores, Os",
+			"disambiguation": "",
+			"url": "https://www.setlist.fm/setlists/os-ventiladores-a1b2c3d4.html"
+		}
+	]
+}

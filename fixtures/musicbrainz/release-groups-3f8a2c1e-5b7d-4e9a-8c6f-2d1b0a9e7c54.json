@@ -1,0 +1,98 @@
+{
+	"release-group-count": 8,
+	"release-group-offset": 0,
+	"release-groups": [
+		{
+			"id": "a37c7eda-48aa-4470-aa3c-3054bf4cbbd7",
+			"title": "Primeira Onda",
+			"primary-type": "EP",
+			"primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+			"secondary-types": [],
+			"secondary-type-ids": [],
+			"first-release-date": "2015-06-12",
+			"disambiguation": ""
+		},
+		{
+			"id": "dc43fe54-47ac-47f9-9a37-eecf3c1450e7",
+			"title": "Água Viva",
+			"primary-type": "Album",
+			"primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+			"secondary-types": [],
+			"secondary-type-ids": [],
+			"first-release-date": "2016-04-08",
+			"disambiguation": ""
+		},
+		{
+			"id": "d7f0e9e9-1e8d-4e04-bdda-1a35ebe52c14",
+			"title": "Cidade Submersa",
+			"primary-type": "Album",
+			"primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+			"secondary-types": [],
+			"secondary-type-ids": [],
+			"first-release-date": "2018-03-23",
+			"disambiguation": ""
+		},
+		{
+			"id": "491ab8eb-e78e-411f-b221-53b01a704b8a",
+			"title": "Corais",
+			"primary-type": "Album",
+			"primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+			"secondary-types": [],
+			"secondary-type-ids": [],
+			"first-release-date": "2021-08-20",
+			"disambiguation": ""
+		},
+		{
+			"id": "0c731357-ee1d-4c36-adc3-20e63e90e41b",
+			"title": "Farol",
+			"primary-type": "Album",
+			"primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+			"secondary-types": [],
+			"secondary-type-ids": [],
+			"first-release-date": "2024-03-15",
+			"disambiguation": ""
+		},
+		{
+			"id": "9e80d0bd-91cc-453f-a728-8e39ba4130a5",
+			"title": "Ao Vivo no Circo Voador",
+			"primary-type": "Album",
+			"primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+			"secondary-types": [
+				"Live"
+			],
+			"secondary-type-ids": [
+				"1a1035e1-6d27-4128-8e84-b0b7fb7a6142"
+			],
+			"first-release-date": "2019-11-29",
+			"disambiguation": ""
+		},
+		{
+			"id": "e39abd23-97c2-4847-9a62-1077e94f1e20",
+			"title": "Grandes Marés",
+			"primary-type": "Album",
+			"primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+			"secondary-types": [
+				"Compilation"
+			],
+			"secondary-type-ids": [
+				"51015d71-4cb1-4199-b375-cd1eb359b729"
+			],
+			"first-release-date": "2023-05-05",
+			"disambiguation": ""
+		},
+		{
+			"id": "add378d5-770f-4536-ab6e-3667b5d728e8",
+			"title": "Corais (Remixes)",
+			"primary-type": "EP",
+			"primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+			"secondary-types": [
+				"Remix"
+			],
+			"secondary-type-ids": [
+				"d1f91de1-47f2-4086-8c29-32deffc69765"
+			],
+			"first-release-date": "2022-02-11",
+			"disambiguation": ""
+		}
+	]
+}

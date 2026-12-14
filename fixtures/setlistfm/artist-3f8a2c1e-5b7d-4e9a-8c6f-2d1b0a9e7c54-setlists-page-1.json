@@ -1,0 +1,2328 @@
+{
+	"type": "setlists",
+	"itemsPerPage": 20,
+	"page": 1,
+	"total": 63,
+	"setlist": [
+		{
+			"id": "a282ba68",
+			"versionId": "041c508c",
+			"eventDate": "12-12-2026",
+			"lastUpdated": "2026-12-17T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "c25652d0",
+				"name": "Fundição Progresso",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/fundicao-progresso-rio-de-janeiro-brazil-c25652d0.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": []
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2026/fundicao-progresso-rio-de-janeiro-brazil-a282ba68.html"
+		},
+		{
+			"id": "5a629303",
+			"versionId": "1e4910d1",
+			"eventDate": "27-11-2026",
+			"lastUpdated": "2026-12-09T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "222fb64f",
+				"name": "Cine Joia",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/cine-joia-sao-paulo-brazil-222fb64f.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Maré Cheia"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca",
+								"info": "snippet"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2026/cine-joia-sao-paulo-brazil-5a629303.html"
+		},
+		{
+			"id": "62bd8deb",
+			"versionId": "48e9dbb2",
+			"eventDate": "06-11-2026",
+			"lastUpdated": "2026-11-21T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "88350b02",
+				"name": "Circo Voador",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/circo-voador-rio-de-janeiro-brazil-88350b02.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Maré Cheia"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2026/circo-voador-rio-de-janeiro-brazil-62bd8deb.html"
+		},
+		{
+			"id": "12772dd9",
+			"versionId": "6162f807",
+			"eventDate": "09-10-2026",
+			"lastUpdated": "2026-10-25T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "b8084e5b",
+				"name": "Baile Perfumado",
+				"city": {
+					"id": "3390760",
+					"name": "Recife",
+					"state": "Pernambuco",
+					"stateCode": "30",
+					"coords": {
+						"lat": -8.0539,
+						"long": -34.8811
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/baile-perfumado-recife-brazil-b8084e5b.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Maré Cheia"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Fumaça",
+								"cover": {
+									"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+									"name": "Neblina Norte",
+									"sortName": "Neblina Norte",
+									"disambiguation": "Brazilian indie rock band from Curitiba",
+									"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+								}
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2026/baile-perfumado-recife-brazil-12772dd9.html"
+		},
+		{
+			"id": "83c82e8e",
+			"versionId": "fe7b2c4b",
+			"eventDate": "11-09-2026",
+			"lastUpdated": "2026-09-23T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "d5a405c0",
+				"name": "Concha Acústica do TCA",
+				"city": {
+					"id": "3450554",
+					"name": "Salvador",
+					"state": "Bahia",
+					"stateCode": "05",
+					"coords": {
+						"lat": -12.9711,
+						"long": -38.5108
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/concha-acustica-do-tca-salvador-brazil-d5a405c0.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Holofote",
+								"info": "acoustic"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Velas",
+								"info": "acoustic"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim",
+								"info": "acoustic"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2026/concha-acustica-do-tca-salvador-brazil-83c82e8e.html"
+		},
+		{
+			"id": "0f7fe66e",
+			"versionId": "79ee7639",
+			"eventDate": "14-08-2026",
+			"lastUpdated": "2026-08-27T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "75a861a9",
+				"name": "Opinião",
+				"city": {
+					"id": "3452925",
+					"name": "Porto Alegre",
+					"state": "Rio Grande do Sul",
+					"stateCode": "23",
+					"coords": {
+						"lat": -30.0331,
+						"long": -51.23
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/opiniao-porto-alegre-brazil-75a861a9.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca",
+								"info": "snippet"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2026/opiniao-porto-alegre-brazil-0f7fe66e.html"
+		},
+		{
+			"id": "7af3c740",
+			"versionId": "db173bf5",
+			"eventDate": "08-05-2026",
+			"lastUpdated": "2026-05-28T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "eb5317dd",
+				"name": "Sesc Palladium",
+				"city": {
+					"id": "3470127",
+					"name": "Belo Horizonte",
+					"state": "Minas Gerais",
+					"stateCode": "15",
+					"coords": {
+						"lat": -19.9208,
+						"long": -43.9378
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/sesc-palladium-belo-horizonte-brazil-eb5317dd.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol",
+								"info": "acoustic"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Volta pra Casa",
+								"info": "acoustic"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Eclipse"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Água Viva",
+								"info": "acoustic"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Fumaça",
+								"cover": {
+									"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+									"name": "Neblina Norte",
+									"sortName": "Neblina Norte",
+									"disambiguation": "Brazilian indie rock band from Curitiba",
+									"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+								}
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim",
+								"info": "acoustic"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2026/sesc-palladium-belo-horizonte-brazil-7af3c740.html"
+		},
+		{
+			"id": "46926949",
+			"versionId": "1005fc07",
+			"eventDate": "20-03-2026",
+			"lastUpdated": "2026-03-24T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "5cebdb93",
+				"name": "Audio",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/audio-sao-paulo-brazil-5cebdb93.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Navegante",
+								"info": "snippet"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Âncora",
+								"info": "with Neblina Norte",
+								"with": {
+									"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+									"name": "Neblina Norte",
+									"sortName": "Neblina Norte",
+									"disambiguation": "Brazilian indie rock band from Curitiba",
+									"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+								}
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2026/audio-sao-paulo-brazil-46926949.html"
+		},
+		{
+			"id": "bd03c5b3",
+			"versionId": "a094e603",
+			"eventDate": "10-10-2025",
+			"lastUpdated": "2025-10-15T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "52ad2576",
+				"name": "Tork n’ Roll",
+				"city": {
+					"id": "3464975",
+					"name": "Curitiba",
+					"state": "Paraná",
+					"stateCode": "18",
+					"coords": {
+						"lat": -25.4278,
+						"long": -49.2731
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/tork-n-roll-curitiba-brazil-52ad2576.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Eclipse",
+								"info": "acoustic"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2025/tork-n-roll-curitiba-brazil-bd03c5b3.html"
+		},
+		{
+			"id": "84f764e5",
+			"versionId": "30766fca",
+			"eventDate": "15-08-2025",
+			"lastUpdated": "2025-08-28T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "491d9724",
+				"name": "John Bull Pub",
+				"city": {
+					"id": "3463237",
+					"name": "Florianópolis",
+					"state": "Santa Catarina",
+					"stateCode": "26",
+					"coords": {
+						"lat": -27.5967,
+						"long": -48.5492
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/john-bull-pub-florianopolis-brazil-491d9724.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2025/john-bull-pub-florianopolis-brazil-84f764e5.html"
+		},
+		{
+			"id": "25a7ebd0",
+			"versionId": "d7c7118b",
+			"eventDate": "23-05-2025",
+			"lastUpdated": "2025-05-26T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "c25652d0",
+				"name": "Fundição Progresso",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/fundicao-progresso-rio-de-janeiro-brazil-c25652d0.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Corais",
+								"info": "acoustic"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Fumaça",
+								"cover": {
+									"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+									"name": "Neblina Norte",
+									"sortName": "Neblina Norte",
+									"disambiguation": "Brazilian indie rock band from Curitiba",
+									"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+								}
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca",
+								"info": "acoustic"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					},
+					{
+						"encore": 2,
+						"song": [
+							{
+								"name": "Lua de Março",
+								"info": "by request"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2025/fundicao-progresso-rio-de-janeiro-brazil-25a7ebd0.html"
+		},
+		{
+			"id": "bf1a1514",
+			"versionId": "e50a2d16",
+			"eventDate": "05-04-2025",
+			"lastUpdated": "2025-04-23T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "f328a117",
+				"name": "Hard Club",
+				"city": {
+					"id": "2735943",
+					"name": "Porto",
+					"state": "Porto",
+					"stateCode": "17",
+					"coords": {
+						"lat": 41.1496,
+						"long": -8.611
+					},
+					"country": {
+						"code": "PT",
+						"name": "Portugal"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/hard-club-porto-portugal-f328a117.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Âncora",
+								"info": "acoustic"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Sinaleiro",
+								"info": "acoustic"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Canção do Cais"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2025/hard-club-porto-portugal-bf1a1514.html"
+		},
+		{
+			"id": "4b3afb55",
+			"versionId": "d5e055fd",
+			"eventDate": "04-04-2025",
+			"lastUpdated": "2025-04-11T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "d7557c40",
+				"name": "Coliseu dos Recreios",
+				"city": {
+					"id": "2267057",
+					"name": "Lisbon",
+					"state": "Lisbon",
+					"stateCode": "14",
+					"coords": {
+						"lat": 38.7167,
+						"long": -9.1333
+					},
+					"country": {
+						"code": "PT",
+						"name": "Portugal"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/coliseu-dos-recreios-lisbon-portugal-d7557c40.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Fumaça",
+								"cover": {
+									"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+									"name": "Neblina Norte",
+									"sortName": "Neblina Norte",
+									"disambiguation": "Brazilian indie rock band from Curitiba",
+									"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+								}
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Canção do Cais"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2025/coliseu-dos-recreios-lisbon-portugal-4b3afb55.html"
+		},
+		{
+			"id": "2054acab",
+			"versionId": "6d679367",
+			"eventDate": "14-03-2025",
+			"lastUpdated": "2025-03-24T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "222fb64f",
+				"name": "Cine Joia",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/cine-joia-sao-paulo-brazil-222fb64f.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol",
+								"info": "snippet"
+							},
+							{
+								"name": "Navegante",
+								"info": "acoustic"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Água Viva",
+								"info": "acoustic"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2025/cine-joia-sao-paulo-brazil-2054acab.html"
+		},
+		{
+			"id": "8dba23bd",
+			"versionId": "7a66eb8a",
+			"eventDate": "15-11-2024",
+			"lastUpdated": "2024-11-29T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "5a8d32cf",
+				"name": "Niceto Club",
+				"city": {
+					"id": "3435910",
+					"name": "Buenos Aires",
+					"state": "Buenos Aires F.D.",
+					"stateCode": "07",
+					"coords": {
+						"lat": -34.6132,
+						"long": -58.3772
+					},
+					"country": {
+						"code": "AR",
+						"name": "Argentina"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/niceto-club-buenos-aires-argentina-5a8d32cf.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Avenida Atlântica",
+								"info": "acoustic"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Respira",
+								"info": "acoustic"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Eclipse"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Fumaça",
+								"cover": {
+									"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+									"name": "Neblina Norte",
+									"sortName": "Neblina Norte",
+									"disambiguation": "Brazilian indie rock band from Curitiba",
+									"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+								}
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2024/niceto-club-buenos-aires-argentina-8dba23bd.html"
+		},
+		{
+			"id": "2708da1c",
+			"versionId": "e671c52b",
+			"eventDate": "08-11-2024",
+			"lastUpdated": "2024-11-21T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "f4cadc3e",
+				"name": "Foro Indie Rocks!",
+				"city": {
+					"id": "3530597",
+					"name": "Mexico City",
+					"state": "Mexico City",
+					"stateCode": "09",
+					"coords": {
+						"lat": 19.4285,
+						"long": -99.1277
+					},
+					"country": {
+						"code": "MX",
+						"name": "Mexico"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/foro-indie-rocks-mexico-city-mexico-f4cadc3e.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca",
+								"info": "acoustic"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2024/foro-indie-rocks-mexico-city-mexico-2708da1c.html"
+		},
+		{
+			"id": "e2df9116",
+			"versionId": "8b968d49",
+			"eventDate": "20-09-2024",
+			"lastUpdated": "2024-09-29T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "ec5febce",
+				"name": "Toinha Brasil Show",
+				"city": {
+					"id": "3469058",
+					"name": "Brasília",
+					"state": "Federal District",
+					"stateCode": "07",
+					"coords": {
+						"lat": -15.7797,
+						"long": -47.9297
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/toinha-brasil-show-brasilia-brazil-ec5febce.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2024/toinha-brasil-show-brasilia-brazil-e2df9116.html"
+		},
+		{
+			"id": "526a62bb",
+			"versionId": "fcfdfd17",
+			"eventDate": "23-08-2024",
+			"lastUpdated": "2024-08-25T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "05dd1e45",
+				"name": "Theatro José de Alencar",
+				"city": {
+					"id": "3399415",
+					"name": "Fortaleza",
+					"state": "Ceará",
+					"stateCode": "06",
+					"coords": {
+						"lat": -3.7172,
+						"long": -38.5431
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/theatro-jose-de-alencar-fortaleza-brazil-05dd1e45.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Avenida Atlântica",
+								"info": "acoustic"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Luz Baixa",
+								"info": "snippet"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Fumaça",
+								"cover": {
+									"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+									"name": "Neblina Norte",
+									"sortName": "Neblina Norte",
+									"disambiguation": "Brazilian indie rock band from Curitiba",
+									"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+								},
+								"info": "snippet"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2024/theatro-jose-de-alencar-fortaleza-brazil-526a62bb.html"
+		},
+		{
+			"id": "be414ff6",
+			"versionId": "1e8417e6",
+			"eventDate": "14-06-2024",
+			"lastUpdated": "2024-06-17T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "b8084e5b",
+				"name": "Baile Perfumado",
+				"city": {
+					"id": "3390760",
+					"name": "Recife",
+					"state": "Pernambuco",
+					"stateCode": "30",
+					"coords": {
+						"lat": -8.0539,
+						"long": -34.8811
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/baile-perfumado-recife-brazil-b8084e5b.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Eclipse"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Luz Baixa",
+								"info": "acoustic"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2024/baile-perfumado-recife-brazil-be414ff6.html"
+		},
+		{
+			"id": "98912357",
+			"versionId": "f477f1f2",
+			"eventDate": "07-06-2024",
+			"lastUpdated": "2024-06-12T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "d5a405c0",
+				"name": "Concha Acústica do TCA",
+				"city": {
+					"id": "3450554",
+					"name": "Salvador",
+					"state": "Bahia",
+					"stateCode": "05",
+					"coords": {
+						"lat": -12.9711,
+						"long": -38.5108
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/concha-acustica-do-tca-salvador-brazil-d5a405c0.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Fumaça",
+								"cover": {
+									"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+									"name": "Neblina Norte",
+									"sortName": "Neblina Norte",
+									"disambiguation": "Brazilian indie rock band from Curitiba",
+									"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+								}
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2024/concha-acustica-do-tca-salvador-brazil-98912357.html"
+		}
+	]
+}

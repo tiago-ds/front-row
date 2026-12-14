@@ -1,0 +1,180 @@
+{
+	"release-count": 1,
+	"release-offset": 0,
+	"releases": [
+		{
+			"id": "065f213e-27bc-4140-80ee-f9e0e8d0a76b",
+			"title": "Corais",
+			"status": "Official",
+			"status-id": "620a5a8f-4680-421d-9478-c4fc5b5211de",
+			"date": "2021-08-20",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 11,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "5d27ec0d-d620-4e8a-b29e-ea23ce4b6997",
+							"number": "1",
+							"position": 1,
+							"title": "Corais",
+							"length": 174000,
+							"recording": {
+								"id": "de51e969-ea24-40ea-937b-ca924dcb9132",
+								"title": "Corais",
+								"length": 197000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "d328e0b0-554a-4aff-8688-3bcf1e326f69",
+							"number": "2",
+							"position": 2,
+							"title": "Anêmona",
+							"length": 233000,
+							"recording": {
+								"id": "f2f96e20-6e42-4ed8-8518-0f4d84dc0a8b",
+								"title": "Anêmona",
+								"length": 171000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "29624bcb-1a34-4f6e-9235-ff04140b3764",
+							"number": "3",
+							"position": 3,
+							"title": "Respira",
+							"length": 318000,
+							"recording": {
+								"id": "3bd16968-0835-4cf1-bf5b-b9a35dbfe5e2",
+								"title": "Respira",
+								"length": 284000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "8ffed06e-cbdc-46fc-9037-e7f09db63fea",
+							"number": "4",
+							"position": 4,
+							"title": "Profundo",
+							"length": 244000,
+							"recording": {
+								"id": "a5d3572f-9819-41dd-85db-aa3ba58047fb",
+								"title": "Profundo",
+								"length": 181000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "1b4c9bb1-3b70-4005-986b-4935bc4b18d2",
+							"number": "5",
+							"position": 5,
+							"title": "Cardume",
+							"length": 183000,
+							"recording": {
+								"id": "fdab0862-c7bb-47f5-9670-de9b3ec257c9",
+								"title": "Cardume",
+								"length": 265000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "5414a999-24f9-407d-ba79-6883346cd876",
+							"number": "6",
+							"position": 6,
+							"title": "Azul Petróleo",
+							"length": 260000,
+							"recording": {
+								"id": "a521291f-1dd0-4989-94db-83bcc3a70b56",
+								"title": "Azul Petróleo",
+								"length": 293000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "b1229ec5-f7a6-451a-bed4-0bb2117cb5d3",
+							"number": "7",
+							"position": 7,
+							"title": "Isolamento",
+							"length": 256000,
+							"recording": {
+								"id": "08dc906b-258d-4a46-9402-1e8cd4602168",
+								"title": "Isolamento",
+								"length": 154000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "d120c19f-4c03-453c-89a2-5e982e725b68",
+							"number": "8",
+							"position": 8,
+							"title": "Janela",
+							"length": 205000,
+							"recording": {
+								"id": "8ed988d5-b2bb-40c9-b85c-3e73e5f0d1b0",
+								"title": "Janela",
+								"length": 316000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "34fc8c68-c562-4b49-9061-69af2e3f2364",
+							"number": "9",
+							"position": 9,
+							"title": "Coral Branco",
+							"length": 329000,
+							"recording": {
+								"id": "ed0f2f6d-06de-4795-9715-d0b6c9412166",
+								"title": "Coral Branco",
+								"length": 199000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "54e28c14-ae86-4413-b0fb-8f1fdc5d3feb",
+							"number": "10",
+							"position": 10,
+							"title": "Correnteza",
+							"length": 199000,
+							"recording": {
+								"id": "c95d87cf-1008-4fd1-98d4-aae01c65f23c",
+								"title": "Correnteza",
+								"length": 194000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "1b49d2fe-4237-4ed3-bcae-555c5c45b1fb",
+							"number": "11",
+							"position": 11,
+							"title": "Maré de Março",
+							"length": 259000,
+							"recording": {
+								"id": "7205f903-136c-4e28-b895-cd87133cca10",
+								"title": "Maré de Março",
+								"length": 330000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

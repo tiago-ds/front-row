@@ -1,0 +1,96 @@
+{
+	"release-count": 1,
+	"release-offset": 0,
+	"releases": [
+		{
+			"id": "74a38a95-4ab2-4a67-956c-d9f0be799518",
+			"title": "Primeira Onda",
+			"status": "Official",
+			"status-id": "4b5f63c4-603d-47ba-a31c-3a68055eb9a1",
+			"date": "2015-06-12",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 5,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "b4cb2dfd-a9c0-4929-bf2a-6ac39052b5f0",
+							"number": "1",
+							"position": 1,
+							"title": "Ressaca",
+							"length": 252000,
+							"recording": {
+								"id": "43486310-f6b0-4bb2-96d4-407ffb5e7979",
+								"title": "Ressaca",
+								"length": 268000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "88580ce0-3e63-4a23-96d6-91ea834ca96d",
+							"number": "2",
+							"position": 2,
+							"title": "Sal na Pele",
+							"length": 167000,
+							"recording": {
+								"id": "6295c690-f06e-4bf9-a409-175de7741760",
+								"title": "Sal na Pele",
+								"length": 277000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "9f303670-bb90-4f2b-a10a-d61e133ba45b",
+							"number": "3",
+							"position": 3,
+							"title": "Barco de Papel",
+							"length": 225000,
+							"recording": {
+								"id": "ca3d96a9-18dc-402e-9591-32eca2f539bb",
+								"title": "Barco de Papel",
+								"length": 249000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "0735a1fe-18de-4ddf-9005-67fd8c9ef3c0",
+							"number": "4",
+							"position": 4,
+							"title": "Maresia",
+							"length": 272000,
+							"recording": {
+								"id": "7888180d-73b9-4fea-8d89-67265da091b7",
+								"title": "Maresia",
+								"length": 193000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "1ac231fe-9fc3-4879-b7f7-f7ef4ac32250",
+							"number": "5",
+							"position": 5,
+							"title": "Quebra-Mar",
+							"length": 329000,
+							"recording": {
+								"id": "01bd7d43-d6d5-4f2b-9b2f-c9c47b1c66d1",
+								"title": "Quebra-Mar",
+								"length": 215000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

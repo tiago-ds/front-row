@@ -1,0 +1,26 @@
+{
+	"release-group-count": 2,
+	"release-group-offset": 0,
+	"release-groups": [
+		{
+			"id": "e8798b38-a414-475a-b155-c0ec3fb60c4c",
+			"title": "Serra Acima",
+			"primary-type": "Album",
+			"primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+			"secondary-types": [],
+			"secondary-type-ids": [],
+			"first-release-date": "2017-09-01",
+			"disambiguation": ""
+		},
+		{
+			"id": "eda57df1-ac25-46e3-b612-55d6b9728211",
+			"title": "Céu Cinza",
+			"primary-type": "Album",
+			"primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+			"secondary-types": [],
+			"secondary-type-ids": [],
+			"first-release-date": "2022-05-13",
+			"disambiguation": ""
+		}
+	]
+}

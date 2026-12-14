@@ -1,0 +1,54 @@
+{
+	"release-count": 1,
+	"release-offset": 0,
+	"releases": [
+		{
+			"id": "4ec2599f-fa70-423b-97b1-aae40d357ea4",
+			"title": "Corais (Remixes)",
+			"status": "Official",
+			"status-id": "d9e6af46-1bf4-4e8f-a429-405fd4a8a1bd",
+			"date": "2022-02-11",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 2,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "4dca678d-a171-4a3e-b6c9-1cdf6de13847",
+							"number": "1",
+							"position": 1,
+							"title": "Corais (DJ Maresia Remix)",
+							"length": 249000,
+							"recording": {
+								"id": "295c630f-0757-49f9-983e-5841f6a6f4f5",
+								"title": "Corais (DJ Maresia Remix)",
+								"length": 281000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "cbb5bc13-6bc8-4885-8626-86b2b20139e7",
+							"number": "2",
+							"position": 2,
+							"title": "Respira (Club Mix)",
+							"length": 255000,
+							"recording": {
+								"id": "d0688dbe-71f7-4bb1-8868-3867aa190ca2",
+								"title": "Respira (Club Mix)",
+								"length": 155000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

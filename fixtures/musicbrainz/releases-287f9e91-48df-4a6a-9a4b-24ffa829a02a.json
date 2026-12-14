@@ -1,0 +1,138 @@
+{
+	"release-count": 1,
+	"release-offset": 0,
+	"releases": [
+		{
+			"id": "c5186f12-8dcd-4559-abe6-093884c5fde8",
+			"title": "Brisa",
+			"status": "Official",
+			"status-id": "9981b1d5-723f-479d-9a9f-bdbebd4963e4",
+			"date": "2023-10-06",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 8,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "0058a10f-590e-43aa-a017-6acecfec1b39",
+							"number": "1",
+							"position": 1,
+							"title": "Brisa",
+							"length": 167000,
+							"recording": {
+								"id": "605b79c7-f26b-46c0-b6a7-eb615bf68f87",
+								"title": "Brisa",
+								"length": 168000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "966b7517-be08-4643-8c60-ceba12ec7013",
+							"number": "2",
+							"position": 2,
+							"title": "Ventania",
+							"length": 295000,
+							"recording": {
+								"id": "19a00f83-e1fc-4f02-8c10-b4cfadb056bd",
+								"title": "Ventania",
+								"length": 317000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "889a102e-b784-4c55-86e6-2d847ecb8841",
+							"number": "3",
+							"position": 3,
+							"title": "Redemoinho",
+							"length": 211000,
+							"recording": {
+								"id": "ec31976c-1945-4b9e-973b-23ebd23d458e",
+								"title": "Redemoinho",
+								"length": 236000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "991ecec9-1787-4099-b2df-c9f5d9f08c6f",
+							"number": "4",
+							"position": 4,
+							"title": "Calmaria",
+							"length": 330000,
+							"recording": {
+								"id": "39409eb1-e881-4c1c-9d5d-fb1cd673a961",
+								"title": "Calmaria",
+								"length": 208000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "82892102-6d50-455f-a0f3-233606d4a3df",
+							"number": "5",
+							"position": 5,
+							"title": "Furacão",
+							"length": 238000,
+							"recording": {
+								"id": "d4efc65c-1ffc-41d8-936d-f2798d3fd703",
+								"title": "Furacão",
+								"length": 171000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "c4fad6b2-c333-4e4e-b614-badb06b245f1",
+							"number": "6",
+							"position": 6,
+							"title": "Sopro",
+							"length": 198000,
+							"recording": {
+								"id": "de34a369-d5c3-4524-9ea2-9077cf61a7a0",
+								"title": "Sopro",
+								"length": 217000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "e6b86f67-c659-4bbd-836e-caadbb29585f",
+							"number": "7",
+							"position": 7,
+							"title": "Rajada",
+							"length": 243000,
+							"recording": {
+								"id": "3990999e-244f-468c-a971-23b3b222f45d",
+								"title": "Rajada",
+								"length": 260000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "6166922b-9232-403f-b132-121600d29719",
+							"number": "8",
+							"position": 8,
+							"title": "Hélice (Reprise)",
+							"length": 320000,
+							"recording": {
+								"id": "00283e95-846b-4abf-ad6c-afe5e41449b5",
+								"title": "Hélice (Reprise)",
+								"length": 204000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,1338 @@
+{
+	"type": "setlists",
+	"itemsPerPage": 20,
+	"page": 1,
+	"total": 13,
+	"setlist": [
+		{
+			"id": "62bd8deb",
+			"versionId": "48e9dbb2",
+			"eventDate": "06-11-2026",
+			"lastUpdated": "2026-11-21T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "88350b02",
+				"name": "Circo Voador",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/circo-voador-rio-de-janeiro-brazil-88350b02.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Maré Cheia"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2026/circo-voador-rio-de-janeiro-brazil-62bd8deb.html"
+		},
+		{
+			"id": "4b3afb55",
+			"versionId": "d5e055fd",
+			"eventDate": "04-04-2025",
+			"lastUpdated": "2025-04-11T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "d7557c40",
+				"name": "Coliseu dos Recreios",
+				"city": {
+					"id": "2267057",
+					"name": "Lisbon",
+					"state": "Lisbon",
+					"stateCode": "14",
+					"coords": {
+						"lat": 38.7167,
+						"long": -9.1333
+					},
+					"country": {
+						"code": "PT",
+						"name": "Portugal"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/coliseu-dos-recreios-lisbon-portugal-d7557c40.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Velas"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Fumaça",
+								"cover": {
+									"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+									"name": "Neblina Norte",
+									"sortName": "Neblina Norte",
+									"disambiguation": "Brazilian indie rock band from Curitiba",
+									"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+								}
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Canção do Cais"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2025/coliseu-dos-recreios-lisbon-portugal-4b3afb55.html"
+		},
+		{
+			"id": "78f37874",
+			"versionId": "005972a2",
+			"eventDate": "22-03-2024",
+			"lastUpdated": "2024-03-25T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "88350b02",
+				"name": "Circo Voador",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/circo-voador-rio-de-janeiro-brazil-88350b02.html"
+			},
+			"tour": {
+				"name": "Farol Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sinal de Névoa (intro)",
+								"tape": true
+							},
+							{
+								"name": "Farol"
+							},
+							{
+								"name": "Navegante"
+							},
+							{
+								"name": "Âncora"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Itapuã",
+								"info": "snippet"
+							},
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Volta pra Casa"
+							},
+							{
+								"name": "Velas",
+								"info": "acoustic"
+							},
+							{
+								"name": "Holofote"
+							},
+							{
+								"name": "Sinaleiro"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Tempestade"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Fumaça",
+								"cover": {
+									"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+									"name": "Neblina Norte",
+									"sortName": "Neblina Norte",
+									"disambiguation": "Brazilian indie rock band from Curitiba",
+									"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+								}
+							},
+							{
+								"name": "Luz Baixa"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Mar Aberto"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Até o Fim"
+							},
+							{
+								"name": "Ressaca"
+							},
+							{
+								"name": "Canção de Ninar do Porto (outro)",
+								"tape": true
+							}
+						]
+					}
+				]
+			},
+			"info": "Tour opening night",
+			"url": "https://www.setlist.fm/setlist/mare-alta/2024/circo-voador-rio-de-janeiro-brazil-78f37874.html"
+		},
+		{
+			"id": "2749fa00",
+			"versionId": "82b3e52a",
+			"eventDate": "08-07-2022",
+			"lastUpdated": "2022-07-09T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "88350b02",
+				"name": "Circo Voador",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/circo-voador-rio-de-janeiro-brazil-88350b02.html"
+			},
+			"tour": {
+				"name": "Céu Cinza Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Céu Cinza"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Neblina"
+							},
+							{
+								"name": "Trem Fantasma"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Vapor"
+							},
+							{
+								"name": "Cerração"
+							},
+							{
+								"name": "Barulho Branco"
+							},
+							{
+								"name": "Lareira"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2022/circo-voador-rio-de-janeiro-brazil-2749fa00.html"
+		},
+		{
+			"id": "04cd726c",
+			"versionId": "5f26d037",
+			"eventDate": "26-03-2022",
+			"lastUpdated": "2022-03-29T12:00:00.000+0000",
+			"artist": {
+				"mbid": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+				"name": "Os Ventiladores",
+				"sortName": "Ventiladores, Os",
+				"disambiguation": "",
+				"url": "https://www.setlist.fm/setlists/os-ventiladores-a1b2c3d4.html"
+			},
+			"venue": {
+				"id": "bda71d78",
+				"name": "Autódromo de Interlagos",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/autodromo-de-interlagos-sao-paulo-brazil-bda71d78.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Calor"
+							},
+							{
+								"name": "Hélice"
+							},
+							{
+								"name": "Ar Condicionado"
+							},
+							{
+								"name": "Verão Eterno"
+							}
+						]
+					}
+				]
+			},
+			"info": "Festival set",
+			"url": "https://www.setlist.fm/setlist/os-ventiladores/2022/autodromo-de-interlagos-sao-paulo-brazil-04cd726c.html"
+		},
+		{
+			"id": "c0d19faf",
+			"versionId": "4ae5c622",
+			"eventDate": "26-03-2022",
+			"lastUpdated": "2022-04-06T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "bda71d78",
+				"name": "Autódromo de Interlagos",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/autodromo-de-interlagos-sao-paulo-brazil-bda71d78.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Corais"
+							},
+							{
+								"name": "Respira"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Anêmona"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Coral Branco"
+							},
+							{
+								"name": "Correnteza"
+							},
+							{
+								"name": "Cardume"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Azul Petróleo"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Janela"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Afogar"
+							},
+							{
+								"name": "Maresia"
+							}
+						]
+					}
+				]
+			},
+			"info": "Festival set",
+			"url": "https://www.setlist.fm/setlist/mare-alta/2022/autodromo-de-interlagos-sao-paulo-brazil-c0d19faf.html"
+		},
+		{
+			"id": "5703e652",
+			"versionId": "8548f2a9",
+			"eventDate": "29-11-2019",
+			"lastUpdated": "2019-12-13T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "88350b02",
+				"name": "Circo Voador",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/circo-voador-rio-de-janeiro-brazil-88350b02.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Neon",
+								"info": "acoustic"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Madrugada"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								},
+								"info": "snippet"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Concreto"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Fuso Horário"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Afogar"
+							},
+							{
+								"name": "Maresia"
+							}
+						]
+					}
+				]
+			},
+			"info": "Recorded for the live album",
+			"url": "https://www.setlist.fm/setlist/mare-alta/2019/circo-voador-rio-de-janeiro-brazil-5703e652.html"
+		},
+		{
+			"id": "c7c5f084",
+			"versionId": "3ad950b8",
+			"eventDate": "29-03-2019",
+			"lastUpdated": "2019-04-14T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "222fb64f",
+				"name": "Cine Joia",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/cine-joia-sao-paulo-brazil-222fb64f.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Madrugada"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Fuso Horário"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Concreto"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2019/cine-joia-sao-paulo-brazil-c7c5f084.html"
+		},
+		{
+			"id": "bfbd250f",
+			"versionId": "d6cd504d",
+			"eventDate": "29-03-2019",
+			"lastUpdated": "2019-04-09T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "222fb64f",
+				"name": "Cine Joia",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/cine-joia-sao-paulo-brazil-222fb64f.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Ressaca",
+								"cover": {
+									"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+									"name": "Maré Alta",
+									"sortName": "Maré Alta",
+									"disambiguation": "Brazilian indie band from Niterói",
+									"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+								}
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro",
+								"info": "acoustic"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"info": "Opening for Maré Alta",
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2019/cine-joia-sao-paulo-brazil-bfbd250f.html"
+		},
+		{
+			"id": "9718e88f",
+			"versionId": "2c2620e3",
+			"eventDate": "22-06-2018",
+			"lastUpdated": "2018-07-09T12:00:00.000+0000",
+			"artist": {
+				"mbid": "7c2e9b40-1d3f-4a8e-9b6c-5e0f1a2d3c4b",
+				"name": "Neblina Norte",
+				"sortName": "Neblina Norte",
+				"disambiguation": "Brazilian indie rock band from Curitiba",
+				"url": "https://www.setlist.fm/setlists/neblina-norte-7c2e9b40.html"
+			},
+			"venue": {
+				"id": "222fb64f",
+				"name": "Cine Joia",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/cine-joia-sao-paulo-brazil-222fb64f.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Serra Acima"
+							},
+							{
+								"name": "Geada"
+							},
+							{
+								"name": "Rua XV"
+							},
+							{
+								"name": "Ressaca",
+								"cover": {
+									"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+									"name": "Maré Alta",
+									"sortName": "Maré Alta",
+									"disambiguation": "Brazilian indie band from Niterói",
+									"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+								}
+							},
+							{
+								"name": "Pinheiral"
+							},
+							{
+								"name": "Garoa"
+							},
+							{
+								"name": "Fumaça"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Inverno Inteiro"
+							},
+							{
+								"name": "Estação"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/neblina-norte/2018/cine-joia-sao-paulo-brazil-9718e88f.html"
+		},
+		{
+			"id": "f28a8362",
+			"versionId": "920ebe4a",
+			"eventDate": "13-04-2018",
+			"lastUpdated": "2018-04-15T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "5cebdb93",
+				"name": "Audio",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/audio-sao-paulo-brazil-5cebdb93.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Cidade Submersa",
+								"info": "snippet"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Água Viva",
+								"info": "acoustic"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Fuso Horário"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Concreto",
+								"info": "acoustic"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Afogar"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Eclipse",
+								"info": "acoustic"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2018/audio-sao-paulo-brazil-f28a8362.html"
+		},
+		{
+			"id": "e1458937",
+			"versionId": "1dbeafab",
+			"eventDate": "21-04-2017",
+			"lastUpdated": "2017-04-22T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "c25652d0",
+				"name": "Fundição Progresso",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/fundicao-progresso-rio-de-janeiro-brazil-c25652d0.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2017/fundicao-progresso-rio-de-janeiro-brazil-e1458937.html"
+		},
+		{
+			"id": "59a5053f",
+			"versionId": "66ec817a",
+			"eventDate": "15-04-2016",
+			"lastUpdated": "2016-04-17T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "88350b02",
+				"name": "Circo Voador",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/circo-voador-rio-de-janeiro-brazil-88350b02.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Lua de Março",
+								"info": "snippet"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							}
+						]
+					}
+				]
+			},
+			"info": "Album release show",
+			"url": "https://www.setlist.fm/setlist/mare-alta/2016/circo-voador-rio-de-janeiro-brazil-59a5053f.html"
+		}
+	]
+}

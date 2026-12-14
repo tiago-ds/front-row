@@ -1,0 +1,305 @@
+{
+	"type": "setlists",
+	"itemsPerPage": 20,
+	"page": 4,
+	"total": 63,
+	"setlist": [
+		{
+			"id": "fa0af480",
+			"versionId": "77e970ce",
+			"eventDate": "06-05-2016",
+			"lastUpdated": "2016-05-22T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "eb5317dd",
+				"name": "Sesc Palladium",
+				"city": {
+					"id": "3470127",
+					"name": "Belo Horizonte",
+					"state": "Minas Gerais",
+					"stateCode": "15",
+					"coords": {
+						"lat": -19.9208,
+						"long": -43.9378
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/sesc-palladium-belo-horizonte-brazil-eb5317dd.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva",
+								"info": "acoustic"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2016/sesc-palladium-belo-horizonte-brazil-fa0af480.html"
+		},
+		{
+			"id": "0e7dc677",
+			"versionId": "86f637a1",
+			"eventDate": "22-04-2016",
+			"lastUpdated": "2016-05-04T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "222fb64f",
+				"name": "Cine Joia",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/cine-joia-sao-paulo-brazil-222fb64f.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2016/cine-joia-sao-paulo-brazil-0e7dc677.html"
+		},
+		{
+			"id": "59a5053f",
+			"versionId": "66ec817a",
+			"eventDate": "15-04-2016",
+			"lastUpdated": "2016-04-17T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "88350b02",
+				"name": "Circo Voador",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/circo-voador-rio-de-janeiro-brazil-88350b02.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Lua de Março",
+								"info": "snippet"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							}
+						]
+					}
+				]
+			},
+			"info": "Album release show",
+			"url": "https://www.setlist.fm/setlist/mare-alta/2016/circo-voador-rio-de-janeiro-brazil-59a5053f.html"
+		}
+	]
+}

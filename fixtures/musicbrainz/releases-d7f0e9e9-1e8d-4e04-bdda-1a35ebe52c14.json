@@ -1,0 +1,458 @@
+{
+	"release-count": 3,
+	"release-offset": 0,
+	"releases": [
+		{
+			"id": "21383a15-999e-47dd-bbba-46074cb3e8ac",
+			"title": "Cidade Submersa",
+			"status": "Promotion",
+			"status-id": "754d3d4b-47f3-4a23-aaec-f7df5d4f37bc",
+			"date": "2018-02-01",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 3,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "b074365f-6f7c-4ad0-942f-d5fc039af2d8",
+							"number": "1",
+							"position": 1,
+							"title": "Cidade Submersa",
+							"length": 157000,
+							"recording": {
+								"id": "53f0fffc-0646-4816-b3d7-e5e94235939f",
+								"title": "Cidade Submersa",
+								"length": 198000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "1ac7d050-ed31-4944-b1ef-4c64bde95500",
+							"number": "2",
+							"position": 2,
+							"title": "Neon",
+							"length": 212000,
+							"recording": {
+								"id": "f0247331-46f0-4158-895b-6b9fb546f7cc",
+								"title": "Neon",
+								"length": 194000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "399962a5-cb24-43a4-8d2c-5f948c153928",
+							"number": "3",
+							"position": 3,
+							"title": "Avenida Atlântica",
+							"length": 292000,
+							"recording": {
+								"id": "b010b116-030e-4b3a-b533-434a1e37154f",
+								"title": "Avenida Atlântica",
+								"length": 297000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "e5adb686-4c16-4e51-95ad-2d00536811cb",
+			"title": "Cidade Submersa (Deluxe Edition)",
+			"status": "Official",
+			"status-id": "454e18a8-a771-4447-9306-98b0017deb22",
+			"date": "2019-03-22",
+			"country": "BR",
+			"disambiguation": "deluxe edition",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 14,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "a49b4045-9b03-4b36-a362-8b6dd2bdc8f2",
+							"number": "1",
+							"position": 1,
+							"title": "Cidade Submersa",
+							"length": 294000,
+							"recording": {
+								"id": "88f62995-287b-4b0b-b4cb-4b1a0e07e83d",
+								"title": "Cidade Submersa",
+								"length": 241000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "23fa21fb-aabf-4063-880a-2a314cfbf832",
+							"number": "2",
+							"position": 2,
+							"title": "Neon",
+							"length": 166000,
+							"recording": {
+								"id": "5f2c0d48-4cd9-4d15-bce4-f599401a69ca",
+								"title": "Neon",
+								"length": 192000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "c0d1afa3-78ce-4a53-ab73-466abc66f863",
+							"number": "3",
+							"position": 3,
+							"title": "Avenida Atlântica",
+							"length": 212000,
+							"recording": {
+								"id": "3195bbb6-6254-4f92-af0e-a7cb46027fbd",
+								"title": "Avenida Atlântica",
+								"length": 210000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "21558b64-5819-4ca3-b012-10df98cd3f7c",
+							"number": "4",
+							"position": 4,
+							"title": "Rádio Pirata",
+							"length": 263000,
+							"recording": {
+								"id": "28060757-fdf3-4d9d-9dea-8e3e5cfae7e9",
+								"title": "Rádio Pirata",
+								"length": 321000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "e47ef1e1-0826-491d-8aa2-2215b6d299d8",
+							"number": "5",
+							"position": 5,
+							"title": "Concreto",
+							"length": 317000,
+							"recording": {
+								"id": "00e5f865-4379-461b-9d94-c518bb07aa16",
+								"title": "Concreto",
+								"length": 302000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "10209a6b-8873-42fc-848b-457798137255",
+							"number": "6",
+							"position": 6,
+							"title": "Ilha",
+							"length": 298000,
+							"recording": {
+								"id": "2003f356-176d-4b24-9379-f21d9f4a69c1",
+								"title": "Ilha",
+								"length": 254000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "9d9fb964-5e26-44c7-a468-89f6fa6c9436",
+							"number": "7",
+							"position": 7,
+							"title": "Arranha-Céu",
+							"length": 327000,
+							"recording": {
+								"id": "f57350bb-24c2-4128-aabc-6046b237bbf1",
+								"title": "Arranha-Céu",
+								"length": 314000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "947b05c8-9d1d-4ea4-b844-a9276eb03f40",
+							"number": "8",
+							"position": 8,
+							"title": "Metrô",
+							"length": 313000,
+							"recording": {
+								"id": "0f0ec9f3-2a86-41b0-b4e8-d627697cc0ed",
+								"title": "Metrô",
+								"length": 296000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "a8d7d526-b5e7-4aeb-92d5-ba8ece8e97d7",
+							"number": "9",
+							"position": 9,
+							"title": "Fuso Horário",
+							"length": 165000,
+							"recording": {
+								"id": "6d22afca-7026-4211-8b80-f701469fc4e2",
+								"title": "Fuso Horário",
+								"length": 163000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "684dbed3-c94f-4ef2-ade4-2dc383843103",
+							"number": "10",
+							"position": 10,
+							"title": "Eclipse",
+							"length": 250000,
+							"recording": {
+								"id": "995553ad-8bc9-431c-85c1-231eb318aa6e",
+								"title": "Eclipse",
+								"length": 251000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "30f73c98-535e-4bdc-bb6c-92fc4da2cb7b",
+							"number": "11",
+							"position": 11,
+							"title": "Afogar",
+							"length": 166000,
+							"recording": {
+								"id": "8984c968-a3ab-4f77-9d01-9c3a2757e04a",
+								"title": "Afogar",
+								"length": 247000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "9a0d3ff6-ebbf-4925-a690-5e1821464104",
+							"number": "12",
+							"position": 12,
+							"title": "Neon (Acoustic Version)",
+							"length": 299000,
+							"recording": {
+								"id": "c2d0b5f6-1a3b-4eea-a5c0-6036aa813217",
+								"title": "Neon (Acoustic Version)",
+								"length": 152000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "12d2233d-9e98-4a3b-a86e-babed49bba53",
+							"number": "13",
+							"position": 13,
+							"title": "Submersa Pt. 2",
+							"length": 252000,
+							"recording": {
+								"id": "588db11c-9e86-4bbb-be6a-42640aff22d3",
+								"title": "Submersa Pt. 2",
+								"length": 217000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "6d6cf8b6-3a84-4100-9946-86d737b7593b",
+							"number": "14",
+							"position": 14,
+							"title": "Madrugada",
+							"length": 223000,
+							"recording": {
+								"id": "5973d707-7a39-4f0f-b9d5-19f276a3491c",
+								"title": "Madrugada",
+								"length": 261000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "b2b35871-e77a-4ff1-bd5d-6588d2a08e19",
+			"title": "Cidade Submersa",
+			"status": "Official",
+			"status-id": "d5ecbc3a-e3da-4d65-a3af-12a7f8029f6e",
+			"date": "2018-03-23",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 11,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "5006cc3d-257d-4212-85ca-4b562ae860c5",
+							"number": "1",
+							"position": 1,
+							"title": "Cidade Submersa",
+							"length": 307000,
+							"recording": {
+								"id": "30b59f1f-7561-4c59-a5de-1c0871e32710",
+								"title": "Cidade Submersa",
+								"length": 330000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "426d04e6-50b1-47c3-b595-041a3164c5ea",
+							"number": "2",
+							"position": 2,
+							"title": "Neon",
+							"length": 166000,
+							"recording": {
+								"id": "bb24d147-2a6e-4a9f-b370-94a34a95519e",
+								"title": "Neon",
+								"length": 327000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "483c3918-addd-40c2-8711-0248feb967c6",
+							"number": "3",
+							"position": 3,
+							"title": "Avenida Atlântica",
+							"length": 255000,
+							"recording": {
+								"id": "0e4378b9-38a1-426c-92b2-37e8dfdfe59c",
+								"title": "Avenida Atlântica",
+								"length": 155000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "97c66271-abff-4a28-8882-a82b8cac5af8",
+							"number": "4",
+							"position": 4,
+							"title": "Rádio Pirata",
+							"length": 247000,
+							"recording": {
+								"id": "faf802e7-c7a0-4ada-9574-732a8fa96fba",
+								"title": "Rádio Pirata",
+								"length": 221000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "c8c76c1e-567d-4250-950f-b95b1c88f9e7",
+							"number": "5",
+							"position": 5,
+							"title": "Concreto",
+							"length": 295000,
+							"recording": {
+								"id": "e3b5c623-4a87-4baa-bd5a-7ba58aca4f65",
+								"title": "Concreto",
+								"length": 218000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "1e1c2fd0-d4be-4553-9429-d5bd94ab8aa7",
+							"number": "6",
+							"position": 6,
+							"title": "Ilha",
+							"length": 175000,
+							"recording": {
+								"id": "14ffe700-6655-42ba-bcd9-bfac706fe83b",
+								"title": "Ilha",
+								"length": 289000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "0a30b19d-f53f-418c-b3f0-81351aa0b005",
+							"number": "7",
+							"position": 7,
+							"title": "Arranha-Céu",
+							"length": 302000,
+							"recording": {
+								"id": "f8ba6c8e-4897-4f0b-b3a1-a9d1336435be",
+								"title": "Arranha-Céu",
+								"length": 259000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "e2a11779-88fe-4270-91a8-58a3f3414a12",
+							"number": "8",
+							"position": 8,
+							"title": "Metrô",
+							"length": 272000,
+							"recording": {
+								"id": "0b4ba001-c96a-4a08-84e8-50d2ee804d83",
+								"title": "Metrô",
+								"length": 163000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "92ff607f-7ee2-42d7-881f-873294cce2c9",
+							"number": "9",
+							"position": 9,
+							"title": "Fuso Horário",
+							"length": 177000,
+							"recording": {
+								"id": "deb156c2-2cfb-4a7d-a546-17ff5e4148e5",
+								"title": "Fuso Horário",
+								"length": 169000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "fc22ae95-a6a2-4fbc-a847-185cc86efe11",
+							"number": "10",
+							"position": 10,
+							"title": "Eclipse",
+							"length": 162000,
+							"recording": {
+								"id": "9efdc340-7bbd-46ab-a102-90ddc0f72e7c",
+								"title": "Eclipse",
+								"length": 316000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "641084f6-cebe-4a6c-97f0-371157739b0b",
+							"number": "11",
+							"position": 11,
+							"title": "Afogar",
+							"length": 180000,
+							"recording": {
+								"id": "416a0754-fefa-41c4-8220-b7d20f3be0f1",
+								"title": "Afogar",
+								"length": 320000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

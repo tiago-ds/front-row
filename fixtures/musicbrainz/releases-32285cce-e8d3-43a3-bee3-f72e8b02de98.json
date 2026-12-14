@@ -1,0 +1,82 @@
+{
+	"release-count": 1,
+	"release-offset": 0,
+	"releases": [
+		{
+			"id": "ed8b5d60-7a61-43e8-aad9-8b10161cea1a",
+			"title": "Calor",
+			"status": "Official",
+			"status-id": "9f007954-ed56-4af6-91fd-5c2288676b30",
+			"date": "2019-01-18",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 4,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "f15b47ce-dc21-4956-ba88-4f9d91b3ff74",
+							"number": "1",
+							"position": 1,
+							"title": "Calor",
+							"length": 312000,
+							"recording": {
+								"id": "8db54171-1e82-4ccf-9909-4eb602a3598a",
+								"title": "Calor",
+								"length": 179000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "38cf9c42-eccb-47ca-912c-518a5f952de4",
+							"number": "2",
+							"position": 2,
+							"title": "Hélice",
+							"length": 253000,
+							"recording": {
+								"id": "ccb5a9d2-4dd6-42af-a719-8d35641ef68f",
+								"title": "Hélice",
+								"length": 314000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "87262a3f-3b94-448f-b96b-0634828cfad6",
+							"number": "3",
+							"position": 3,
+							"title": "Ar Condicionado",
+							"length": 284000,
+							"recording": {
+								"id": "053ec12d-f57d-46a3-8909-8bf080099b3e",
+								"title": "Ar Condicionado",
+								"length": 240000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "2315648c-2e7c-4525-8a48-e44253046226",
+							"number": "4",
+							"position": 4,
+							"title": "Verão Eterno",
+							"length": 193000,
+							"recording": {
+								"id": "d39d9605-2989-4101-af48-360a60f4f916",
+								"title": "Verão Eterno",
+								"length": 203000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

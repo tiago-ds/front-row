@@ -1,0 +1,82 @@
+{
+	"release-count": 1,
+	"release-offset": 0,
+	"releases": [
+		{
+			"id": "61a777c8-add2-40d8-8afd-b105390f3f87",
+			"title": "Ao Vivo no Circo Voador",
+			"status": "Official",
+			"status-id": "f433566d-6207-41e8-a406-f10c728f5804",
+			"date": "2019-11-29",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 4,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "8051c65b-61d9-4a52-b27a-39a6a0518221",
+							"number": "1",
+							"position": 1,
+							"title": "Cidade Submersa (Ao Vivo)",
+							"length": 277000,
+							"recording": {
+								"id": "6e567098-b144-423b-85c5-89aec0f5a27b",
+								"title": "Cidade Submersa (Ao Vivo)",
+								"length": 240000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "b74f921e-71af-4e5c-8f9a-db000ca3192b",
+							"number": "2",
+							"position": 2,
+							"title": "Neon (Ao Vivo)",
+							"length": 268000,
+							"recording": {
+								"id": "8b068cbf-edda-44c1-a266-9238f00f18c6",
+								"title": "Neon (Ao Vivo)",
+								"length": 189000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "ddaa9b25-f3a3-421f-b99d-bc449e176b9c",
+							"number": "3",
+							"position": 3,
+							"title": "Ressaca (Ao Vivo)",
+							"length": 266000,
+							"recording": {
+								"id": "470008ce-2c94-4263-964c-638ef0a580c0",
+								"title": "Ressaca (Ao Vivo)",
+								"length": 157000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "857ab3ad-4cfd-470e-8348-efb986f74eef",
+							"number": "4",
+							"position": 4,
+							"title": "Água Viva (Ao Vivo)",
+							"length": 241000,
+							"recording": {
+								"id": "27da035f-42db-4651-b734-d2ef12e3d633",
+								"title": "Água Viva (Ao Vivo)",
+								"length": 244000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

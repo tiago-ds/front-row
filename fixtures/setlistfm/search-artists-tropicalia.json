@@ -1,0 +1,15 @@
+{
+	"type": "artists",
+	"itemsPerPage": 30,
+	"page": 1,
+	"total": 1,
+	"artist": [
+		{
+			"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+			"name": "Tropicália Express",
+			"sortName": "Tropicália Express",
+			"disambiguation": "Brazilian band, 1970s",
+			"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+		}
+	]
+}

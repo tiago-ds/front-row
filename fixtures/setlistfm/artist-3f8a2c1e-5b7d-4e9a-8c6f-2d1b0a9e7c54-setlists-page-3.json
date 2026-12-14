@@ -1,0 +1,2026 @@
+{
+	"type": "setlists",
+	"itemsPerPage": 20,
+	"page": 3,
+	"total": 63,
+	"setlist": [
+		{
+			"id": "f9464be6",
+			"versionId": "82b8f665",
+			"eventDate": "22-02-2019",
+			"lastUpdated": "2019-03-03T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "b8084e5b",
+				"name": "Baile Perfumado",
+				"city": {
+					"id": "3390760",
+					"name": "Recife",
+					"state": "Pernambuco",
+					"stateCode": "30",
+					"coords": {
+						"lat": -8.0539,
+						"long": -34.8811
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/baile-perfumado-recife-brazil-b8084e5b.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Madrugada"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Fuso Horário"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Afogar"
+							},
+							{
+								"name": "Maresia"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2019/baile-perfumado-recife-brazil-f9464be6.html"
+		},
+		{
+			"id": "1ad5619b",
+			"versionId": "1b121bac",
+			"eventDate": "09-11-2018",
+			"lastUpdated": "2018-11-14T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "5a8d32cf",
+				"name": "Niceto Club",
+				"city": {
+					"id": "3435910",
+					"name": "Buenos Aires",
+					"state": "Buenos Aires F.D.",
+					"stateCode": "07",
+					"coords": {
+						"lat": -34.6132,
+						"long": -58.3772
+					},
+					"country": {
+						"code": "AR",
+						"name": "Argentina"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/niceto-club-buenos-aires-argentina-5a8d32cf.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Concreto"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Fuso Horário"
+							},
+							{
+								"name": "Pedra Branca",
+								"info": "acoustic"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Afogar"
+							},
+							{
+								"name": "Maresia"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2018/niceto-club-buenos-aires-argentina-1ad5619b.html"
+		},
+		{
+			"id": "aac1b19e",
+			"versionId": "072b8e2b",
+			"eventDate": "15-09-2018",
+			"lastUpdated": "2018-09-29T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "f328a117",
+				"name": "Hard Club",
+				"city": {
+					"id": "2735943",
+					"name": "Porto",
+					"state": "Porto",
+					"stateCode": "17",
+					"coords": {
+						"lat": 41.1496,
+						"long": -8.611
+					},
+					"country": {
+						"code": "PT",
+						"name": "Portugal"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/hard-club-porto-portugal-f328a117.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Canção do Cais"
+							},
+							{
+								"name": "Sal na Pele",
+								"info": "snippet"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Fuso Horário"
+							},
+							{
+								"name": "Concreto"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Afogar"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Eclipse"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2018/hard-club-porto-portugal-aac1b19e.html"
+		},
+		{
+			"id": "ef7aab3f",
+			"versionId": "17dc97db",
+			"eventDate": "14-09-2018",
+			"lastUpdated": "2018-10-01T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "d7557c40",
+				"name": "Coliseu dos Recreios",
+				"city": {
+					"id": "2267057",
+					"name": "Lisbon",
+					"state": "Lisbon",
+					"stateCode": "14",
+					"coords": {
+						"lat": 38.7167,
+						"long": -9.1333
+					},
+					"country": {
+						"code": "PT",
+						"name": "Portugal"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/coliseu-dos-recreios-lisbon-portugal-d7557c40.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Canção do Cais"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Concreto"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Fuso Horário"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Afogar"
+							},
+							{
+								"name": "Maresia"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2018/coliseu-dos-recreios-lisbon-portugal-ef7aab3f.html"
+		},
+		{
+			"id": "4fb181ed",
+			"versionId": "580b14d1",
+			"eventDate": "17-08-2018",
+			"lastUpdated": "2018-08-24T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "d5a405c0",
+				"name": "Concha Acústica do TCA",
+				"city": {
+					"id": "3450554",
+					"name": "Salvador",
+					"state": "Bahia",
+					"stateCode": "05",
+					"coords": {
+						"lat": -12.9711,
+						"long": -38.5108
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/concha-acustica-do-tca-salvador-brazil-d5a405c0.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Madrugada"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Fuso Horário"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Concreto"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Rádio Pirata",
+								"info": "acoustic"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Afogar"
+							},
+							{
+								"name": "Maresia"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2018/concha-acustica-do-tca-salvador-brazil-4fb181ed.html"
+		},
+		{
+			"id": "c6f2526d",
+			"versionId": "fcbedb22",
+			"eventDate": "01-06-2018",
+			"lastUpdated": "2018-06-11T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "eb5317dd",
+				"name": "Sesc Palladium",
+				"city": {
+					"id": "3470127",
+					"name": "Belo Horizonte",
+					"state": "Minas Gerais",
+					"stateCode": "15",
+					"coords": {
+						"lat": -19.9208,
+						"long": -43.9378
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/sesc-palladium-belo-horizonte-brazil-eb5317dd.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": []
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2018/sesc-palladium-belo-horizonte-brazil-c6f2526d.html"
+		},
+		{
+			"id": "f50ff0e7",
+			"versionId": "8fb20875",
+			"eventDate": "11-05-2018",
+			"lastUpdated": "2018-05-28T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "75a861a9",
+				"name": "Opinião",
+				"city": {
+					"id": "3452925",
+					"name": "Porto Alegre",
+					"state": "Rio Grande do Sul",
+					"stateCode": "23",
+					"coords": {
+						"lat": -30.0331,
+						"long": -51.23
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/opiniao-porto-alegre-brazil-75a861a9.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Água Viva",
+								"info": "acoustic"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Concreto"
+							},
+							{
+								"name": "Fuso Horário"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2018/opiniao-porto-alegre-brazil-f50ff0e7.html"
+		},
+		{
+			"id": "ac052ab9",
+			"versionId": "a6982526",
+			"eventDate": "04-05-2018",
+			"lastUpdated": "2018-05-14T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "04a2cc40",
+				"name": "Ópera de Arame",
+				"city": {
+					"id": "3464975",
+					"name": "Curitiba",
+					"state": "Paraná",
+					"stateCode": "18",
+					"coords": {
+						"lat": -25.4278,
+						"long": -49.2731
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/opera-de-arame-curitiba-brazil-04a2cc40.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Itapuã",
+								"info": "acoustic"
+							},
+							{
+								"name": "Fuso Horário",
+								"info": "snippet"
+							},
+							{
+								"name": "Concreto"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Afogar"
+							},
+							{
+								"name": "Maresia"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2018/opera-de-arame-curitiba-brazil-ac052ab9.html"
+		},
+		{
+			"id": "f28a8362",
+			"versionId": "920ebe4a",
+			"eventDate": "13-04-2018",
+			"lastUpdated": "2018-04-15T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "5cebdb93",
+				"name": "Audio",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/audio-sao-paulo-brazil-5cebdb93.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Cidade Submersa",
+								"info": "snippet"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Água Viva",
+								"info": "acoustic"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Fuso Horário"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Concreto",
+								"info": "acoustic"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Afogar"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Eclipse",
+								"info": "acoustic"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2018/audio-sao-paulo-brazil-f28a8362.html"
+		},
+		{
+			"id": "0c5f2f1d",
+			"versionId": "51b559ab",
+			"eventDate": "06-04-2018",
+			"lastUpdated": "2018-04-14T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "88350b02",
+				"name": "Circo Voador",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/circo-voador-rio-de-janeiro-brazil-88350b02.html"
+			},
+			"tour": {
+				"name": "Cidade Submersa Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Sirene (intro)",
+								"tape": true
+							},
+							{
+								"name": "Cidade Submersa"
+							},
+							{
+								"name": "Madrugada"
+							},
+							{
+								"name": "Ilha"
+							},
+							{
+								"name": "Metrô"
+							},
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Avenida Atlântica"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Rádio Pirata"
+							},
+							{
+								"name": "Fuso Horário"
+							},
+							{
+								"name": "Concreto"
+							},
+							{
+								"name": "Neon"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Afogar"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Eclipse"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2018/circo-voador-rio-de-janeiro-brazil-0c5f2f1d.html"
+		},
+		{
+			"id": "de20190d",
+			"versionId": "f642a549",
+			"eventDate": "15-07-2017",
+			"lastUpdated": "2017-07-21T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "cebf13c5",
+				"name": "Praça da Matriz",
+				"city": {
+					"id": "3454818",
+					"name": "Paraty",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/praca-da-matriz-paraty-brazil-cebf13c5.html"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							},
+							{
+								"name": "Lua de Março"
+							}
+						]
+					}
+				]
+			},
+			"info": "Festival da Maré",
+			"url": "https://www.setlist.fm/setlist/mare-alta/2017/praca-da-matriz-paraty-brazil-de20190d.html"
+		},
+		{
+			"id": "e1458937",
+			"versionId": "1dbeafab",
+			"eventDate": "21-04-2017",
+			"lastUpdated": "2017-04-22T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "c25652d0",
+				"name": "Fundição Progresso",
+				"city": {
+					"id": "3451190",
+					"name": "Rio de Janeiro",
+					"state": "Rio de Janeiro",
+					"stateCode": "21",
+					"coords": {
+						"lat": -22.9064,
+						"long": -43.1822
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/fundicao-progresso-rio-de-janeiro-brazil-c25652d0.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2017/fundicao-progresso-rio-de-janeiro-brazil-e1458937.html"
+		},
+		{
+			"id": "b6ef1698",
+			"versionId": "9c0d9ce1",
+			"eventDate": "10-03-2017",
+			"lastUpdated": "2017-03-22T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "5cebdb93",
+				"name": "Audio",
+				"city": {
+					"id": "3448439",
+					"name": "São Paulo",
+					"state": "São Paulo",
+					"stateCode": "27",
+					"coords": {
+						"lat": -23.5475,
+						"long": -46.6361
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/audio-sao-paulo-brazil-5cebdb93.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							},
+							{
+								"name": "Lua de Março",
+								"info": "acoustic"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2017/audio-sao-paulo-brazil-b6ef1698.html"
+		},
+		{
+			"id": "ea51fc81",
+			"versionId": "08e50858",
+			"eventDate": "25-11-2016",
+			"lastUpdated": "2016-12-02T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "491d9724",
+				"name": "John Bull Pub",
+				"city": {
+					"id": "3463237",
+					"name": "Florianópolis",
+					"state": "Santa Catarina",
+					"stateCode": "26",
+					"coords": {
+						"lat": -27.5967,
+						"long": -48.5492
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/john-bull-pub-florianopolis-brazil-491d9724.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2016/john-bull-pub-florianopolis-brazil-ea51fc81.html"
+		},
+		{
+			"id": "325f4d54",
+			"versionId": "7bb99e38",
+			"eventDate": "14-10-2016",
+			"lastUpdated": "2016-10-24T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "ec5febce",
+				"name": "Toinha Brasil Show",
+				"city": {
+					"id": "3469058",
+					"name": "Brasília",
+					"state": "Federal District",
+					"stateCode": "07",
+					"coords": {
+						"lat": -15.7797,
+						"long": -47.9297
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/toinha-brasil-show-brasilia-brazil-ec5febce.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Corpo Celeste",
+								"info": "acoustic"
+							},
+							{
+								"name": "Sal na Pele",
+								"info": "snippet"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							},
+							{
+								"name": "Lua de Março"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2016/toinha-brasil-show-brasilia-brazil-325f4d54.html"
+		},
+		{
+			"id": "184e88b7",
+			"versionId": "7e057646",
+			"eventDate": "09-09-2016",
+			"lastUpdated": "2016-09-13T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "05dd1e45",
+				"name": "Theatro José de Alencar",
+				"city": {
+					"id": "3399415",
+					"name": "Fortaleza",
+					"state": "Ceará",
+					"stateCode": "06",
+					"coords": {
+						"lat": -3.7172,
+						"long": -38.5431
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/theatro-jose-de-alencar-fortaleza-brazil-05dd1e45.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Quebra-Mar"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2016/theatro-jose-de-alencar-fortaleza-brazil-184e88b7.html"
+		},
+		{
+			"id": "7b543042",
+			"versionId": "555bafb1",
+			"eventDate": "19-08-2016",
+			"lastUpdated": "2016-08-28T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "b8084e5b",
+				"name": "Baile Perfumado",
+				"city": {
+					"id": "3390760",
+					"name": "Recife",
+					"state": "Pernambuco",
+					"stateCode": "30",
+					"coords": {
+						"lat": -8.0539,
+						"long": -34.8811
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/baile-perfumado-recife-brazil-b8084e5b.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Quebra-Mar"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2016/baile-perfumado-recife-brazil-7b543042.html"
+		},
+		{
+			"id": "391329e7",
+			"versionId": "372dd0ef",
+			"eventDate": "12-08-2016",
+			"lastUpdated": "2016-08-17T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "d5a405c0",
+				"name": "Concha Acústica do TCA",
+				"city": {
+					"id": "3450554",
+					"name": "Salvador",
+					"state": "Bahia",
+					"stateCode": "05",
+					"coords": {
+						"lat": -12.9711,
+						"long": -38.5108
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/concha-acustica-do-tca-salvador-brazil-d5a405c0.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Areia Movediça",
+								"info": "acoustic"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Quebra-Mar"
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2016/concha-acustica-do-tca-salvador-brazil-391329e7.html"
+		},
+		{
+			"id": "0237ce33",
+			"versionId": "0b7eac57",
+			"eventDate": "03-06-2016",
+			"lastUpdated": "2016-06-12T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "52ad2576",
+				"name": "Tork n’ Roll",
+				"city": {
+					"id": "3464975",
+					"name": "Curitiba",
+					"state": "Paraná",
+					"stateCode": "18",
+					"coords": {
+						"lat": -25.4278,
+						"long": -49.2731
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/tork-n-roll-curitiba-brazil-52ad2576.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Água Viva"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Itapuã"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Pedra Branca",
+								"info": "acoustic"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2016/tork-n-roll-curitiba-brazil-0237ce33.html"
+		},
+		{
+			"id": "d8189124",
+			"versionId": "038b2a3e",
+			"eventDate": "20-05-2016",
+			"lastUpdated": "2016-06-09T12:00:00.000+0000",
+			"artist": {
+				"mbid": "3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54",
+				"name": "Maré Alta",
+				"sortName": "Maré Alta",
+				"disambiguation": "Brazilian indie band from Niterói",
+				"url": "https://www.setlist.fm/setlists/mare-alta-3f8a2c1e.html"
+			},
+			"venue": {
+				"id": "75a861a9",
+				"name": "Opinião",
+				"city": {
+					"id": "3452925",
+					"name": "Porto Alegre",
+					"state": "Rio Grande do Sul",
+					"stateCode": "23",
+					"coords": {
+						"lat": -30.0331,
+						"long": -51.23
+					},
+					"country": {
+						"code": "BR",
+						"name": "Brazil"
+					}
+				},
+				"url": "https://www.setlist.fm/venue/opiniao-porto-alegre-brazil-75a861a9.html"
+			},
+			"tour": {
+				"name": "Água Viva Tour"
+			},
+			"sets": {
+				"set": [
+					{
+						"song": [
+							{
+								"name": "Agua Viva"
+							},
+							{
+								"name": "Barco de Papel"
+							},
+							{
+								"name": "Corpo Celeste"
+							},
+							{
+								"name": "Pedra Branca"
+							},
+							{
+								"name": "Lua de Março"
+							},
+							{
+								"name": "Itapuã",
+								"info": "acoustic"
+							},
+							{
+								"name": "Sal na Pele"
+							},
+							{
+								"name": "Vento Sul"
+							},
+							{
+								"name": "Areia Movediça"
+							},
+							{
+								"name": "Balanço do Mar",
+								"cover": {
+									"mbid": "5d4c3b2a-1f0e-4d9c-ab7a-6f5e4d3c2b1a",
+									"name": "Tropicália Express",
+									"sortName": "Tropicália Express",
+									"disambiguation": "Brazilian band, 1970s",
+									"url": "https://www.setlist.fm/setlists/tropicalia-express-5d4c3b2a.html"
+								}
+							},
+							{
+								"name": "Domingo Azul"
+							},
+							{
+								"name": "Ressaca"
+							}
+						]
+					},
+					{
+						"encore": 1,
+						"song": [
+							{
+								"name": "Maresia"
+							},
+							{
+								"name": "Quebra-Mar"
+							}
+						]
+					}
+				]
+			},
+			"url": "https://www.setlist.fm/setlist/mare-alta/2016/opiniao-porto-alegre-brazil-d8189124.html"
+		}
+	]
+}

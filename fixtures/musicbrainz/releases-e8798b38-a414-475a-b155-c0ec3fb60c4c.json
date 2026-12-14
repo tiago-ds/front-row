@@ -1,0 +1,138 @@
+{
+	"release-count": 1,
+	"release-offset": 0,
+	"releases": [
+		{
+			"id": "2c1ab440-0e24-4cb6-87b6-9fc1506f258f",
+			"title": "Serra Acima",
+			"status": "Official",
+			"status-id": "7f98c870-44f7-4f6d-9d93-4099a94a3d42",
+			"date": "2017-09-01",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 8,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "6e983fa7-5ea5-4edc-9c4e-611b9e1298c4",
+							"number": "1",
+							"position": 1,
+							"title": "Serra Acima",
+							"length": 174000,
+							"recording": {
+								"id": "76a2e5be-e260-420c-ac87-17bb33f56751",
+								"title": "Serra Acima",
+								"length": 174000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "eda900a6-6d49-49ba-aae6-462ba6d1a734",
+							"number": "2",
+							"position": 2,
+							"title": "Fumaça",
+							"length": 297000,
+							"recording": {
+								"id": "0a5d849b-00c2-417d-ad00-3d346cf67972",
+								"title": "Fumaça",
+								"length": 328000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "834a0c4e-62c8-426c-bd61-071681c6bf9c",
+							"number": "3",
+							"position": 3,
+							"title": "Pinheiral",
+							"length": 258000,
+							"recording": {
+								"id": "4fa92fac-c5b3-4e12-863e-7b7da5d99205",
+								"title": "Pinheiral",
+								"length": 199000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "74887072-fafc-4073-a717-fa6c33e42dfc",
+							"number": "4",
+							"position": 4,
+							"title": "Geada",
+							"length": 204000,
+							"recording": {
+								"id": "862e7b45-9da2-4916-b1bc-5e78b4882a40",
+								"title": "Geada",
+								"length": 150000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "2d78cc3f-b543-4e10-8c7f-f92c6eda0284",
+							"number": "5",
+							"position": 5,
+							"title": "Rua XV",
+							"length": 236000,
+							"recording": {
+								"id": "7bdcf8c1-3482-49a1-bb00-8d362e2de0c8",
+								"title": "Rua XV",
+								"length": 295000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "823c76c2-9554-49aa-bff8-4acbffd7b5a8",
+							"number": "6",
+							"position": 6,
+							"title": "Inverno Inteiro",
+							"length": 200000,
+							"recording": {
+								"id": "08ddeacf-9dc1-4336-8b20-46f3e628f21c",
+								"title": "Inverno Inteiro",
+								"length": 321000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "9036aefc-80b7-45c7-861a-ff093929cab8",
+							"number": "7",
+							"position": 7,
+							"title": "Garoa",
+							"length": 286000,
+							"recording": {
+								"id": "3a99142c-ae55-4f62-8528-fe9280026db7",
+								"title": "Garoa",
+								"length": 269000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "6bc90d89-da5e-4de6-b385-cab52d52189b",
+							"number": "8",
+							"position": 8,
+							"title": "Estação",
+							"length": 268000,
+							"recording": {
+								"id": "176eaa87-2b24-4b90-bbf4-ead20882a4d6",
+								"title": "Estação",
+								"length": 164000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"release-group-count": 2,
+	"release-group-offset": 0,
+	"release-groups": [
+		{
+			"id": "32285cce-e8d3-43a3-bee3-f72e8b02de98",
+			"title": "Calor",
+			"primary-type": "EP",
+			"primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+			"secondary-types": [],
+			"secondary-type-ids": [],
+			"first-release-date": "2019-01-18",
+			"disambiguation": ""
+		},
+		{
+			"id": "287f9e91-48df-4a6a-9a4b-24ffa829a02a",
+			"title": "Brisa",
+			"primary-type": "Album",
+			"primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+			"secondary-types": [],
+			"secondary-type-ids": [],
+			"first-release-date": "2023-10-06",
+			"disambiguation": ""
+		}
+	]
+}

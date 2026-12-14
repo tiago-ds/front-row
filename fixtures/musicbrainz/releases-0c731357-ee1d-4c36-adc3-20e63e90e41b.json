@@ -1,0 +1,194 @@
+{
+	"release-count": 1,
+	"release-offset": 0,
+	"releases": [
+		{
+			"id": "fba83b90-cedb-4a2e-9dd6-4d6193b8b942",
+			"title": "Farol",
+			"status": "Official",
+			"status-id": "34eb4544-4be4-4736-8a9d-819660b0d723",
+			"date": "2024-03-15",
+			"country": "BR",
+			"disambiguation": "",
+			"media": [
+				{
+					"position": 1,
+					"format": "Digital Media",
+					"title": "",
+					"track-count": 12,
+					"track-offset": 0,
+					"tracks": [
+						{
+							"id": "401f995f-8b6e-4966-8820-978eef8e3eca",
+							"number": "1",
+							"position": 1,
+							"title": "Farol",
+							"length": 324000,
+							"recording": {
+								"id": "951f0301-7c24-4611-a8ab-8bc002c62477",
+								"title": "Farol",
+								"length": 167000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "33af0da0-638f-430e-b9bb-3452bce6edd8",
+							"number": "2",
+							"position": 2,
+							"title": "Holofote",
+							"length": 151000,
+							"recording": {
+								"id": "8a18996b-0680-4aae-9bb3-023a5020a6f7",
+								"title": "Holofote",
+								"length": 316000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "949ead5b-bbbd-4a1f-b93a-97300a89c351",
+							"number": "3",
+							"position": 3,
+							"title": "Volta pra Casa",
+							"length": 229000,
+							"recording": {
+								"id": "f2d1551c-8be3-414d-9e8b-f3f4b5afdefe",
+								"title": "Volta pra Casa",
+								"length": 205000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "d54d12cc-cd5c-4f30-b8bb-7ea95235631a",
+							"number": "4",
+							"position": 4,
+							"title": "Sinaleiro",
+							"length": 303000,
+							"recording": {
+								"id": "bf83c44e-37b5-4a57-ba96-e7b96996d52b",
+								"title": "Sinaleiro",
+								"length": 228000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "a090e4e5-60be-4cb4-9968-0dc3d13979c5",
+							"number": "5",
+							"position": 5,
+							"title": "Navegante",
+							"length": 238000,
+							"recording": {
+								"id": "7def21d5-8b2d-48d5-90f0-28d7555d0fb2",
+								"title": "Navegante",
+								"length": 310000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "6b9b8aa4-b5fe-4a2a-b4a5-1a83425cd00b",
+							"number": "6",
+							"position": 6,
+							"title": "Âncora",
+							"length": 245000,
+							"recording": {
+								"id": "7f7ffe64-a81c-4348-98c7-46736cd95e08",
+								"title": "Âncora",
+								"length": 272000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "293e1f47-5296-414c-8a20-288821553004",
+							"number": "7",
+							"position": 7,
+							"title": "Luz Baixa",
+							"length": 317000,
+							"recording": {
+								"id": "c0409e6d-4c67-4b7b-bb21-c1a09b81b080",
+								"title": "Luz Baixa",
+								"length": 219000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "ccffd635-c9c4-436b-9806-c4e75245d14a",
+							"number": "8",
+							"position": 8,
+							"title": "Tempestade",
+							"length": 330000,
+							"recording": {
+								"id": "e782fb76-ab3d-4f75-a061-3e45b7140422",
+								"title": "Tempestade",
+								"length": 238000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "5477b496-dbbc-41f4-9861-93186ebaa7e1",
+							"number": "9",
+							"position": 9,
+							"title": "Mar Aberto",
+							"length": 250000,
+							"recording": {
+								"id": "813e9a84-5a19-44de-8f17-efc7f13ae427",
+								"title": "Mar Aberto",
+								"length": 283000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "fe662f1f-46f8-4b83-94c9-7dae4ccd2c17",
+							"number": "10",
+							"position": 10,
+							"title": "Constelação",
+							"length": 196000,
+							"recording": {
+								"id": "2e7af3df-8591-492b-85c6-efe6c2579885",
+								"title": "Constelação",
+								"length": 299000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "1c14a211-3850-4e64-8886-a85c9fc6d6b3",
+							"number": "11",
+							"position": 11,
+							"title": "Velas",
+							"length": 222000,
+							"recording": {
+								"id": "95f19add-5dfc-4225-8715-894526b0d0d4",
+								"title": "Velas",
+								"length": 260000,
+								"video": false,
+								"disambiguation": ""
+							}
+						},
+						{
+							"id": "51771324-39b2-4142-b79c-a9e950360e78",
+							"number": "12",
+							"position": 12,
+							"title": "Até o Fim",
+							"length": 311000,
+							"recording": {
+								"id": "8a498a72-5f83-4456-b71a-cc1fb38e9d6d",
+								"title": "Até o Fim",
+								"length": 294000,
+								"video": false,
+								"disambiguation": ""
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}
