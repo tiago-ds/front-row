@@ -99,7 +99,7 @@ export interface CatalogAlbum {
 	tracks: CatalogTrack[];
 }
 
-/** Studio albums and EPs, one edition each, songs deduplicated by key (earliest album wins). */
+/** Studio albums and EPs, one edition each, songs deduplicated by key (albums before EPs, earliest first); releases left empty are dropped. */
 export interface Catalog {
 	artistMbid: string;
 	/** Sorted by first release date (oldest first), then title. */

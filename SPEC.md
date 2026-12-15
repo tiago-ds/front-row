@@ -111,7 +111,7 @@ interface CatalogAlbum {
 	year?: number;
 	tracks: CatalogTrack[];
 }
-/** Studio albums and EPs, one edition each, songs deduplicated by key (earliest album wins). */
+/** Studio albums and EPs, one edition each, songs deduplicated by key (albums before EPs, earliest first); releases left empty are dropped. */
 interface Catalog {
 	artistMbid: string;
 	albums: CatalogAlbum[];
@@ -139,7 +139,7 @@ Table-driven tests with real-world-looking cases are required.
 
 - setlist.fm REST 1.0 (`https://api.setlist.fm/rest/1.0`, docs `https://api.setlist.fm/docs/1.0/index.html`), headers `x-api-key` and `Accept: application/json`. 20 setlists per page, newest first. Rate limit about 2 requests per second plus a daily cap: the app never fires setlist requests in parallel.
 - MusicBrainz WS/2 (`https://musicbrainz.org/ws/2`, `fmt=json`), at most 1 request per second, `User-Agent: FrontRow/0.1 ( https://frontrow.tiago-campelo.dev )`.
-  - Catalog: browse release groups of the artist with `type=album|ep`; keep those with no secondary types (no live, compilation, remix, soundtrack, demo…). For each, browse its releases with `inc=recordings`, keep the earliest `status=official` release and take its tracks. Merge into `Catalog`, deduplicating songs by `songKey` (earliest album keeps the song).
+  - Catalog: browse release groups of the artist with `type=album|ep`; keep those with no secondary types (no live, compilation, remix, soundtrack, demo…). For each, browse its releases with `inc=recordings`, keep the earliest `status=official` release and take its tracks. Merge into `Catalog`, deduplicating songs by `songKey`: albums claim songs before EPs, each oldest first, so a song sits on its earliest album and on an EP only if it never made an album; a release left with no song of its own is dropped.
 - Attribution: every view that shows setlist data links to the setlist on setlist.fm and the footer credits setlist.fm and MusicBrainz.
 
 ## Worker API (`worker/`)

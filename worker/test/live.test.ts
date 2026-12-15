@@ -247,6 +247,6 @@ describe('MusicBrainz catalog (live mode, stubbed fetch)', () => {
 		await again.arrayBuffer();
 		expect(requests).toHaveLength(count);
 		const { keys } = await env.CATALOG.list();
-		expect(keys.map((k) => k.name)).toEqual([`catalog:v1:live:${MARE}`]);
+		expect(keys.map((k) => k.name)).toEqual([`catalog:v2:live:${MARE}`]);
 	});
 });

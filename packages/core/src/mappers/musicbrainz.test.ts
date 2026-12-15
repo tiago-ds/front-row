@@ -76,7 +76,7 @@ describe('pickEarliestOfficialRelease', () => {
 });
 
 describe('buildCatalog', () => {
-	it('numbers tracks across media and dedups by songKey, earliest album first', () => {
+	it('numbers tracks across media and lets albums claim songs before EPs', () => {
 		const multiDisc: RawMbRelease = {
 			id: 'r2',
 			title: 'Two',
@@ -104,7 +104,7 @@ describe('buildCatalog', () => {
 				group({ id: 'g2', title: 'Second', 'first-release-date': '2021' }),
 				group({ id: 'g1', title: 'First', 'first-release-date': '2019-05', 'primary-type': 'EP' })
 			],
-			{ g1: [release('r1', '2019-05-01', 'Official', ['One'])], g2: [multiDisc] },
+			{ g1: [release('r1', '2019-05-01', 'Official', ['One', 'Only Here'])], g2: [multiDisc] },
 			'2026-01-01T00:00:00.000Z'
 		);
 		expect(catalog).toEqual({
@@ -116,7 +116,8 @@ describe('buildCatalog', () => {
 					title: 'First',
 					type: 'ep',
 					year: 2019,
-					tracks: [{ title: 'One', key: 'one', position: 1 }]
+					// "One" came out first on the EP, but its album version claims it.
+					tracks: [{ title: 'Only Here', key: 'only here', position: 2 }]
 				},
 				{
 					mbid: 'g2',
@@ -125,11 +126,33 @@ describe('buildCatalog', () => {
 					year: 2021,
 					tracks: [
 						{ title: 'Two', key: 'two', position: 1 },
+						{ title: 'One (Live)', key: 'one', position: 2 },
 						{ title: 'Three', key: 'three', position: 3 }
 					]
 				}
 			]
 		});
+	});
+
+	it('keeps a song on the earliest album and drops releases left without songs', () => {
+		const catalog = buildCatalog(
+			'artist',
+			[
+				group({ id: 'a1', title: 'Demo Album', 'first-release-date': '2011' }),
+				group({ id: 'a2', title: 'Debut', 'first-release-date': '2012' }),
+				group({ id: 'e1', title: 'Single EP', 'first-release-date': '2013', 'primary-type': 'EP' })
+			],
+			{
+				a1: [release('r1', '2011', 'Official', ['Holding On', 'Guns'])],
+				a2: [release('r2', '2012', 'Official', ['Holding On', 'Car Radio'])],
+				e1: [release('r3', '2013', 'Official', ['Car Radio (Radio Edit)'])]
+			},
+			'2026-01-01T00:00:00.000Z'
+		);
+		expect(catalog.albums.map((a) => [a.title, a.tracks.map((t) => t.key)])).toEqual([
+			['Demo Album', ['holding on', 'guns']],
+			['Debut', ['car radio']]
+		]);
 	});
 
 	it('builds the Maré Alta catalog from the fixtures', () => {
@@ -147,10 +170,10 @@ describe('buildCatalog', () => {
 		expect(new Set(keys).size).toBe(keys.length);
 		expect(keys.length).toBeGreaterThanOrEqual(45);
 		expect(keys.length).toBeLessThanOrEqual(50);
-		// "Ressaca" stays on the EP, not on Água Viva.
+		// "Ressaca" came out on the EP first, but Água Viva, an album, claims it.
 		const agua = catalog.albums[1]!;
-		expect(agua.tracks.map((t) => t.key)).not.toContain('ressaca');
-		expect(catalog.albums[0]!.tracks.map((t) => t.key)).toContain('ressaca');
+		expect(agua.tracks.map((t) => t.key)).toContain('ressaca');
+		expect(catalog.albums[0]!.tracks.map((t) => t.key)).not.toContain('ressaca');
 		// Deluxe bonus tracks and the earlier promo release are not used.
 		const cidade = catalog.albums[2]!;
 		expect(cidade.tracks).toHaveLength(11);

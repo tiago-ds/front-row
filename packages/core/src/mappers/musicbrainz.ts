@@ -1,5 +1,5 @@
 import { songKey } from '../normalize';
-import type { Catalog, CatalogAlbum, CatalogTrack } from '../types';
+import type { Catalog, CatalogAlbum } from '../types';
 import type { RawMbRelease, RawMbReleaseGroup, RawMbReleaseGroupBrowse } from './musicbrainz.raw';
 
 /** Primary types Front Row treats as studio releases, mapped to the domain album type. */
@@ -44,9 +44,10 @@ function releaseTracks(release: RawMbRelease): { title: string; position: number
 
 /**
  * Builds the `Catalog` from studio release groups and the releases browsed for each of them:
- * one edition per group (earliest official release), albums sorted oldest first, songs
- * deduplicated by `songKey` so the earliest album keeps each song. Groups without an official
- * release are left out.
+ * one edition per group (earliest official release), sorted oldest first. Songs are
+ * deduplicated by `songKey`: albums claim songs before EPs (each in date order), so a song lives
+ * on its earliest album and only on an EP when it never made an album. Groups without an official
+ * release, and releases left with no song of their own, are left out.
  */
 export function buildCatalog(
 	artistMbid: string,
@@ -60,30 +61,35 @@ export function buildCatalog(
 			a.title.localeCompare(b.title)
 	);
 
-	const seen = new Set<string>();
-	const albums: CatalogAlbum[] = [];
+	const candidates: { album: CatalogAlbum; release: RawMbRelease }[] = [];
 	for (const group of studio) {
 		const release = pickEarliestOfficialRelease(releasesByGroup[group.id] ?? []);
 		if (!release) continue;
-
-		const tracks: CatalogTrack[] = [];
-		for (const { title, position } of releaseTracks(release)) {
-			const key = songKey(title);
-			if (key === '' || seen.has(key)) continue;
-			seen.add(key);
-			tracks.push({ title, key, position });
-		}
-
 		const album: CatalogAlbum = {
 			mbid: group.id,
 			title: group.title,
 			type: PRIMARY_TYPES[(group['primary-type'] ?? '').toLowerCase()] ?? 'album',
-			tracks
+			tracks: []
 		};
 		const year = Number.parseInt(group['first-release-date'] || release.date || '', 10);
 		if (Number.isFinite(year)) album.year = year;
-		albums.push(album);
+		candidates.push({ album, release });
 	}
 
+	// Albums claim their songs first, then EPs; within each kind, oldest first.
+	const seen = new Set<string>();
+	for (const type of ['album', 'ep'] as const) {
+		for (const { album, release } of candidates) {
+			if (album.type !== type) continue;
+			for (const { title, position } of releaseTracks(release)) {
+				const key = songKey(title);
+				if (key === '' || seen.has(key)) continue;
+				seen.add(key);
+				album.tracks.push({ title, key, position });
+			}
+		}
+	}
+
+	const albums = candidates.map(({ album }) => album).filter((album) => album.tracks.length > 0);
 	return { artistMbid, albums, builtAt };
 }

@@ -22,7 +22,8 @@ export const TTL = {
 const CACHE_VERSION = 'v1';
 
 /** Bump when the stored `Catalog` format changes; old KV entries are then rebuilt. */
-export const CATALOG_KV_PREFIX = 'catalog:v1';
+// v2: albums claim songs before EPs and empty releases are dropped (see buildCatalog).
+export const CATALOG_KV_PREFIX = 'catalog:v2';
 
 /** Header telling whether a response came from the cache (`HIT`) or upstream (`MISS`). */
 export const CACHE_STATUS_HEADER = 'X-Cache';
