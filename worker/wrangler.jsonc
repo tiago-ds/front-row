@@ -6,10 +6,10 @@
 	"observability": { "enabled": true },
 	"kv_namespaces": [
 		{
-			// Built MusicBrainz catalogs (30 days). Create it with `npx wrangler kv namespace create CATALOG`
-			// and put the returned id here before the first deploy. Local dev and tests ignore the id.
+			// Built MusicBrainz catalogs (30 days). Created with `npx wrangler kv namespace create CATALOG`;
+			// a fork must create its own and replace the id. Local dev and tests ignore it.
 			"binding": "CATALOG",
-			"id": "00000000000000000000000000000000"
+			"id": "f969d8150fec42c2a9b295f96dc49747"
 		}
 	],
 	"vars": {

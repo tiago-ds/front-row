@@ -11,6 +11,7 @@ import {
 } from '@front-row/core';
 import { ApiError } from '../errors';
 import { expectObject, getJson, mapOrFail, type UpstreamDeps } from './http';
+import { MUSICBRAINZ_USER_AGENT } from './musicbrainz';
 
 /** Base URL of the setlist.fm REST API 1.0. */
 export const SETLISTFM_BASE = 'https://api.setlist.fm/rest/1.0';
@@ -28,13 +29,17 @@ export class SetlistFmClient {
 	) {}
 
 	private async get(path: string, query: Record<string, string> = {}): Promise<unknown> {
-		if (!this.apiKey)
+		// Trimmed because a key pasted into `wrangler secret put` easily carries a stray space or newline.
+		const apiKey = this.apiKey?.trim();
+		if (!apiKey)
 			throw new ApiError('internal_error', 'SETLISTFM_API_KEY is not configured on the worker');
 		const url = new URL(SETLISTFM_BASE + path);
 		for (const [name, value] of Object.entries(query)) url.searchParams.set(name, value);
 		return getJson(this.deps, NAME, url.toString(), {
-			'x-api-key': this.apiKey,
-			Accept: 'application/json'
+			'x-api-key': apiKey,
+			Accept: 'application/json',
+			// Same identification as for MusicBrainz; requests without a User-Agent may be refused.
+			'User-Agent': MUSICBRAINZ_USER_AGENT
 		});
 	}
 
