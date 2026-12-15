@@ -8,7 +8,6 @@ import {
 	heatmapRows,
 	latestLeader,
 	lowestPoint,
-	positionExtremes,
 	shareGeometry,
 	sparklineGeometry,
 	truncate,
@@ -64,13 +63,6 @@ describe('position heatmap shaping', () => {
 		expect(heatOpacity(0, 10)).toBe(0);
 		expect(heatOpacity(10, 10)).toBe(1);
 		expect(heatOpacity(1, 1000)).toBe(0.15);
-	});
-
-	it('finds the usual opener and closer', () => {
-		const { opener, closer } = positionExtremes(matrix);
-		expect(opener?.key).toBe('a');
-		expect(closer?.key).toBe('c');
-		expect(positionExtremes({ sampleSize: 0, bins: 3, rows: [] })).toEqual({});
 	});
 });
 

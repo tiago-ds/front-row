@@ -20,7 +20,6 @@
 		RegionalSongs,
 		SongEvents,
 		VariationLine,
-		positionExtremes,
 		variationMood
 	} from '#lib/components/charts/artist/index.ts';
 	import { EmptyState } from '#lib/components/ui/index.ts';
@@ -142,7 +141,9 @@
 			eyebrow={m.tonight_positions_eyebrow()}
 			result={positions}
 			finding={(r) => {
-				const { opener, closer } = positionExtremes(r);
+				// Opener and closer of the whole show: the closer is the last song of the night,
+				// so it is often an encore song (shown in the heatmap's encore column).
+				const { opener, closer } = r;
 				if (opener && closer && opener.key !== closer.key)
 					return m.tonight_positions_finding({ opener: opener.title, closer: closer.title });
 				if (opener) return m.tonight_positions_finding_open({ opener: opener.title });

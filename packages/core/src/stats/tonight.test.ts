@@ -29,9 +29,11 @@ describe('songChances', () => {
 		expect(result.songs.map((s) => [s.key, s.plays, s.tags])).toEqual([
 			['a', 3, ['opener']],
 			['b', 3, []],
-			['c', 3, ['closer']],
-			['d', 3, ['encore']],
-			['e', 1, ['encore']]
+			['c', 3, []],
+			// "D" is the last song of two of the three shows (s1, s3), so it closes the night.
+			['d', 3, ['closer', 'encore']],
+			// "E" ended the only show it was in.
+			['e', 1, ['closer', 'encore']]
 		]);
 		expect(result.songs[0]).toMatchObject({ chance: 1, lastPlayed: '2020-01-03', isCover: false });
 		expect(result.songs[4]!.chance).toBeCloseTo(1 / 3);
@@ -89,7 +91,12 @@ describe('songChances', () => {
 		expect(chances).toEqual([...chances].sort((a, b) => b - a));
 		expect(result.songs.find((s) => s.key === 'mare cheia')!.tags).toContain('new');
 		expect(result.songs.find((s) => s.key === 'farol')!.tags).toContain('opener');
-		expect(result.songs.find((s) => s.key === 'mar aberto')!.tags).toContain('closer');
+		// "Mar Aberto" closes the main set, but the night ends in the encore: the closer is the
+		// show's last song, the same one positionMatrix names.
+		const closer = positionMatrix(window).closer!.key;
+		expect(closer).not.toBe('mar aberto');
+		expect(result.songs.find((s) => s.key === closer)!.tags).toContain('closer');
+		expect(result.songs.find((s) => s.key === 'mar aberto')!.tags).not.toContain('closer');
 		expect(result.songs.find((s) => s.key === 'ate o fim')!.tags).toContain('encore');
 		expect(result.songs.find((s) => s.key === 'fumaca')!.isCover).toBe(true);
 		expect(result.songs.some((s) => s.key.includes('sinal de nevoa'))).toBe(false);
@@ -168,6 +175,17 @@ describe('positionMatrix', () => {
 			['d', 1, [0, 0, 0, 1], 0],
 			['e', 2, [0, 0, 0, 0], 2]
 		]);
+	});
+
+	it('names the show opener and closer, encores included', () => {
+		const result = positionMatrix([
+			show('1', '2020-01-01', [tape('Intro'), 'A', 'B', 'C', enc('Trees'), tape('Outro')]),
+			show('2', '2020-01-02', ['A', 'C', enc('Trees')]),
+			show('3', '2020-01-03', ['B', 'A', 'C'])
+		]);
+		// Tape songs never count, and "C" closes every main set but "Trees" ends most shows.
+		expect(result.opener).toEqual({ key: 'a', title: 'A', shows: 2, rate: 2 / 3 });
+		expect(result.closer).toEqual({ key: 'trees', title: 'Trees', shows: 2, rate: 2 / 3 });
 	});
 
 	it('rejects a bad bin count and handles empty input', () => {

@@ -18,7 +18,8 @@ export interface SongChance {
 	/** ISO date of the latest play in the window. */
 	lastPlayed: string;
 	/**
-	 * `opener` opened ≥ 40% of the shows it was in, `closer` closed the main set ≥ 40%,
+	 * `opener` opened ≥ 40% of the shows it was in, `closer` ended ≥ 40% of them (encores
+	 * included, like `positionMatrix`'s closer),
 	 * `encore` in an encore ≥ 50%, `rarity` chance < 10%, `new` first ever play inside the window
 	 * (only when `history` is given).
 	 */
@@ -78,8 +79,8 @@ export function songChances(window: Setlist[], history?: Setlist[]): SongChances
 	for (const show of shows) {
 		const counted = countedSongs(show);
 		const opener = counted[0]?.key;
-		// The closer is the last song of the main set; a show without a main set has none.
-		const closer = counted.findLast((song) => song.encore === 0)?.key;
+		// The closer is the last song of the night, encores included (as in positionMatrix).
+		const closer = counted.at(-1)?.key;
 		const inEncore = new Set(counted.filter((song) => song.encore > 0).map((song) => song.key));
 		for (const { song } of distinctSongs(show)) {
 			let acc = stats.get(song.key);
@@ -200,11 +201,28 @@ export interface PositionRow {
 	encore: number;
 }
 
+/** The song that most often starts or ends the whole show. */
+export interface ShowEdge {
+	key: string;
+	title: string;
+	/** Valid shows it started (or ended). */
+	shows: number;
+	/** shows / sampleSize, 0..1. */
+	rate: number;
+}
+
 /** Result of `positionMatrix`. */
 export interface PositionMatrixResult extends WithSampleSize {
 	bins: number;
 	/** Sorted by mean position. */
 	rows: PositionRow[];
+	/** The song most often first in the show. */
+	opener?: ShowEdge;
+	/**
+	 * The song most often last in the show, encores included: when the show ends with an
+	 * encore, that is the encore's last song, not the main set's.
+	 */
+	closer?: ShowEdge;
 }
 
 /**
@@ -217,8 +235,16 @@ export function positionMatrix(window: Setlist[], bins = 10): PositionMatrixResu
 	const shows = validChronological(window);
 	const rows = new Map<string, PositionRow & { positionSum: number }>();
 	const titles = new TitleTally();
+	const firsts = new Map<string, number>();
+	const lasts = new Map<string, number>();
 
 	for (const show of shows) {
+		const counted = countedSongs(show);
+		const first = counted[0]?.key;
+		const last = counted.at(-1)?.key;
+		if (first) firsts.set(first, (firsts.get(first) ?? 0) + 1);
+		if (last) lasts.set(last, (lasts.get(last) ?? 0) + 1);
+
 		// Positions are relative to the main set, so the bins span it from first to last song;
 		// encore plays have their own column.
 		const mainLength = countedSongs(show).filter((song) => song.encore === 0).length;
@@ -252,11 +278,31 @@ export function positionMatrix(window: Setlist[], bins = 10): PositionMatrixResu
 	const sorted = [...rows.values()].sort(
 		(a, b) => a.positionSum / a.plays - b.positionSum / b.plays || compareStr(a.key, b.key)
 	);
-	return {
+	const result: PositionMatrixResult = {
 		sampleSize: shows.length,
 		bins,
 		rows: sorted.map(({ positionSum: _, ...row }) => ({ ...row, title: titles.title(row.key) }))
 	};
+	const edge = (counts: Map<string, number>): ShowEdge | undefined => {
+		// Most shows wins; ties go to the smaller key so the result is deterministic.
+		let best: [string, number] | undefined;
+		for (const entry of counts) {
+			if (
+				!best ||
+				entry[1] > best[1] ||
+				(entry[1] === best[1] && compareStr(entry[0], best[0]) < 0)
+			)
+				best = entry;
+		}
+		if (!best) return undefined;
+		const [key, count] = best;
+		return { key, title: titles.title(key), shows: count, rate: count / shows.length };
+	};
+	const opener = edge(firsts);
+	const closer = edge(lasts);
+	if (opener) result.opener = opener;
+	if (closer) result.closer = closer;
+	return result;
 }
 
 /** Similarity of one show to the previous valid show. */

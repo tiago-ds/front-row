@@ -40,22 +40,6 @@ export function heatOpacity(count: number, plays: number): number {
 	return Math.max(0.15, Math.sqrt(Math.min(1, count / plays)));
 }
 
-/** The song most often in the first bin and the one most often in the last bin of the main set. */
-export function positionExtremes(matrix: PositionMatrixResult): {
-	opener?: PositionRow;
-	closer?: PositionRow;
-} {
-	const last = matrix.bins - 1;
-	let opener: PositionRow | undefined;
-	let closer: PositionRow | undefined;
-	for (const row of matrix.rows) {
-		if ((row.counts[0] ?? 0) > 0 && (!opener || row.counts[0] > opener.counts[0])) opener = row;
-		if ((row.counts[last] ?? 0) > 0 && (!closer || row.counts[last] > closer.counts[last]))
-			closer = row;
-	}
-	return { opener, closer };
-}
-
 // ---------------------------------------------------------------- variation index
 
 /** How much the set changes, from the mean similarity: steady ≥ 75%, rotating ≥ 50%, shuffled. */
