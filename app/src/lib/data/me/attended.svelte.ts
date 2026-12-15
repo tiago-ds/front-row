@@ -98,7 +98,13 @@ let instance: AttendedList | undefined;
 /** The app-wide attended list, loaded from IndexedDB on first use (browser only). */
 export function attendedList(): AttendedList {
 	if (!instance) {
-		instance = new AttendedList();
+		// Created in its own effect root: the list outlives the component that first asks for it,
+		// and a `$derived` (like `ids`) made during a component's setup dies with that component.
+		let created: AttendedList | undefined;
+		$effect.root(() => {
+			created = new AttendedList();
+		});
+		instance = created ?? new AttendedList();
 		instance.load().catch(() => undefined);
 	}
 	return instance;

@@ -66,14 +66,18 @@ export class ShowPicker {
 		this.#fetchPage = fetchPage;
 	}
 
-	/** Shows of the window, newest first, deduplicated by id. */
-	readonly setlists = $derived.by(() => {
+	/**
+	 * Shows of the window, newest first, deduplicated by id. A getter, not `$derived`: the picker
+	 * outlives the component that first creates it, and a `$derived` made during a component's
+	 * setup is torn down with that component, so it would stop updating after the /me swap.
+	 */
+	get setlists(): Setlist[] {
 		const seen: Record<string, true> = {};
 		return this.windowPages
 			.flat()
 			.slice(this.skipped)
 			.filter((s) => !seen[s.id] && (seen[s.id] = true));
-	});
+	}
 
 	/**
 	 * Years to jump to, newest first: from the newest show's year down to the oldest show's,
