@@ -23,6 +23,11 @@ export default defineConfig({
 			outdir: './src/lib/paraglide',
 			// No URL prefixes: the choice is remembered in localStorage, then the browser language.
 			strategy: ['localStorage', 'preferredLanguage', 'baseLocale'],
+			// One physical output for `vite dev`, `vite build` and the `i18n` script (the CLI's
+			// default). Left to its defaults the plugin writes "locale-modules" when serving and
+			// "virtual-modules" when building, into the same folder: a build under a running dev
+			// server rewrites src/lib/paraglide with imports only the build can resolve.
+			outputStructure: 'message-modules',
 			emitTsDeclarations: true
 		})
 	],

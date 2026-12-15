@@ -25,6 +25,10 @@
 
 Per workspace: `npm run <script> -w packages/core|worker|app`, e.g. `npm run test:watch -w packages/core`, `npm run dev -w worker` (worker against the real setlist.fm, needs `.dev.vars`), `npm run dev:mock -w worker`.
 
+## Paraglide output
+
+`app/src/lib/paraglide/` is generated (git-ignored) and written by three tools: the Vite plugin under `npm run dev`, the same plugin under `npm run build`, and the `i18n` script (`paraglide-js compile`, run by `typecheck`). `app/vite.config.ts` pins the plugin to `outputStructure: 'message-modules'`, the CLI's default, so all three write the same physical files. Left to its defaults the plugin writes `locale-modules` when serving and `virtual-modules` when building, into the same folder, and a build run next to a dev server would leave it importing `virtual:paraglide/...` ids that only the build resolves (every page then fails with a 500). If the folder ever looks wrong, `npm run i18n -w app` regenerates it.
+
 ## Mock mode
 
 `MOCK_UPSTREAM=1` (set by `npm run dev` and by the worker tests) makes the worker answer every route from `fixtures/` with no network and no key. The data is a made-up Brazilian band, **Maré Alta** (`3f8a2c1e-5b7d-4e9a-8c6f-2d1b0a9e7c54`), with 63 setlists from 2016 to 2026, plus two smaller artists and two users:
@@ -71,6 +75,7 @@ app/src/
   lib/components/artist/   artist page pieces (header, history status, stat section, error state)
   lib/data/                artistHistory.svelte.ts (an artist's setlists, page by page), attempt.ts,
                            me/ (I Was There: IndexedDB storage, attended list, import/export, paging)
+  lib/share/               the /me share card: data shaping, words, Canvas 2D drawing, text fitting
   routes/                  /, /artist/[mbid], /artist/[mbid]/history, /me, /me/artist/[mbid], /me/compare
 app/e2e/                   Playwright smoke tests and the screenshot pass (`npm run e2e`)
 app/messages/              en.json, pt-br.json (Paraglide)
