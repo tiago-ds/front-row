@@ -63,13 +63,31 @@ swapping its empty state for the overview after the first tick.
 		void p.open(next);
 	}
 
+	/** Longest wait between a tick and the remount it causes for the focus to be given back. */
+	const REFOCUS_WINDOW_MS = 3000;
+	let root: HTMLDivElement | undefined = $state();
+
+	// On mount only: if this component replaces the one where a show was just ticked (the /me
+	// swap), focus that show's checkbox again and bring it back into view.
+	$effect(() => {
+		const last = p.lastToggled;
+		p.lastToggled = null;
+		if (!root || !last || Date.now() - last.at > REFOCUS_WINDOW_MS) return;
+		const box = root.querySelector<HTMLInputElement>(
+			`input[data-setlist-id="${CSS.escape(last.id)}"]`
+		);
+		if (!box) return;
+		box.focus({ preventScroll: true });
+		box.scrollIntoView({ block: 'center' });
+	});
+
 	function chooseYear(event: Event) {
 		const value = (event.currentTarget as HTMLSelectElement).value;
 		void p.jump(value ? Number(value) : null);
 	}
 </script>
 
-<div class="flex flex-col gap-4">
+<div bind:this={root} class="flex flex-col gap-4">
 	{#if !p.artist}
 		<form role="search" class="flex flex-col gap-2" onsubmit={submit}>
 			<label for="{id}-q" class="font-display text-sm font-extrabold tracking-widest uppercase">
@@ -242,7 +260,10 @@ swapping its empty state for the overview after the first tick.
 									<ShowCheckRow
 										{setlist}
 										checked={list.has(setlist.id)}
-										ontoggle={(s) => list.toggle(s)}
+										ontoggle={(s) => {
+											p.lastToggled = { id: s.id, at: Date.now() };
+											void list.toggle(s);
+										}}
 									/>
 								{/each}
 							</ul>

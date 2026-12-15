@@ -56,6 +56,12 @@ export class ShowPicker {
 	busy = $state<PickerBusy>(null);
 	/** What stopped the last action, if it failed. */
 	error = $state<unknown>(null);
+	/**
+	 * The show just ticked or unticked, and when. The first tick on an empty /me swaps the page
+	 * and remounts the picker's component; the new one gives this show back its focus and scroll
+	 * position instead of leaving the visitor at the top of the page.
+	 */
+	lastToggled: { id: string; at: number } | null = null;
 
 	readonly #fetchPage: FetchSetlistPage;
 	#queue: Promise<unknown> = Promise.resolve();

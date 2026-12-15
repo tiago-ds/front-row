@@ -31,6 +31,7 @@ toggles the checkbox.
 	>
 		<input
 			id="{id}-check"
+			data-setlist-id={setlist.id}
 			type="checkbox"
 			{checked}
 			onchange={() => ontoggle(setlist)}

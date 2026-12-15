@@ -124,6 +124,9 @@ test('I Was There by hand: pick an artist, jump to a year, filter and tick a sho
 	await expect(page.getByRole('heading', { name: /where and when/i })).toBeVisible();
 	await expect(page.getByLabel(/jump to year/i)).toHaveValue('2019');
 	await expect(page.getByRole('checkbox').first()).toBeChecked();
+	// The swap remounts the picker: the ticked show keeps its focus and stays in view.
+	await expect(page.getByRole('checkbox').first()).toBeFocused();
+	await expect(page.getByRole('checkbox').first()).toBeInViewport();
 	// After the swap the picker must still follow a new year (it used to freeze on the old one).
 	await page.getByLabel(/filter by place/i).fill('');
 	await page.getByLabel(/jump to year/i).selectOption('2017');
