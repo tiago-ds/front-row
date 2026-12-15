@@ -19,7 +19,8 @@ export const TTL = {
 } as const;
 
 /** Bump when the shape of cached responses changes, so old entries are ignored. */
-const CACHE_VERSION = 'v1';
+// v2: setlists split medleys into their songs (splitMedley).
+const CACHE_VERSION = 'v2';
 
 /** Bump when the stored `Catalog` format changes; old KV entries are then rebuilt. */
 // v2: albums claim songs before EPs and empty releases are dropped (see buildCatalog).

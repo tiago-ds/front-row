@@ -135,6 +135,8 @@ Qualifiers are recognised inside `()`, `[]`, `{}` and after a spaced dash (`-`, 
 
 Table-driven tests with real-world-looking cases are required.
 
+Medleys: setlist.fm writes a medley as one entry with the songs joined by a spaced slash ("Morph / The Hype"). The mapper splits it (`splitMedley`) into one `PerformedSong` per song, each keeping the entry's tape flag, info, cover and encore; a slash without spaces ("AC/DC") does not split.
+
 ## Upstreams
 
 - setlist.fm REST 1.0 (`https://api.setlist.fm/rest/1.0`, docs `https://api.setlist.fm/docs/1.0/index.html`), headers `x-api-key` and `Accept: application/json`. 20 setlists per page, newest first. Rate limit about 2 requests per second plus a daily cap: the app never fires setlist requests in parallel.

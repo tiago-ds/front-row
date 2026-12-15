@@ -132,6 +132,33 @@ describe('mapSetlistFmSetlist', () => {
 		expect(isValidSetlist(empty)).toBe(false);
 	});
 
+	it('splits medleys into their songs, in order', () => {
+		const s = mapSetlistFmSetlist(
+			rawSetlist({
+				sets: {
+					set: [
+						{
+							song: [
+								{ name: 'Jumpsuit / City Walls', info: 'Medley' },
+								{ name: 'AC/DC Tribute' },
+								{ name: 'Morph /  The Hype / ', tape: false }
+							]
+						},
+						{ encore: 1, song: [{ name: 'Trees' }] }
+					]
+				}
+			})
+		);
+		expect(s.songs.map((song) => [song.name, song.key, song.encore, song.info])).toEqual([
+			['Jumpsuit', 'jumpsuit', 0, 'Medley'],
+			['City Walls', 'city walls', 0, 'Medley'],
+			['AC/DC Tribute', 'ac dc tribute', 0, undefined],
+			['Morph', 'morph', 0, undefined],
+			['The Hype', 'the hype', 0, undefined],
+			['Trees', 'trees', 1, undefined]
+		]);
+	});
+
 	it('treats 0/0 coordinates as unknown', () => {
 		const s = rawSetlist();
 		s.venue.city!.coords = { lat: 0, long: 0 };

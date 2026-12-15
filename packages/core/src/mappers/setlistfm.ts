@@ -51,7 +51,22 @@ function mapVenue(raw: RawSetlistFmVenue): Venue {
 	return { id: raw.id, name: raw.name, city: mapCity(raw.city) };
 }
 
-/** Maps a setlist.fm setlist to the domain `Setlist`, flattening sets and encores in order. */
+/**
+ * Splits a setlist.fm entry into the songs it stands for. Medleys are written as one entry with
+ * the songs joined by a spaced slash ("Morph / The Hype"); each song then counts on its own.
+ * Only a slash with spaces around it splits, so names like "AC/DC" or "24/7" stay whole.
+ */
+export const splitMedley = (name: string): string[] =>
+	name
+		.split(/\s+\/\s+/)
+		.map((part) => part.trim())
+		.filter((part) => part !== '');
+
+/**
+ * Maps a setlist.fm setlist to the domain `Setlist`, flattening sets and encores in order.
+ * Medley entries become one `PerformedSong` per song (see `splitMedley`), each keeping the
+ * entry's tape flag, info, cover and encore.
+ */
 export function mapSetlistFmSetlist(raw: RawSetlistFmSetlist): Setlist {
 	const songs: PerformedSong[] = [];
 	for (const set of raw.sets?.set ?? []) {
@@ -59,16 +74,18 @@ export function mapSetlistFmSetlist(raw: RawSetlistFmSetlist): Setlist {
 		for (const song of set.song ?? []) {
 			// Unknown songs have an empty name and cannot be compared with anything.
 			if (!song.name || song.name.trim() === '') continue;
-			const performed: PerformedSong = {
-				name: song.name,
-				key: songKey(song.name),
-				tape: song.tape === true,
-				encore
-			};
 			const info = nonEmpty(song.info);
-			if (info) performed.info = info;
-			if (song.cover) performed.coverOf = { mbid: song.cover.mbid, name: song.cover.name };
-			songs.push(performed);
+			for (const name of splitMedley(song.name)) {
+				const performed: PerformedSong = {
+					name,
+					key: songKey(name),
+					tape: song.tape === true,
+					encore
+				};
+				if (info) performed.info = info;
+				if (song.cover) performed.coverOf = { mbid: song.cover.mbid, name: song.cover.name };
+				songs.push(performed);
+			}
 		}
 	}
 
