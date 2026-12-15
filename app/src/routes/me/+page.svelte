@@ -1,7 +1,14 @@
 <!-- I Was There: the visitor's attended shows (SPEC.md "I Was There", statistics 14–16). -->
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { firstTimes, repeats, showsGeo, type Setlist } from '@front-row/core';
+	import {
+		firstTimes,
+		repeats,
+		showMoments,
+		showsGeo,
+		type Artist,
+		type Setlist
+	} from '@front-row/core';
 	import { ShowsMap, YearTimeline } from '#lib/components/charts/me/index.ts';
 	import {
 		Button,
@@ -12,6 +19,7 @@
 		Stat
 	} from '#lib/components/ui/index.ts';
 	import { attendedList } from '#lib/data/me/attended.svelte.ts';
+	import { createMomentHistories } from '#lib/data/me/momentHistories.svelte.ts';
 	import { attempt } from '#lib/data/attempt.ts';
 	import {
 		countItems,
@@ -30,8 +38,12 @@
 	import { plural } from '#lib/data/plural.ts';
 	import { formatDate, formatNumber } from '#lib/format.ts';
 	import { m } from '#lib/paraglide/messages.js';
+	import ArtistCard from './_components/ArtistCard.svelte';
+	import HiddenArtists from './_components/HiddenArtists.svelte';
 	import ManageList from './_components/ManageList.svelte';
+	import UndoToast from './_components/UndoToast.svelte';
 	import MomentsStrip from './_components/MomentsStrip.svelte';
+	import ShareCard from './_components/ShareCard.svelte';
 	import ShowTicket from './_components/ShowTicket.svelte';
 	import WaysIn from './_components/WaysIn.svelte';
 
@@ -40,7 +52,8 @@
 	const SONG_BUDGET = 24;
 
 	const list = attendedList();
-	const setlists = $derived(list.setlists);
+	// Every statistic reads the shows of artists not hidden from the summary.
+	const setlists = $derived(list.visible);
 	const totals = $derived(overviewTotals(setlists));
 	const artists = $derived(artistsSeen(setlists));
 	const shows = $derived(newestFirst(setlists));
@@ -53,12 +66,33 @@
 	const repeatsSpanArtists = $derived(repeated.ok && spansArtists(repeated.value.songs));
 	const repeatsTotal = $derived(countItems(repeatGroups));
 	const repeatsPerCount = $derived(new Map(repeatGroups.map((g) => [g.count, g.items.length])));
+	// Moments (statistic 18): one loader for the strip and the share card.
+	const momentsLoader = createMomentHistories(() => setlists);
+	const moments = $derived(
+		momentsLoader.histories.size > 0
+			? attempt(() => showMoments(setlists, momentsLoader.histories))
+			: null
+	);
 
 	let showAllFirsts = $state(false);
 	let showAllRepeats = $state(false);
 	let visibleShows = $state(LIST_STEP);
 
 	const remove = (setlist: Setlist) => list.remove(setlist.id);
+
+	/** The artist just hidden, while its "Undo" notice shows. */
+	let justHidden = $state<Artist | null>(null);
+
+	async function hide(artist: Artist) {
+		await list.hide(artist);
+		justHidden = artist;
+	}
+
+	async function undoHide() {
+		const artist = justHidden;
+		justHidden = null;
+		if (artist) await list.unhide(artist.mbid);
+	}
 </script>
 
 {#snippet chips(songs: { title: string }[])}
@@ -78,7 +112,10 @@
 <div class="flex flex-col gap-14">
 	<SectionHeading level={1} eyebrow={m.me_eyebrow()} title={m.me_title()} lede={m.me_lede()}>
 		{#if setlists.length > 0}
-			<Button href={resolve('/me/compare')} variant="ink">{m.me_compare_link()}</Button>
+			<div class="flex flex-wrap gap-3">
+				<ShareCard {setlists} loader={momentsLoader} {moments} />
+				<Button href={resolve('/me/compare')} variant="ink">{m.me_compare_link()}</Button>
+			</div>
 		{/if}
 	</SectionHeading>
 
@@ -86,7 +123,7 @@
 		<Spinner label={m.me_loading_list()} />
 	{:else if list.status === 'error'}
 		<EmptyState tone="error" title={m.error_title()} message={m.me_storage_error()} />
-	{:else if setlists.length === 0}
+	{:else if list.setlists.length === 0}
 		<section aria-labelledby="ways-in" class="flex flex-col gap-8">
 			<EmptyState title={m.me_empty_title()} message={m.me_empty_text()} />
 			<h2 id="ways-in" class="sr-only">{m.me_add_title()}</h2>
@@ -98,6 +135,14 @@
 				<p class="text-muted">{m.me_restore_text()}</p>
 				<ManageList />
 			</section>
+		</section>
+	{:else if setlists.length === 0}
+		<!-- Every saved show is of a hidden artist -->
+		<EmptyState title={m.me_hidden_all_title()} message={m.me_hidden_all_text()} />
+		<HiddenArtists />
+		<section aria-labelledby="manage" class="flex flex-col gap-4">
+			<SectionHeading id="manage" size={3} title={m.me_manage_title()} lede={m.me_manage_lede()} />
+			<ManageList />
 		</section>
 	{:else}
 		<!-- Headline numbers -->
@@ -115,39 +160,14 @@
 			</div>
 		</PosterCard>
 
-		<MomentsStrip {setlists} showArtist={totals.artists > 1} />
+		<MomentsStrip loader={momentsLoader} {moments} showArtist={totals.artists > 1} />
 
 		<!-- Artists -->
 		<section aria-labelledby="artists" class="flex flex-col gap-5">
 			<SectionHeading id="artists" title={m.me_artists_title()} lede={m.me_artists_lede()} />
 			<ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
 				{#each artists as seen (seen.artist.mbid)}
-					<li>
-						<a
-							href={resolve('/me/artist/[mbid]', { mbid: seen.artist.mbid })}
-							class="flex min-h-11 items-center justify-between gap-3 border-3 border-ink bg-white px-4 py-3 hover:shadow-poster-sm-blue"
-						>
-							<span class="flex min-w-0 flex-col">
-								<span class="truncate font-display text-lg font-extrabold uppercase">
-									{seen.artist.name}
-								</span>
-								<span class="text-sm text-muted">
-									{seen.first === seen.last
-										? formatDate(seen.first)
-										: m.me_artist_span({
-												first: formatDate(seen.first, { year: 'numeric' }),
-												last: formatDate(seen.last, { year: 'numeric' })
-											})}
-								</span>
-							</span>
-							<span class="flex flex-col items-end">
-								<span class="font-display text-2xl leading-none font-extrabold text-blue">
-									{formatNumber(seen.shows)}
-								</span>
-								<span class="text-xs text-muted">{m.me_stat_shows()}</span>
-							</span>
-						</a>
-					</li>
+					<li><ArtistCard {seen} onhide={() => hide(seen.artist)} /></li>
 				{/each}
 			</ul>
 		</section>
@@ -329,6 +349,10 @@
 			<WaysIn />
 		</section>
 
+		{#if list.hidden.length > 0}
+			<HiddenArtists />
+		{/if}
+
 		<!-- Keep the list -->
 		<section aria-labelledby="manage" class="flex flex-col gap-4">
 			<SectionHeading id="manage" size={3} title={m.me_manage_title()} lede={m.me_manage_lede()} />
@@ -336,3 +360,11 @@
 		</section>
 	{/if}
 </div>
+
+{#if justHidden}
+	<UndoToast
+		message={m.me_hidden_toast({ artist: justHidden.name })}
+		onundo={undoHide}
+		ondismiss={() => (justHidden = null)}
+	/>
+{/if}

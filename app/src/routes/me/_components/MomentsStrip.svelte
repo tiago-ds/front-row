@@ -4,10 +4,10 @@ The moments section of /me: the strongest moments across the visitor's shows (st
 `highlights`) as small cards, one sentence each with the show under it.
 -->
 <script lang="ts">
-	import { showMoments, type Setlist } from '@front-row/core';
+	import type { ShowMomentsResult } from '@front-row/core';
 	import { EmptyState, SectionHeading } from '#lib/components/ui/index.ts';
-	import { attempt } from '#lib/data/attempt.ts';
-	import { createMomentHistories } from '#lib/data/me/momentHistories.svelte.ts';
+	import type { Attempt } from '#lib/data/attempt.ts';
+	import type { MomentHistories } from '#lib/data/me/momentHistories.svelte.ts';
 	import { momentLabel, momentSentence } from '#lib/data/me/moments.ts';
 	import { formatDate } from '#lib/format.ts';
 	import { m } from '#lib/paraglide/messages.js';
@@ -15,16 +15,15 @@ The moments section of /me: the strongest moments across the visitor's shows (st
 	import MomentsStatus from './MomentsStatus.svelte';
 
 	type Props = {
-		setlists: Setlist[];
+		/** The artist histories the moments are read against (shared with the share card). */
+		loader: MomentHistories;
+		/** `showMoments` over the loaded histories, `null` before any history arrived. */
+		moments: Attempt<ShowMomentsResult> | null;
 		/** Name the artist under each moment (the list has several artists). */
 		showArtist: boolean;
 	};
-	let { setlists, showArtist }: Props = $props();
+	let { loader, moments, showArtist }: Props = $props();
 
-	const loader = createMomentHistories(() => setlists);
-	const moments = $derived(
-		loader.histories.size > 0 ? attempt(() => showMoments(setlists, loader.histories)) : null
-	);
 	const highlights = $derived(moments?.ok ? moments.value.highlights : []);
 </script>
 

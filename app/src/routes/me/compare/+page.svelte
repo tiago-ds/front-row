@@ -48,11 +48,11 @@
 	$effect(() => () => theirs.cancel());
 
 	const result = $derived(
-		theirs.status === 'done' ? attempt(() => compareFans(list.setlists, theirs.items)) : null
+		theirs.status === 'done' ? attempt(() => compareFans(list.visible, theirs.items)) : null
 	);
 
 	const artistNames = $derived(
-		new Map([...list.setlists, ...theirs.items].map((s) => [s.artist.mbid, s.artist.name] as const))
+		new Map([...list.visible, ...theirs.items].map((s) => [s.artist.mbid, s.artist.name] as const))
 	);
 
 	const columns = $derived(
@@ -91,7 +91,7 @@
 		<Spinner label={m.me_loading_list()} />
 	{:else if list.status === 'error'}
 		<EmptyState tone="error" title={m.error_title()} message={m.me_storage_error()} />
-	{:else if list.setlists.length === 0}
+	{:else if list.visible.length === 0}
 		<EmptyState title={m.me_compare_need_shows_title()} message={m.me_compare_need_shows()}>
 			<Button href={resolve('/me')} variant="pink" size="sm">{m.me_artist_none_action()}</Button>
 		</EmptyState>

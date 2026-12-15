@@ -26,6 +26,7 @@ swapping its empty state for the overview after the first tick.
 	import { m } from '#lib/paraglide/messages.js';
 	import { Button, EmptyState, Spinner } from '#lib/components/ui/index.ts';
 	import ApiErrorNotice from './ApiErrorNotice.svelte';
+	import HiddenNotice from './HiddenNotice.svelte';
 	import ShowCheckRow from './ShowCheckRow.svelte';
 
 	const list = attendedList();
@@ -152,6 +153,9 @@ swapping its empty state for the overview after the first tick.
 			</Button>
 		</div>
 		<p class="text-sm text-muted">{m.me_manual_tick()}</p>
+		{#if list.isHidden(p.artist.mbid)}
+			<HiddenNotice artist={p.artist} text={m.me_hidden_pick_notice({ artist: p.artist.name })} />
+		{/if}
 
 		{#if p.total !== 0 || p.busy}
 			<div class="grid gap-3 sm:grid-cols-2">

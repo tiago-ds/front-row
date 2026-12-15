@@ -6,6 +6,8 @@ into the stored list without duplicates.
 <script lang="ts">
 	import { useQueryClient } from '@tanstack/svelte-query';
 	import { attendedList } from '#lib/data/me/attended.svelte.ts';
+	import { hiddenShowCount } from '#lib/data/me/hidden.ts';
+	import { plural } from '#lib/data/plural.ts';
 	import { PagedLoad } from '#lib/data/me/pagedLoad.svelte.ts';
 	import { cleanUsername, PAGE_PAUSE_MS, userAttendedPages } from '#lib/data/me/sources.ts';
 	import { formatNumber } from '#lib/format.ts';
@@ -23,6 +25,10 @@ into the stored list without duplicates.
 	let added = $state(0);
 	const MAX_PAGES = 50;
 	const load = new PagedLoad<Setlist>();
+	/** Imported shows of hidden artists: stored, but left out of the summary. */
+	const skipped = $derived(
+		load.status === 'done' ? hiddenShowCount(load.items, list.hiddenIds) : 0
+	);
 
 	function start() {
 		const name = cleanUsername(input);
@@ -97,6 +103,15 @@ into the stored list without duplicates.
 						})}
 				{#if !load.complete}{m.me_import_capped({ count: formatNumber(MAX_PAGES * 20) })}{/if}
 			</p>
+			{#if skipped > 0}
+				<p class="text-sm text-muted">
+					{plural(
+						skipped,
+						m.me_hidden_import_skipped_one({ count: formatNumber(skipped) }),
+						m.me_hidden_import_skipped_other({ count: formatNumber(skipped) })
+					)}
+				</p>
+			{/if}
 		{:else if load.status === 'error'}
 			{#if added > 0}
 				<p>{m.me_import_partial({ added: formatNumber(added) })}</p>

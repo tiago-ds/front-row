@@ -27,6 +27,7 @@
 	import ApiErrorNotice from '../../_components/ApiErrorNotice.svelte';
 	import MomentsStatus from '../../_components/MomentsStatus.svelte';
 	import ShowNights from '../../_components/ShowNights.svelte';
+	import HiddenNotice from '../../_components/HiddenNotice.svelte';
 
 	const WISHLIST_STEP = 10;
 
@@ -113,6 +114,11 @@
 			{m.me_artist_tonight_link()}
 		</Button>
 	</SectionHeading>
+
+	{#if list.status === 'ready' && list.isHidden(mbid)}
+		{@const name = artistName || (list.hidden.find((a) => a.mbid === mbid)?.name ?? '')}
+		<HiddenNotice artist={{ mbid, name }} text={m.me_hidden_banner_text({ artist: name })} />
+	{/if}
 
 	{#if list.status === 'loading'}
 		<Spinner label={m.me_loading_list()} />

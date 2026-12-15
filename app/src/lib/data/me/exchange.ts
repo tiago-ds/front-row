@@ -1,13 +1,16 @@
 /**
  * The I Was There export file: the attended setlists as JSON, so a visitor can move the list to
  * another browser. The file carries whole setlists because the API has no "one setlist" route.
+ * Version 2 adds the artists hidden from the summary (`hiddenArtists`); version 1 files, without
+ * it, still import.
  */
 import type { PerformedSong, Setlist } from '@front-row/core';
+import { cleanHiddenArtists, type HiddenArtist } from './storage.ts';
 
 /** Marker of a Front Row export file. */
 export const EXPORT_FORMAT = 'front-row/attended';
 /** Version of the export file format. */
-export const EXPORT_VERSION = 1;
+export const EXPORT_VERSION = 2;
 
 /** Shape of an export file. */
 export interface ExportFile {
@@ -15,6 +18,8 @@ export interface ExportFile {
 	version: typeof EXPORT_VERSION;
 	exportedAt: string;
 	setlists: Setlist[];
+	/** Artists hidden from the summary (since version 2; absent in version 1 files). */
+	hiddenArtists?: HiddenArtist[];
 }
 
 /** Why an import file was rejected (each maps to a translated message). */
@@ -22,16 +27,21 @@ export type ImportErrorCode = 'not_json' | 'not_front_row' | 'newer_version' | '
 
 /** Result of `parseExportFile`. */
 export type ParseResult =
-	| { ok: true; setlists: Setlist[] }
+	| { ok: true; setlists: Setlist[]; hiddenArtists: HiddenArtist[] }
 	| { ok: false; code: ImportErrorCode; /** 1-based entry for `bad_setlist`. */ index?: number };
 
-/** Builds the export file for a list of setlists. */
-export function buildExportFile(setlists: readonly Setlist[], now = new Date()): ExportFile {
+/** Builds the export file for a list of setlists and the hidden artists. */
+export function buildExportFile(
+	setlists: readonly Setlist[],
+	now = new Date(),
+	hiddenArtists: readonly HiddenArtist[] = []
+): ExportFile {
 	return {
 		format: EXPORT_FORMAT,
 		version: EXPORT_VERSION,
 		exportedAt: now.toISOString(),
-		setlists: [...setlists]
+		setlists: [...setlists],
+		hiddenArtists: [...hiddenArtists]
 	};
 }
 
@@ -57,7 +67,7 @@ export function parseExportFile(text: string): ParseResult {
 		if (!isSetlist(entry)) return { ok: false, code: 'bad_setlist', index: i + 1 };
 		setlists.push(entry);
 	}
-	return { ok: true, setlists };
+	return { ok: true, setlists, hiddenArtists: cleanHiddenArtists(data.hiddenArtists) };
 }
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;

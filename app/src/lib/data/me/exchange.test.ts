@@ -7,8 +7,45 @@ const a = makeSetlist('a1', '2024-05-01', ['Farol', '~Intro']);
 describe('export file', () => {
 	it('round-trips through JSON', () => {
 		const file = buildExportFile([a], new Date('2026-12-14T10:00:00Z'));
-		expect(file).toMatchObject({ format: 'front-row/attended', version: 1 });
-		expect(parseExportFile(JSON.stringify(file))).toEqual({ ok: true, setlists: [a] });
+		expect(file).toMatchObject({ format: 'front-row/attended', version: 2, hiddenArtists: [] });
+		expect(parseExportFile(JSON.stringify(file))).toEqual({
+			ok: true,
+			setlists: [a],
+			hiddenArtists: []
+		});
+	});
+
+	it('carries the hidden artists', () => {
+		const hidden = [{ mbid: 'n1', name: 'Neblina' }];
+		const file = buildExportFile([a], new Date('2026-12-14T10:00:00Z'), hidden);
+		expect(parseExportFile(JSON.stringify(file))).toMatchObject({
+			ok: true,
+			hiddenArtists: hidden
+		});
+	});
+
+	it('still imports a version 1 file (no hidden artists)', () => {
+		const v1 = { format: 'front-row/attended', version: 1, exportedAt: 'x', setlists: [a] };
+		expect(parseExportFile(JSON.stringify(v1))).toEqual({
+			ok: true,
+			setlists: [a],
+			hiddenArtists: []
+		});
+	});
+
+	it('drops malformed hidden artists instead of rejecting the file', () => {
+		const file = {
+			...buildExportFile([a]),
+			hiddenArtists: [
+				{ mbid: 'n1', name: 'Neblina' },
+				{ mbid: 3 },
+				'x',
+				{ mbid: 'n1', name: 'Dup' }
+			]
+		};
+		expect(parseExportFile(JSON.stringify(file))).toMatchObject({
+			hiddenArtists: [{ mbid: 'n1', name: 'Neblina' }]
+		});
 	});
 
 	it('names the file after the day', () => {
@@ -23,7 +60,7 @@ describe('export file', () => {
 		['an array', '[]', 'not_front_row'],
 		[
 			'a newer version',
-			'{"format":"front-row/attended","version":2,"setlists":[]}',
+			'{"format":"front-row/attended","version":3,"setlists":[]}',
 			'newer_version'
 		],
 		['a missing version', '{"format":"front-row/attended","setlists":[]}', 'newer_version']

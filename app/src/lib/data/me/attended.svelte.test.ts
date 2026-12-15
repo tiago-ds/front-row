@@ -3,7 +3,7 @@ import { createStore } from 'idb-keyval';
 import { describe, expect, it } from 'vitest';
 import { AttendedList } from './attended.svelte.ts';
 import { buildExportFile } from './exchange.ts';
-import { makeSetlist } from './testing.ts';
+import { NEBLINA, makeSetlist } from './testing.ts';
 
 const a = makeSetlist('a1', '2024-05-01', ['Farol']);
 const b = makeSetlist('b2', '2025-06-01', ['Corais']);
@@ -53,5 +53,36 @@ describe('AttendedList', () => {
 		expect(list.setlists).toHaveLength(2);
 		expect(await list.importText('nope')).toEqual({ ok: false, code: 'not_json' });
 		expect(list.exportFile().setlists).toHaveLength(2);
+	});
+
+	it('hides an artist from the visible shows, keeps it in the export, and shows it again', async () => {
+		const list = await fresh('hide');
+		const n = makeSetlist('n1', '2025-01-01', ['Névoa'], { artist: NEBLINA });
+		await list.add([a, n]);
+		await list.hide(n.artist);
+		expect(list.isHidden(NEBLINA)).toBe(true);
+		expect(list.visible.map((s) => s.id)).toEqual(['a1']);
+		expect(list.setlists).toHaveLength(2);
+		const file = list.exportFile();
+		expect(file.setlists).toHaveLength(2);
+		expect(file.hiddenArtists).toEqual([{ mbid: NEBLINA, name: 'Neblina' }]);
+
+		// The hidden artist survives a new instance and a re-add of its shows.
+		const again = await fresh('hide');
+		await again.add([n]);
+		expect(again.visible.map((s) => s.id)).toEqual(['a1']);
+
+		await again.unhide(NEBLINA);
+		expect(again.visible.map((s) => s.id)).toEqual(['a1', 'n1']);
+		await again.clear();
+	});
+
+	it('merges the hidden artists of an imported file', async () => {
+		const list = await fresh('import-hidden');
+		const n = makeSetlist('n1', '2025-01-01', ['Névoa'], { artist: NEBLINA });
+		const text = JSON.stringify(buildExportFile([a, n], new Date(), [n.artist]));
+		expect(await list.importText(text)).toMatchObject({ ok: true, added: 2 });
+		expect(list.visible.map((s) => s.id)).toEqual(['a1']);
+		await list.clear();
 	});
 });

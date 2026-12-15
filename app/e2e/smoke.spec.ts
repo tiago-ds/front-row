@@ -1,3 +1,4 @@
+import { statSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import { MARE_ALTA, MARE_ALTA_COVER_BAND, importDemoFan, watchErrors } from './helpers.ts';
 
@@ -99,6 +100,80 @@ test('I Was There: empty, import demo-fan, artist page and comparison', async ({
 	await page.getByRole('button', { name: /^compare$/i }).click();
 	await expect(page.getByRole('heading', { name: /you and friend-fan/i })).toBeVisible();
 	await expect(page.getByRole('heading', { name: /shows you both went to/i })).toBeVisible();
+	expect(errors).toEqual([]);
+});
+
+test('I Was There: the share card renders and downloads', async ({ page }) => {
+	const errors = watchErrors(page);
+	await importDemoFan(page);
+	const open = page.getByRole('button', { name: 'Share my card' });
+	await open.click();
+	const dialog = page.getByRole('dialog', { name: /your front row card/i });
+	await expect(dialog).toBeVisible();
+
+	// The preview is a drawn PNG (a blob URL) at the story size, described by its alt text.
+	const preview = dialog.getByRole('img', { name: /front row card: 13 shows/i });
+	await expect(preview).toHaveAttribute('src', /^blob:/);
+	await expect
+		.poll(() => preview.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight]))
+		.toEqual([1080, 1920]);
+
+	const [download] = await Promise.all([
+		page.waitForEvent('download'),
+		dialog.getByRole('link', { name: 'Download PNG' }).click()
+	]);
+	expect(download.suggestedFilename()).toBe('front-row-story.png');
+	expect(statSync(await download.path()).size).toBeGreaterThan(10_000);
+
+	await dialog.getByRole('button', { name: /feed/i }).click();
+	await expect
+		.poll(() => preview.evaluate((img: HTMLImageElement) => img.naturalHeight))
+		.toBe(1350);
+
+	await page.keyboard.press('Escape');
+	await expect(dialog).toBeHidden();
+	await expect(open).toBeFocused();
+	expect(errors).toEqual([]);
+});
+
+test('I Was There: hide an artist from the summary, undo, and show it again', async ({ page }) => {
+	const errors = watchErrors(page);
+	await importDemoFan(page);
+	const showsStat = page.getByText('Shows', { exact: true }).first().locator('..');
+	await expect(showsStat).toContainText('13');
+	const artistCards = page.locator('section[aria-labelledby="artists"] li');
+	await expect(artistCards).toHaveCount(3);
+
+	// Hide, then undo from the notice.
+	await page.getByRole('button', { name: 'Hide Os Ventiladores from your summary' }).click();
+	const toast = page.getByRole('status').filter({ hasText: /os ventiladores is hidden/i });
+	await expect(toast).toBeVisible();
+	await expect(toast.getByRole('button', { name: 'Undo' })).toBeFocused();
+	await expect(artistCards).toHaveCount(2);
+	await toast.getByRole('button', { name: 'Undo' }).click();
+	await expect(artistCards).toHaveCount(3);
+	await expect(showsStat).toContainText('13');
+
+	// Hide for good: the totals drop and the artist is listed under Hidden artists.
+	await page.getByRole('button', { name: 'Hide Os Ventiladores from your summary' }).click();
+	await expect(artistCards).toHaveCount(2);
+	await expect(showsStat).not.toContainText('13');
+	const hidden = page.locator('section[aria-labelledby="hidden"]');
+	await expect(hidden.getByRole('heading', { name: 'Hidden artists (1)' })).toBeVisible();
+	await expect(hidden).toContainText('Os Ventiladores');
+
+	// Its page says so.
+	await hidden.getByRole('link', { name: 'Os Ventiladores' }).click();
+	await expect(page.getByText('Hidden from your summary')).toBeVisible();
+	await page.goto('/me');
+
+	// Hidden survives a reload; Show again restores the totals.
+	await page.reload();
+	await expect(hidden.getByRole('heading', { name: 'Hidden artists (1)' })).toBeVisible();
+	await hidden.getByRole('button', { name: 'Show again: Os Ventiladores' }).click();
+	await expect(hidden).toHaveCount(0);
+	await expect(artistCards).toHaveCount(3);
+	await expect(showsStat).toContainText('13');
 	expect(errors).toEqual([]);
 });
 
