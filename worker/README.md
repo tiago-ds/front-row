@@ -62,6 +62,14 @@ Search filters the fixture artists by name (accent and case insensitive); unknow
 and pages answer 404. Mock cache and KV keys include a hash of the fixtures, so regenerated
 fixtures are never hidden by the local cache.
 
+## Abuse guard
+
+The API's URL ships in the app, so anyone can call it; the guard (`src/guard.ts`) protects the setlist.fm key's daily quota instead of pretending to lock the API:
+
+- `REQUIRE_ORIGIN=1` (in `wrangler.jsonc`, so production and `npm run dev`) refuses requests whose `Origin` is missing or not in `ALLOWED_ORIGINS` with 403 `forbidden`. Browsers always send `Origin` on the app's calls; a script can forge it, so this stops casual use only.
+- The `RATE_LIMITER` binding (Workers Rate Limiting, free) allows 120 requests per minute per `CF-Connecting-IP`, then answers 429 `rate_limited` with `Retry-After: 60`. Loading one artist takes up to ~27 requests.
+- `/api/health` and CORS preflights skip both. Tests set `REQUIRE_ORIGIN=0` and send no client IP.
+
 ## Caching
 
 - setlist.fm routes go through the Cache API (`caches.default`). The key is built from the

@@ -111,6 +111,7 @@ export interface Catalog {
 /** Machine-readable error codes returned by the worker. */
 export type ApiErrorCode =
 	| 'bad_request'
+	| 'forbidden'
 	| 'not_found'
 	| 'rate_limited'
 	| 'upstream_error'

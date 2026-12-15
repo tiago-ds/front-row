@@ -5,6 +5,7 @@ import type { ContentfulStatusCode } from 'hono/utils/http-status';
 /** Default HTTP status of each error code. */
 const STATUS: Record<ApiErrorCode, ContentfulStatusCode> = {
 	bad_request: 400,
+	forbidden: 403,
 	not_found: 404,
 	rate_limited: 429,
 	upstream_error: 502,

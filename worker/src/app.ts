@@ -2,6 +2,7 @@ import { Hono } from 'hono';
 import { corsMiddleware } from './cors';
 import { isMockMode, type AppEnv } from './env';
 import { errorResponse, handleError } from './errors';
+import { guardMiddleware } from './guard';
 import { artists } from './routes/artists';
 import { users } from './routes/users';
 import { sleep, type UpstreamDeps, type UpstreamFetch } from './upstream/http';
@@ -24,6 +25,8 @@ export function createApp(options: AppOptions = {}): Hono<AppEnv> {
 	const app = new Hono<AppEnv>();
 
 	app.use('/api/*', corsMiddleware);
+	// After CORS, so refusals still carry CORS headers the app can read.
+	app.use('/api/*', guardMiddleware);
 
 	app.use('/api/*', async (c, next) => {
 		const mock = isMockMode(c.env);

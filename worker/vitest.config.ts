@@ -8,7 +8,7 @@ export default defineConfig({
 			wrangler: { configPath: './wrangler.jsonc' },
 			miniflare: {
 				// Tests never hit the network: upstreams are served from fixtures/.
-				bindings: { MOCK_UPSTREAM: '1' }
+				bindings: { MOCK_UPSTREAM: '1', REQUIRE_ORIGIN: '0' }
 			}
 		})
 	],

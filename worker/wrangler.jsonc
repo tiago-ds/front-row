@@ -16,7 +16,18 @@
 		// Comma-separated list of origins allowed by CORS.
 		"ALLOWED_ORIGINS": "https://frontrow.tiago-campelo.dev,http://localhost:5173",
 		// "1" serves everything from fixtures/ (no network, no key). `npm run dev` sets it.
-		"MOCK_UPSTREAM": "0"
-	}
+		"MOCK_UPSTREAM": "0",
+		// "1" refuses requests without an allowed Origin (see src/guard.ts). Tests set "0".
+		"REQUIRE_ORIGIN": "1"
+	},
+	// Per-IP limit (src/guard.ts). Loading one artist takes up to ~27 requests, so 120 a minute
+	// leaves room for normal browsing. namespace_id is any number unique within the account.
+	"ratelimits": [
+		{
+			"name": "RATE_LIMITER",
+			"namespace_id": "1001",
+			"simple": { "limit": 120, "period": 60 }
+		}
+	]
 	// Secret: SETLISTFM_API_KEY (`npx wrangler secret put SETLISTFM_API_KEY`, or worker/.dev.vars locally).
 }

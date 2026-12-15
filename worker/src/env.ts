@@ -9,6 +9,10 @@ export interface Env {
 	ALLOWED_ORIGINS: string;
 	/** "1" serves all upstream data from fixtures/ with no network. */
 	MOCK_UPSTREAM: string;
+	/** "1" refuses API requests whose `Origin` is missing or not in `ALLOWED_ORIGINS`. */
+	REQUIRE_ORIGIN?: string;
+	/** Per-IP request limit (Workers Rate Limiting); absent in tests. */
+	RATE_LIMITER?: RateLimit;
 	/** setlist.fm API key (secret). Not needed in mock mode. */
 	SETLISTFM_API_KEY?: string;
 }
