@@ -3,7 +3,7 @@
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import { createQuery } from '@tanstack/svelte-query';
-	import { heardMosaic, recentWindow, wishlist } from '@front-row/core';
+	import { heardMosaic, recentWindow, showMoments, wishlist } from '@front-row/core';
 	import { getArtist, getCatalog, queryKeys } from '#lib/api.ts';
 	import HistoryStatus from '#lib/components/artist/HistoryStatus.svelte';
 	import { HeardMosaic, PercentileMeter } from '#lib/components/charts/me/index.ts';
@@ -19,10 +19,14 @@
 	import { createArtistHistory } from '#lib/data/artistHistory.svelte.ts';
 	import { attendedList } from '#lib/data/me/attended.svelte.ts';
 	import { attempt } from '#lib/data/attempt.ts';
-	import { luckRows, showsOfArtist } from '#lib/data/me/shape.ts';
+	import { luckGroups, luckRows, showsOfArtist, wishlistParts } from '#lib/data/me/shape.ts';
+	import { plural } from '#lib/data/plural.ts';
 	import { formatDate, formatNumber, formatPercent } from '#lib/format.ts';
 	import { m } from '#lib/paraglide/messages.js';
+	import { createMomentHistories } from '#lib/data/me/momentHistories.svelte.ts';
 	import ApiErrorNotice from '../../_components/ApiErrorNotice.svelte';
+	import MomentsStatus from '../../_components/MomentsStatus.svelte';
+	import ShowNights from '../../_components/ShowNights.svelte';
 
 	const WISHLIST_STEP = 10;
 
@@ -68,9 +72,22 @@
 	const albumTitles = $derived(
 		new Map((catalog.data?.albums ?? []).map((a) => [a.mbid, a.title] as const))
 	);
-	let wishVisible = $state(WISHLIST_STEP);
+	const wishParts = $derived(wish?.ok ? wishlistParts(wish.value.songs) : null);
+	let wishExpanded = $state(false);
 
-	const luck = $derived(historyReady ? luckRows(attended, history.setlists) : []);
+	// Moments: read once the shared history settled, so its pages come from the cache and the
+	// moments loader only fetches (one page at a time) what reaches further back.
+	const momentsLoader = createMomentHistories(
+		() => attended,
+		() => history.ready && !history.loading
+	);
+	const moments = $derived(
+		momentsLoader.histories.has(mbid)
+			? attempt(() => showMoments(attended, momentsLoader.histories))
+			: null
+	);
+
+	const luck = $derived(historyReady ? luckGroups(luckRows(attended, history.setlists)) : []);
 
 	const luckVerdict = (percentile: number) =>
 		percentile >= 0.75
@@ -150,6 +167,19 @@
 
 		<HistoryStatus {history} />
 
+		<!-- Nights and their moments -->
+		<section aria-labelledby="nights" class="flex flex-col gap-5">
+			<SectionHeading id="nights" title={m.me_nights_title()} lede={m.me_nights_lede()} />
+			{#if moments && !moments.ok}
+				<EmptyState tone="error" title={m.error_title()} message={m.me_stat_unavailable()} />
+			{:else if moments?.ok}
+				<ShowNights shows={moments.value.shows} />
+			{:else}
+				<p class="text-muted">{m.me_moments_empty()}</p>
+			{/if}
+			<MomentsStatus loader={momentsLoader} />
+		</section>
+
 		<div class="grid gap-12 lg:grid-cols-2">
 			<!-- Wishlist -->
 			<section aria-labelledby="wishlist" class="flex flex-col gap-5">
@@ -166,39 +196,68 @@
 					{#if wish.value.songs.length === 0}
 						<p class="text-muted">{m.me_wishlist_empty()}</p>
 					{:else}
-						<ul class="flex flex-col gap-3">
-							{#each wish.value.songs.slice(0, wishVisible) as song (song.key)}
-								<TicketStub as="li" tone={song.chance >= 0.5 ? 'pink' : 'white'}>
-									<span class="font-semibold">{song.title}</span>
-									<span class="text-sm text-muted">
-										{song.chance > 0
-											? m.me_wishlist_chance({ percent: formatPercent(song.chance) })
-											: m.me_wishlist_not_lately()}
-										{#if song.albumMbid && albumTitles.get(song.albumMbid)}
-											<span class="block">
-												{m.me_wishlist_album({ album: albumTitles.get(song.albumMbid) ?? '' })}
-											</span>
-										{/if}
-									</span>
-									{#snippet stub()}
-										<span class="font-display text-xl leading-none font-extrabold">
-											{formatPercent(song.chance)}
+						{@const parts = wishParts ?? { lately: [], notLately: [] }}
+						{#if parts.lately.length}
+							<ul class="flex flex-col gap-3">
+								{#each wishExpanded ? parts.lately : parts.lately.slice(0, WISHLIST_STEP) as song (song.key)}
+									<TicketStub as="li" tone={song.chance >= 0.5 ? 'pink' : 'white'}>
+										<span class="font-semibold">{song.title}</span>
+										<span class="text-sm text-muted">
+											{m.me_wishlist_chance({ percent: formatPercent(song.chance) })}
 										</span>
-										<span class="sr-only">{m.me_wishlist_chance_label()}</span>
-									{/snippet}
-								</TicketStub>
-							{/each}
-						</ul>
-						{#if wish.value.songs.length > wishVisible}
-							<div>
-								<Button
-									variant="outline"
-									size="sm"
-									onclick={() => (wishVisible = wish.value.songs.length)}
-								>
-									{m.me_show_all({ count: formatNumber(wish.value.songs.length) })}
-								</Button>
-							</div>
+										{#snippet stub()}
+											<span class="font-display text-xl leading-none font-extrabold">
+												{formatPercent(song.chance)}
+											</span>
+											<span class="sr-only">{m.me_wishlist_chance_label()}</span>
+										{/snippet}
+									</TicketStub>
+								{/each}
+							</ul>
+							{#if parts.lately.length > WISHLIST_STEP}
+								<div>
+									<Button
+										variant="outline"
+										size="sm"
+										aria-expanded={wishExpanded}
+										onclick={() => (wishExpanded = !wishExpanded)}
+									>
+										{wishExpanded
+											? m.me_show_less()
+											: m.me_show_all({ count: formatNumber(parts.lately.length) })}
+									</Button>
+								</div>
+							{/if}
+						{/if}
+						{#if parts.notLately.length}
+							<section aria-labelledby="not-lately" class="flex flex-col gap-3">
+								<div class="flex flex-col gap-1 border-b-2 border-ink pb-2">
+									<h3 id="not-lately" class="font-display text-lg font-extrabold uppercase">
+										{m.me_wishlist_not_lately_title()}
+									</h3>
+									<p class="text-sm text-muted">
+										{m.me_wishlist_not_lately_note({ window: windowLabel })}
+									</p>
+								</div>
+								<ul class="flex flex-col gap-3">
+									{#each parts.notLately as album (album.albumMbid ?? '')}
+										<li class="flex flex-col gap-1.5">
+											{#if album.albumMbid && albumTitles.get(album.albumMbid)}
+												<h4 class="font-display text-sm font-extrabold uppercase">
+													{albumTitles.get(album.albumMbid)}
+												</h4>
+											{/if}
+											<ul class="flex flex-wrap gap-1.5">
+												{#each album.items as song (song.key)}
+													<li class="border-2 border-ink bg-white px-2 py-0.5 text-sm">
+														{song.title}
+													</li>
+												{/each}
+											</ul>
+										</li>
+									{/each}
+								</ul>
+							</section>
 						{/if}
 					{/if}
 				{:else}
@@ -214,42 +273,56 @@
 				{:else if luck.length === 0}
 					<p class="text-muted">{m.me_luck_empty()}</p>
 				{:else}
-					<ul class="flex flex-col gap-4">
-						{#each luck as row (row.show.id)}
-							{@const group =
-								row.group.tour ?? m.me_luck_group_year({ year: String(row.group.year) })}
-							<li class="flex flex-col gap-3 border-3 border-ink bg-white p-4">
-								<div class="flex flex-wrap items-baseline justify-between gap-2">
-									<a
-										href={row.show.url}
-										target="_blank"
-										rel="external noopener noreferrer"
-										class="font-display font-extrabold uppercase underline-offset-4 hover:text-blue hover:underline"
-									>
-										{formatDate(row.show.date)} · {row.show.venue.city.name}<span class="sr-only">
-											({m.me_opens_new_tab()})
-										</span>
-									</a>
-									<span class="text-xs text-muted">{group}</span>
-								</div>
-								{#if row.result.ok}
-									<PercentileMeter
-										value={row.result.value.percentile}
-										label={m.me_luck_meter_label({ date: formatDate(row.show.date) })}
-									/>
-									<p class="text-sm">
-										<strong class="font-semibold">
-											{luckVerdict(row.result.value.percentile)}
-										</strong>
-										{m.me_luck_sentence({
-											percent: formatPercent(row.result.value.percentile),
-											count: formatNumber(Math.max(0, row.result.value.sampleSize - 1)),
-											group
-										})}
+					<ul class="flex flex-col gap-6">
+						{#each luck as group (group.tour ?? group.year)}
+							{@const name = group.tour ?? m.me_luck_group_year({ year: String(group.year) })}
+							<li class="flex flex-col gap-3">
+								<div class="flex flex-col gap-0.5 border-b-2 border-ink pb-2">
+									<h3 class="font-display text-lg font-extrabold uppercase">{name}</h3>
+									<p class="text-sm text-muted">
+										{plural(
+											group.others,
+											m.me_luck_group_others_one({ count: formatNumber(group.others) }),
+											m.me_luck_group_others_other({ count: formatNumber(group.others) })
+										)}
 									</p>
-								{:else}
-									<p class="text-sm text-muted">{m.me_stat_unavailable()}</p>
-								{/if}
+								</div>
+								<ul class="flex flex-col gap-3">
+									{#each group.items as row (row.show.id)}
+										<li class="flex flex-col gap-3 border-3 border-ink bg-white p-4">
+											<h4>
+												<a
+													href={row.show.url}
+													target="_blank"
+													rel="external noopener noreferrer"
+													class="font-display font-extrabold uppercase underline-offset-4 hover:text-blue hover:underline"
+												>
+													{formatDate(row.show.date)} · {row.show.venue.city.name}<span
+														class="sr-only"
+													>
+														({m.me_opens_new_tab()})
+													</span>
+												</a>
+											</h4>
+											{#if row.result.ok}
+												<PercentileMeter
+													value={row.result.value.percentile}
+													label={m.me_luck_meter_label({ date: formatDate(row.show.date) })}
+												/>
+												<p class="text-sm">
+													<strong class="font-semibold">
+														{luckVerdict(row.result.value.percentile)}
+													</strong>
+													{m.me_luck_sentence_short({
+														percent: formatPercent(row.result.value.percentile)
+													})}
+												</p>
+											{:else}
+												<p class="text-sm text-muted">{m.me_stat_unavailable()}</p>
+											{/if}
+										</li>
+									{/each}
+								</ul>
 							</li>
 						{/each}
 					</ul>

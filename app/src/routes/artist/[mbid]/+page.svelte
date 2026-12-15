@@ -89,7 +89,7 @@
 			<ShowList summary={m.tonight_window_shows()} setlists={newestFirst} />
 		</div>
 
-		<div class="grid items-start gap-10 lg:grid-cols-[1.4fr_1fr]">
+		<div class="grid gap-10 lg:grid-cols-[1.4fr_1fr]">
 			<StatSection
 				id="chances"
 				eyebrow={m.tonight_chances_eyebrow()}
@@ -158,7 +158,7 @@
 			{/snippet}
 		</StatSection>
 
-		<div class="grid items-start gap-10 lg:grid-cols-[1fr_1.4fr]">
+		<div class="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
 			<StatSection
 				id="variation"
 				eyebrow={m.tonight_variation_eyebrow()}

@@ -1,6 +1,8 @@
 <!--
 @component
-One show of an artist with a checkbox: ticked means "I was there" (manual way in).
+One show of an artist as a compact row with a checkbox: ticked means "I was there" (manual way
+in). The whole row is the checkbox's label; the setlist.fm link sits beside it, so it never
+toggles the checkbox.
 -->
 <script lang="ts">
 	import type { Setlist } from '@front-row/core';
@@ -14,25 +16,46 @@ One show of an artist with a checkbox: ticked means "I was there" (manual way in
 
 	const id = $props.id();
 	const songs = $derived(countedSongs(setlist).length);
+	const place = $derived(
+		[setlist.venue.city.name, setlist.venue.city.countryName].filter(Boolean).join(', ')
+	);
 </script>
 
-<li
-	class={['flex items-stretch border-2 border-ink', checked ? 'bg-pink/15' : 'bg-white'].join(' ')}
->
-	<label for="{id}-check" class="flex min-h-11 flex-1 cursor-pointer items-center gap-3 px-3 py-2">
+<li class="relative">
+	<label
+		for="{id}-check"
+		class={[
+			'flex min-h-12 cursor-pointer items-center gap-3 border-l-4 py-2 pr-16 pl-2 focus-within:outline-3 focus-within:-outline-offset-3 focus-within:outline-blue',
+			checked ? 'border-blue bg-blue/10' : 'border-transparent hover:bg-track'
+		].join(' ')}
+	>
 		<input
 			id="{id}-check"
 			type="checkbox"
 			{checked}
 			onchange={() => ontoggle(setlist)}
-			class="size-5 shrink-0 accent-pink"
+			class="size-5 shrink-0 accent-blue focus:outline-none"
 		/>
-		<span class="flex min-w-0 flex-col">
-			<span class="font-display font-extrabold">{formatDate(setlist.date)}</span>
-			<span class="truncate text-sm">
-				{setlist.venue.name}, {setlist.venue.city.name}, {setlist.venue.city.countryName}
+		<time
+			datetime={setlist.date}
+			class="flex w-10 shrink-0 flex-col items-center leading-none tabular-nums"
+		>
+			<span aria-hidden="true" class="font-display text-lg font-extrabold">
+				{formatDate(setlist.date, { day: 'numeric' })}
 			</span>
-			<span class="text-xs text-muted">
+			<span aria-hidden="true" class="text-[11px] font-semibold text-muted uppercase">
+				{formatDate(setlist.date, { month: 'short' }).replace('.', '')}
+			</span>
+			<span class="sr-only">{formatDate(setlist.date)}</span>
+		</time>
+		<span class="flex min-w-0 flex-1 flex-col">
+			<span class="flex min-w-0 flex-col text-sm sm:flex-row sm:gap-1">
+				<span class="truncate font-semibold">
+					{setlist.venue.name}<span class="hidden sm:inline">,</span>
+				</span>
+				<span class="truncate text-muted">{place}</span>
+			</span>
+			<span class="truncate text-xs text-muted">
 				{setlist.tour ? `${setlist.tour} · ` : ''}{songs > 0
 					? m.me_show_songs({ count: formatNumber(songs) })
 					: m.me_show_no_setlist()}
@@ -43,8 +66,8 @@ One show of an artist with a checkbox: ticked means "I was there" (manual way in
 		href={setlist.url}
 		target="_blank"
 		rel="external noopener noreferrer"
-		class="flex min-w-11 items-center border-l-2 border-dashed border-ink px-3 text-xs font-semibold text-blue underline-offset-2 hover:underline"
+		class="absolute inset-y-0 right-0 flex w-16 items-center justify-center text-xs font-semibold text-blue underline-offset-2 hover:underline focus-visible:outline-3 focus-visible:-outline-offset-3 focus-visible:outline-blue"
 	>
-		setlist.fm<span class="sr-only"> ({m.me_opens_new_tab()})</span>
+		setlist.fm<span class="sr-only"> ({m.me_opens_new_tab()}, {formatDate(setlist.date)})</span>
 	</a>
 </li>

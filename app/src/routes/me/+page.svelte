@@ -13,14 +13,31 @@
 	} from '#lib/components/ui/index.ts';
 	import { attendedList } from '#lib/data/me/attended.svelte.ts';
 	import { attempt } from '#lib/data/attempt.ts';
-	import { artistsSeen, newestFirst, overviewTotals } from '#lib/data/me/shape.ts';
+	import {
+		countItems,
+		firstItemsOfGroups,
+		groupInOrder,
+		wholeGroupsWithin
+	} from '#lib/data/groups.ts';
+	import {
+		artistsSeen,
+		firstTimesByShow,
+		newestFirst,
+		overviewTotals,
+		repeatsByCount,
+		spansArtists
+	} from '#lib/data/me/shape.ts';
+	import { plural } from '#lib/data/plural.ts';
 	import { formatDate, formatNumber } from '#lib/format.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import ManageList from './_components/ManageList.svelte';
+	import MomentsStrip from './_components/MomentsStrip.svelte';
 	import ShowTicket from './_components/ShowTicket.svelte';
 	import WaysIn from './_components/WaysIn.svelte';
 
 	const LIST_STEP = 12;
+	/** Songs shown under the first times and repeats separators before "Show all". */
+	const SONG_BUDGET = 24;
 
 	const list = attendedList();
 	const setlists = $derived(list.setlists);
@@ -30,6 +47,12 @@
 	const geo = $derived(attempt(() => showsGeo(setlists)));
 	const firsts = $derived(attempt(() => firstTimes(setlists)));
 	const repeated = $derived(attempt(() => repeats(setlists)));
+	const firstShows = $derived(firsts.ok ? firstTimesByShow(firsts.value.songs) : []);
+	const repeatGroups = $derived(repeated.ok ? repeatsByCount(repeated.value.songs) : []);
+	const firstShowsCollapsed = $derived(wholeGroupsWithin(firstShows, SONG_BUDGET));
+	const repeatsSpanArtists = $derived(repeated.ok && spansArtists(repeated.value.songs));
+	const repeatsTotal = $derived(countItems(repeatGroups));
+	const repeatsPerCount = $derived(new Map(repeatGroups.map((g) => [g.count, g.items.length])));
 
 	let showAllFirsts = $state(false);
 	let showAllRepeats = $state(false);
@@ -37,6 +60,16 @@
 
 	const remove = (setlist: Setlist) => list.remove(setlist.id);
 </script>
+
+{#snippet chips(songs: { title: string }[])}
+	<ul class="flex flex-wrap gap-1.5">
+		{#each songs as song, i (i)}
+			<li class="border-2 border-ink bg-white px-2 py-0.5 text-sm">
+				{song.title}
+			</li>
+		{/each}
+	</ul>
+{/snippet}
 
 <svelte:head>
 	<title>{m.me_title()} · {m.app_name()}</title>
@@ -81,6 +114,8 @@
 				/>
 			</div>
 		</PosterCard>
+
+		<MomentsStrip {setlists} showArtist={totals.artists > 1} />
 
 		<!-- Artists -->
 		<section aria-labelledby="artists" class="flex flex-col gap-5">
@@ -163,27 +198,42 @@
 				{:else if firsts.value.songs.length === 0}
 					<p class="text-muted">{m.me_firsts_empty()}</p>
 				{:else}
-					<ol class="flex flex-col divide-y divide-line border-y-2 border-ink">
-						{#each showAllFirsts ? firsts.value.songs : firsts.value.songs.slice(0, LIST_STEP) as song (song.artistMbid + song.key)}
-							<li class="flex flex-col py-2">
-								<span class="font-semibold">{song.title}</span>
-								<span class="text-sm text-muted">
-									{m.me_first_heard({
-										artist: song.artist.name,
-										venue: song.venue.name,
-										city: song.venue.city.name,
-										date: formatDate(song.date)
-									})}
-								</span>
+					<ol class="flex flex-col border-y-2 border-ink">
+						{#each showAllFirsts ? firstShows : firstShowsCollapsed as show (show.setlistId)}
+							<li class="flex flex-col gap-2 border-b border-line py-3 last:border-b-0">
+								<h3 class="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+									<span class="font-display font-extrabold uppercase">
+										{formatDate(show.date)}
+									</span>
+									<span class="text-sm text-muted">
+										{[
+											totals.artists > 1 ? show.artist.name : '',
+											show.venue.name,
+											show.venue.city.name
+										]
+											.filter(Boolean)
+											.join(' · ')}
+									</span>
+								</h3>
+								{@render chips(show.items)}
 							</li>
 						{/each}
 					</ol>
-					{#if firsts.value.songs.length > LIST_STEP}
+					{#if firstShowsCollapsed.length < firstShows.length}
 						<div>
-							<Button variant="outline" size="sm" onclick={() => (showAllFirsts = !showAllFirsts)}>
+							<Button
+								variant="outline"
+								size="sm"
+								aria-expanded={showAllFirsts}
+								onclick={() => (showAllFirsts = !showAllFirsts)}
+							>
 								{showAllFirsts
 									? m.me_show_less()
-									: m.me_show_all({ count: formatNumber(firsts.value.songs.length) })}
+									: plural(
+											firstShows.length,
+											m.me_firsts_show_all_one({ count: formatNumber(firstShows.length) }),
+											m.me_firsts_show_all_other({ count: formatNumber(firstShows.length) })
+										)}
 							</Button>
 						</div>
 					{/if}
@@ -202,30 +252,50 @@
 				{:else if repeated.value.songs.length === 0}
 					<p class="text-muted">{m.me_repeats_empty()}</p>
 				{:else}
-					<ol class="flex flex-col divide-y divide-line border-y-2 border-ink">
-						{#each showAllRepeats ? repeated.value.songs : repeated.value.songs.slice(0, LIST_STEP) as song (song.artistMbid + song.key)}
-							<li class="flex items-center justify-between gap-4 py-2">
-								<span class="flex min-w-0 flex-col">
-									<span class="font-semibold">{song.title}</span>
-									<span class="text-sm text-muted">{song.artist.name}</span>
-								</span>
-								<span class="shrink-0 font-display text-xl font-extrabold text-blue">
-									<span aria-hidden="true">×</span>{formatNumber(song.count)}
-									<span class="sr-only">{m.me_times({ count: formatNumber(song.count) })}</span>
-								</span>
+					<ol class="flex flex-col border-y-2 border-ink">
+						{#each showAllRepeats ? repeatGroups : firstItemsOfGroups(repeatGroups, SONG_BUDGET) as group (group.count)}
+							{@const byArtist = groupInOrder(group.items, (song) => song.artist.mbid)}
+							<li class="flex flex-col gap-2 border-b border-line py-3 last:border-b-0">
+								<h3 class="flex items-baseline gap-3">
+									<span class="font-display text-xl leading-none font-extrabold text-blue">
+										<span aria-hidden="true">×{formatNumber(group.count)}</span>
+										<span class="sr-only">{m.me_times({ count: formatNumber(group.count) })}</span>
+									</span>
+									<span class="text-sm text-muted">
+										{plural(
+											repeatsPerCount.get(group.count) ?? 0,
+											m.me_repeats_songs_one({
+												count: formatNumber(repeatsPerCount.get(group.count) ?? 0)
+											}),
+											m.me_repeats_songs_other({
+												count: formatNumber(repeatsPerCount.get(group.count) ?? 0)
+											})
+										)}{#if repeatsSpanArtists && byArtist.length === 1}
+											<span class="ml-1">· {byArtist[0].items[0].artist.name}</span>{/if}
+									</span>
+								</h3>
+								{#if byArtist.length > 1}
+									{#each byArtist as artistSongs (artistSongs.key)}
+										<h4 class="text-sm text-muted">{artistSongs.items[0].artist.name}</h4>
+										{@render chips(artistSongs.items)}
+									{/each}
+								{:else}
+									{@render chips(group.items)}
+								{/if}
 							</li>
 						{/each}
 					</ol>
-					{#if repeated.value.songs.length > LIST_STEP}
+					{#if repeatsTotal > SONG_BUDGET}
 						<div>
 							<Button
 								variant="outline"
 								size="sm"
+								aria-expanded={showAllRepeats}
 								onclick={() => (showAllRepeats = !showAllRepeats)}
 							>
 								{showAllRepeats
 									? m.me_show_less()
-									: m.me_show_all({ count: formatNumber(repeated.value.songs.length) })}
+									: m.me_show_all({ count: formatNumber(repeatsTotal) })}
 							</Button>
 						</div>
 					{/if}

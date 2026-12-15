@@ -9,7 +9,7 @@ The two ways to add shows, side by side: import a setlist.fm user's list, or tic
 	import ManualAdd from './ManualAdd.svelte';
 </script>
 
-<div class="grid gap-8 lg:grid-cols-2">
+<div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
 	<PosterCard as="section" shadow="blue" class="flex flex-col gap-4">
 		<h3 class="font-display text-xl font-extrabold uppercase">{m.me_way_import_title()}</h3>
 		<p class="text-muted">{m.me_way_import_text()}</p>

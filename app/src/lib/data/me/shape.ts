@@ -1,6 +1,7 @@
 /**
  * Data shaping for the I Was There pages: totals, per-artist grouping, the tour an attended show
- * belongs to and the luck score rows.
+ * belongs to, the luck score rows, and the groups the long lists are shown in (first times by
+ * show, repeats by count, luck rows by tour, the wishlist split by whether it is played lately).
  */
 import {
 	countedSongs,
@@ -8,10 +9,15 @@ import {
 	luckScore,
 	sortByDate,
 	type Artist,
+	type FirstTime,
 	type LuckScoreResult,
-	type Setlist
+	type RepeatSong,
+	type Setlist,
+	type Venue,
+	type WishlistSong
 } from '@front-row/core';
 import { attempt, type Attempt } from '../attempt.ts';
+import { groupInOrder } from '../groups.ts';
 
 /** Headline numbers of the overview. */
 export interface OverviewTotals {
@@ -122,4 +128,86 @@ export function luckRows(attended: readonly Setlist[], history: readonly Setlist
 			group,
 			result: attempt(() => luckScore(show, group.setlists))
 		}));
+}
+
+/** True when the items come from more than one artist (then each row names its artist). */
+export const spansArtists = (items: readonly { artist: { mbid: string } }[]): boolean =>
+	new Set(items.map((item) => item.artist.mbid)).size > 1;
+
+/** One show and the songs first heard there. */
+export interface FirstTimesShow {
+	setlistId: string;
+	date: string;
+	venue: Venue;
+	artist: Artist;
+	items: FirstTime[];
+}
+
+/** First times (statistic 14) grouped by the show they happened at, newest show first. */
+export function firstTimesByShow(songs: readonly FirstTime[]): FirstTimesShow[] {
+	return groupInOrder(songs, (song) => song.setlistId)
+		.map(({ key, items: [first, ...rest] }) => ({
+			setlistId: key,
+			date: first.date,
+			venue: first.venue,
+			artist: first.artist,
+			items: [first, ...rest]
+		}))
+		.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+}
+
+/** Songs heard the same number of times. */
+export interface RepeatsGroup {
+	count: number;
+	items: RepeatSong[];
+}
+
+/** Repeats (statistic 15) grouped by how many times they were heard, most first. */
+export function repeatsByCount(songs: readonly RepeatSong[]): RepeatsGroup[] {
+	return groupInOrder(songs, (song) => song.count)
+		.map(({ key, items }) => ({ count: key, items }))
+		.sort((a, b) => b.count - a.count);
+}
+
+/** Luck rows of the shows of one tour (or of the tourless shows of one year). */
+export interface LuckGroup {
+	tour?: string;
+	year: number;
+	/** Valid shows each row was ranked against (the group's valid shows but one). */
+	others: number;
+	items: LuckRow[];
+}
+
+/** Luck rows grouped by the tour they were ranked in, in the rows' order (newest first). */
+export function luckGroups(rows: readonly LuckRow[]): LuckGroup[] {
+	return groupInOrder(rows, (row) => row.group.tour ?? `\u0000${row.group.year}`).map(
+		({ items }) => ({
+			tour: items[0].group.tour,
+			year: items[0].group.year,
+			others: Math.max(
+				0,
+				...items.map((row) => row.group.setlists.filter(isValidSetlist).length - 1)
+			),
+			items
+		})
+	);
+}
+
+/** The wishlist split in two: songs played lately, and catalog songs that are not, by album. */
+export interface WishlistParts {
+	/** Chance above 0, most likely first. */
+	lately: WishlistSong[];
+	/** Chance 0, grouped by album in catalog order (`albumMbid` undefined: no album). */
+	notLately: { albumMbid?: string; items: WishlistSong[] }[];
+}
+
+/** Splits a wishlist (statistic 12) into songs played lately and the rest, by album. */
+export function wishlistParts(songs: readonly WishlistSong[]): WishlistParts {
+	return {
+		lately: songs.filter((song) => song.chance > 0),
+		notLately: groupInOrder(
+			songs.filter((song) => song.chance <= 0),
+			(song) => song.albumMbid
+		).map(({ key, items }) => ({ albumMbid: key, items }))
+	};
 }

@@ -75,6 +75,13 @@ test('I Was There: empty, import demo-fan, artist page and comparison', async ({
 	await expect(page.getByRole('heading', { name: /where and when/i })).toBeVisible();
 	await expect(page.getByRole('img', { name: /where you saw your shows/i })).toBeVisible();
 	await expect(page.getByRole('heading', { name: /first times/i })).toBeVisible();
+	await expect(page.getByRole('heading', { name: /^moments$/i })).toBeVisible();
+	await expect(
+		page
+			.locator('section[aria-labelledby="moments"] li')
+			.filter({ hasText: /live debut/i })
+			.first()
+	).toBeVisible({ timeout: 30_000 });
 
 	await page
 		.getByRole('link', { name: /^Maré Alta/ })
@@ -85,12 +92,38 @@ test('I Was There: empty, import demo-fan, artist page and comparison', async ({
 	await expect(page.getByText(/all 63 shows are loaded/i)).toBeVisible();
 	await expect(page.locator('section[aria-labelledby="wishlist"] li').first()).toBeVisible();
 	await expect(page.locator('section[aria-labelledby="luck"] li').first()).toBeVisible();
+	await expect(page.locator('section[aria-labelledby="nights"] li').first()).toBeVisible();
 
 	await page.goto('/me/compare');
 	await page.getByLabel(/friend's setlist\.fm username/i).fill('friend-fan');
 	await page.getByRole('button', { name: /^compare$/i }).click();
 	await expect(page.getByRole('heading', { name: /you and friend-fan/i })).toBeVisible();
 	await expect(page.getByRole('heading', { name: /shows you both went to/i })).toBeVisible();
+	expect(errors).toEqual([]);
+});
+
+test('I Was There by hand: pick an artist, jump to a year, filter and tick a show', async ({
+	page
+}) => {
+	const errors = watchErrors(page);
+	await page.goto('/me');
+	await page.getByRole('searchbox', { name: /search an artist/i }).fill('mare alta');
+	await page.getByRole('button', { name: /^search$/i }).click();
+	await page.getByRole('button', { name: /^Maré Alta Brazilian/ }).click();
+	await expect(page.getByText(/shows 1 to 20 of 63/i)).toBeVisible();
+
+	await page.getByLabel(/jump to year/i).selectOption('2019');
+	await expect(page.getByRole('heading', { level: 4 }).first()).toHaveText('2019');
+	await page.getByLabel(/filter by place/i).fill('são paulo');
+	await expect(page.getByText(/of the \d+ loaded shows match/i)).toBeVisible();
+
+	const show = page.getByRole('checkbox').first();
+	await show.check();
+	await expect(page.getByText(/on your list: 1/i)).toBeVisible();
+	// The first tick swaps the empty state for the overview; the picker keeps its place.
+	await expect(page.getByRole('heading', { name: /where and when/i })).toBeVisible();
+	await expect(page.getByLabel(/jump to year/i)).toHaveValue('2019');
+	await expect(page.getByRole('checkbox').first()).toBeChecked();
 	expect(errors).toEqual([]);
 });
 

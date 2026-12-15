@@ -1,7 +1,7 @@
 <!--
 @component
 All-time ranking: plays per song as blue bars (scaled to the most played song), with the years
-it spans; songs that are fading carry a pink tag. Long lists start collapsed.
+it spans; songs that are fading carry a pink tag. Long lists start collapsed to the top 15.
 -->
 <script lang="ts">
 	import type { RankedSong } from '@front-row/core';
@@ -17,7 +17,7 @@ it spans; songs that are fading carry a pink tag. Long lists start collapsed.
 		initial?: number;
 	};
 
-	let { songs, fading, initial = 20 }: Props = $props();
+	let { songs, fading, initial = 15 }: Props = $props();
 
 	let expanded = $state(false);
 	const shown = $derived(expanded ? songs : songs.slice(0, initial));

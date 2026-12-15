@@ -1,11 +1,13 @@
 <!--
 @component
 Debuts and returns as ticket stubs: song, date and venue linked to setlist.fm, and for returns
-the gap (shows and days) in the stub's tear-off.
+the gap (shows and days) in the stub's tear-off. Debuts of the same show share one stub, the show
+written once above its songs.
 -->
 <script lang="ts">
 	import type { DebutsAndReturnsResult, Setlist, SongEvent } from '@front-row/core';
 	import ExternalLink from '#lib/components/artist/ExternalLink.svelte';
+	import { groupInOrder } from '#lib/data/groups.ts';
 	import { formatDate, formatNumber } from '#lib/format.ts';
 	import { m } from '#lib/paraglide/messages.js';
 
@@ -17,21 +19,48 @@ the gap (shows and days) in the stub's tear-off.
 	};
 
 	let { result, recent, setlistFor }: Props = $props();
+
+	const debutShows = $derived(groupInOrder(result.debuts, (event) => event.setlistId));
 </script>
 
-{#snippet stub(event: SongEvent, kind: 'debut' | 'return')}
+{#snippet showLine(event: SongEvent)}
 	{@const show = setlistFor(event.setlistId)}
-	<li class="flex border-2 border-ink bg-white">
+	{#if show}
+		<ExternalLink href={show.url}>{formatDate(event.date)}</ExternalLink>
+		· {show.venue.name}, {show.venue.city.name}
+	{:else}
+		{formatDate(event.date)}
+	{/if}
+{/snippet}
+
+{#snippet showStub(events: SongEvent[])}
+	<li class="flex min-h-32 border-2 border-ink bg-white">
+		<div class="min-w-0 flex-1 px-3 py-2">
+			<h4 class="text-sm font-normal text-muted">{@render showLine(events[0])}</h4>
+			<ul class="mt-1 flex flex-col">
+				{#each events as event (event.key)}
+					<li class="font-bold break-words">{event.title}</li>
+				{/each}
+			</ul>
+		</div>
+		<div
+			class="flex w-20 shrink-0 flex-col items-center justify-center border-l-2 border-dashed border-ink px-1 text-center"
+		>
+			<span class="font-display text-2xl leading-none font-extrabold text-blue">
+				{formatNumber(events.length)}
+			</span>
+			<span class="font-display text-sm leading-none font-extrabold text-pink uppercase">
+				{m.tonight_debut_badge()}
+			</span>
+		</div>
+	</li>
+{/snippet}
+
+{#snippet stub(event: SongEvent, kind: 'debut' | 'return')}
+	<li class="flex min-h-32 border-2 border-ink bg-white">
 		<div class="min-w-0 flex-1 px-3 py-2">
 			<p class="font-bold break-words">{event.title}</p>
-			<p class="text-sm text-muted">
-				{#if show}
-					<ExternalLink href={show.url}>{formatDate(event.date)}</ExternalLink>
-					· {show.venue.name}, {show.venue.city.name}
-				{:else}
-					{formatDate(event.date)}
-				{/if}
-			</p>
+			<p class="text-sm text-muted">{@render showLine(event)}</p>
 			{#if kind === 'return' && event.gapDays !== undefined}
 				<p class="text-sm">{m.tonight_return_days({ days: formatNumber(event.gapDays) })}</p>
 			{/if}
@@ -60,8 +89,12 @@ the gap (shows and days) in the stub's tear-off.
 		<h3 class="font-display text-lg font-extrabold uppercase">{m.tonight_debuts()}</h3>
 		{#if result.debuts.length}
 			<ul class="flex flex-col gap-2">
-				{#each result.debuts as event (event.key + event.setlistId)}
-					{@render stub(event, 'debut')}
+				{#each debutShows as show (show.key)}
+					{#if show.items.length > 1}
+						{@render showStub(show.items)}
+					{:else}
+						{@render stub(show.items[0], 'debut')}
+					{/if}
 				{/each}
 			</ul>
 		{:else}

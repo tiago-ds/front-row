@@ -44,7 +44,7 @@ Shows a short failure note when the statistic could not be computed.
 	const headingId = $derived(`${id}-heading`);
 </script>
 
-<section {id} aria-labelledby={headingId} class={['scroll-mt-24', className].join(' ')}>
+<section {id} aria-labelledby={headingId} class={['h-full scroll-mt-24', className].join(' ')}>
 	<PosterCard {shadow} class="flex h-full flex-col gap-5">
 		<header class="flex flex-col gap-2">
 			<p class="font-display text-xs font-extrabold tracking-widest text-pink uppercase">

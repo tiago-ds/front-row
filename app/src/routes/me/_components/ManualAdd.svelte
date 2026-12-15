@@ -1,12 +1,27 @@
 <!--
 @component
-Second way in: search an artist, browse its shows page by page and tick the ones attended.
+Second way in: search an artist, jump to a year of its shows, filter them by place and tick the
+ones attended. The state lives in a module-level `ShowPicker`, so it survives the /me page
+swapping its empty state for the overview after the first tick.
 -->
+<script lang="ts" module>
+	import { ShowPicker, type FetchSetlistPage } from '#lib/data/me/showPicker.svelte.ts';
+
+	let picker: ShowPicker | undefined;
+
+	/** The one picker of the page, created on first use. */
+	function sharedPicker(fetchPage: FetchSetlistPage): ShowPicker {
+		picker ??= new ShowPicker(fetchPage);
+		return picker;
+	}
+</script>
+
 <script lang="ts">
-	import { createQuery } from '@tanstack/svelte-query';
+	import { createQuery, useQueryClient } from '@tanstack/svelte-query';
 	import type { Artist } from '@front-row/core';
 	import { getArtistSetlists, queryKeys, searchArtists } from '#lib/api.ts';
 	import { attendedList } from '#lib/data/me/attended.svelte.ts';
+	import { filterShows, groupByYear } from '#lib/data/me/showFinder.ts';
 	import { formatNumber } from '#lib/format.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { Button, EmptyState, Spinner } from '#lib/components/ui/index.ts';
@@ -15,42 +30,47 @@ Second way in: search an artist, browse its shows page by page and tick the ones
 
 	const list = attendedList();
 	const id = $props.id();
+	const client = useQueryClient();
 
-	let input = $state('');
-	let query = $state('');
-	let artist = $state<Artist | null>(null);
-	let page = $state(1);
+	const p = sharedPicker((mbid, page) =>
+		client.fetchQuery({
+			queryKey: queryKeys.artistSetlists(mbid, page),
+			queryFn: ({ signal }) => getArtistSetlists(mbid, page, { signal })
+		})
+	);
 
 	const results = createQuery(() => ({
-		queryKey: queryKeys.artistSearch(query),
-		queryFn: ({ signal }) => searchArtists(query, 1, { signal }),
-		enabled: query.length > 0 && !artist
+		queryKey: queryKeys.artistSearch(p.query),
+		queryFn: ({ signal }) => searchArtists(p.query, 1, { signal }),
+		enabled: p.query.length > 0 && !p.artist
 	}));
 
-	const shows = createQuery(() => ({
-		queryKey: queryKeys.artistSetlists(artist?.mbid ?? '', page),
-		queryFn: ({ signal }) => getArtistSetlists(artist?.mbid ?? '', page, { signal }),
-		enabled: !!artist
-	}));
-
-	const pages = $derived(
-		shows.data ? Math.max(1, Math.ceil(shows.data.total / (shows.data.itemsPerPage || 20))) : 1
+	const shown = $derived(filterShows(p.setlists, p.filter));
+	const groups = $derived(groupByYear(shown));
+	const onList = $derived(
+		p.artist ? list.setlists.filter((s) => s.artist.mbid === p.artist?.mbid).length : 0
 	);
+	/** Position of the window's first show among all of the artist's shows. */
+	const firstShown = $derived((p.from - 1) * p.itemsPerPage + p.skipped + 1);
 
 	function submit(event: SubmitEvent) {
 		event.preventDefault();
-		artist = null;
-		query = input.trim();
+		p.close();
+		p.query = p.input.trim();
 	}
 
 	function pick(next: Artist) {
-		artist = next;
-		page = 1;
+		void p.open(next);
+	}
+
+	function chooseYear(event: Event) {
+		const value = (event.currentTarget as HTMLSelectElement).value;
+		void p.jump(value ? Number(value) : null);
 	}
 </script>
 
 <div class="flex flex-col gap-4">
-	{#if !artist}
+	{#if !p.artist}
 		<form role="search" class="flex flex-col gap-2" onsubmit={submit}>
 			<label for="{id}-q" class="font-display text-sm font-extrabold tracking-widest uppercase">
 				{m.me_manual_label()}
@@ -62,14 +82,14 @@ Second way in: search an artist, browse its shows page by page and tick the ones
 					autocomplete="off"
 					spellcheck="false"
 					placeholder={m.search_placeholder()}
-					bind:value={input}
+					bind:value={p.input}
 					class="min-h-11 flex-1 border-3 border-ink bg-white px-4 placeholder:text-muted"
 				/>
-				<Button type="submit" variant="ink" disabled={!input.trim()}>{m.search_button()}</Button>
+				<Button type="submit" variant="ink" disabled={!p.input.trim()}>{m.search_button()}</Button>
 			</div>
 		</form>
 
-		{#if query}
+		{#if p.query}
 			<div aria-live="polite" class="flex flex-col gap-2">
 				{#if results.isPending}
 					<Spinner />
@@ -78,7 +98,7 @@ Second way in: search an artist, browse its shows page by page and tick the ones
 				{:else if results.data.items.length === 0}
 					<EmptyState
 						title={m.search_no_results_title()}
-						message={m.search_no_results({ query })}
+						message={m.search_no_results({ query: p.query })}
 					/>
 				{:else}
 					<p class="text-sm text-muted">{m.me_manual_pick()}</p>
@@ -103,45 +123,145 @@ Second way in: search an artist, browse its shows page by page and tick the ones
 		{/if}
 	{:else}
 		<div class="flex flex-wrap items-center justify-between gap-3">
-			<p class="font-display text-lg font-extrabold uppercase">{artist.name}</p>
-			<Button variant="outline" size="sm" onclick={() => (artist = null)}>
+			<div class="flex flex-col">
+				<p class="font-display text-lg font-extrabold uppercase">{p.artist.name}</p>
+				<p aria-live="polite" class="text-sm font-semibold text-blue">
+					{m.me_manual_on_list({ count: formatNumber(onList) })}
+				</p>
+			</div>
+			<Button variant="outline" size="sm" onclick={() => p.close()}>
 				{m.me_manual_other_artist()}
 			</Button>
 		</div>
 		<p class="text-sm text-muted">{m.me_manual_tick()}</p>
 
-		<div aria-live="polite" class="flex flex-col gap-3">
-			{#if shows.isPending}
-				<Spinner />
-			{:else if shows.isError}
-				<ApiErrorNotice error={shows.error} onretry={() => shows.refetch()} />
-			{:else if shows.data.items.length === 0}
+		{#if p.total !== 0 || p.busy}
+			<div class="grid gap-3 sm:grid-cols-2">
+				<div class="flex flex-col gap-1">
+					<label
+						for="{id}-year"
+						class="font-display text-xs font-extrabold tracking-widest uppercase"
+					>
+						{m.me_manual_year()}
+					</label>
+					<select
+						id="{id}-year"
+						value={p.year === null ? '' : String(p.year)}
+						onchange={chooseYear}
+						disabled={p.busy === 'open'}
+						class="min-h-11 border-3 border-ink bg-white px-3 font-display font-extrabold tabular-nums"
+					>
+						<option value="">{m.me_manual_year_newest()}</option>
+						{#each p.years as year (year)}
+							<option value={String(year)}>{year}</option>
+						{/each}
+					</select>
+				</div>
+				<div class="flex flex-col gap-1">
+					<label
+						for="{id}-filter"
+						class="font-display text-xs font-extrabold tracking-widest uppercase"
+					>
+						{m.me_manual_filter()}
+					</label>
+					<input
+						id="{id}-filter"
+						type="search"
+						autocomplete="off"
+						spellcheck="false"
+						placeholder={m.me_manual_filter_placeholder()}
+						bind:value={p.filter}
+						class="min-h-11 border-3 border-ink bg-white px-3 placeholder:text-muted"
+					/>
+				</div>
+			</div>
+		{/if}
+
+		<div aria-live="polite" aria-busy={p.busy !== null} class="flex flex-col gap-3">
+			{#if p.error}
+				<ApiErrorNotice error={p.error} onretry={() => p.retry()} />
+			{/if}
+			{#if p.busy === 'open' || p.busy === 'jump'}
+				<Spinner
+					label={p.busy === 'jump' && p.year !== null
+						? m.me_manual_finding({ year: String(p.year) })
+						: undefined}
+				/>
+			{:else if p.total === 0}
 				<EmptyState title={m.me_manual_no_shows()} />
-			{:else}
-				<ul class="flex flex-col gap-2">
-					{#each shows.data.items as setlist (setlist.id)}
-						<ShowCheckRow
-							{setlist}
-							checked={list.has(setlist.id)}
-							ontoggle={(s) => list.toggle(s)}
-						/>
-					{/each}
-				</ul>
+			{:else if p.windowPages.length > 0}
+				<p class="text-sm text-muted">
+					{#if p.missingYear !== null}
+						{m.me_manual_missing_year({ year: String(p.missingYear) })}
+					{/if}
+					{p.setlists.length === 0
+						? ''
+						: p.filter.trim()
+							? m.me_manual_matches({
+									count: formatNumber(shown.length),
+									loaded: formatNumber(p.setlists.length)
+								})
+							: m.me_manual_showing({
+									first: formatNumber(firstShown),
+									last: formatNumber(firstShown + p.setlists.length - 1),
+									total: formatNumber(p.total ?? 0)
+								})}
+				</p>
 			{/if}
 		</div>
 
-		{#if pages > 1}
-			<nav aria-label={m.me_manual_pages()} class="flex flex-wrap items-center gap-3">
-				<Button variant="outline" size="sm" disabled={page <= 1} onclick={() => page--}>
-					{m.me_manual_newer()}
+		{#if p.windowPages.length > 0 && p.busy !== 'open' && p.busy !== 'jump'}
+			{#if p.hasNewer}
+				<Button
+					variant="outline"
+					size="sm"
+					class="self-start"
+					disabled={p.busy !== null}
+					onclick={() => p.newer()}
+				>
+					{p.busy === 'newer' ? m.loading() : m.me_manual_newer()}
 				</Button>
-				<span class="text-sm text-muted">
-					{m.me_manual_page({ page: formatNumber(page), pages: formatNumber(pages) })}
-				</span>
-				<Button variant="outline" size="sm" disabled={page >= pages} onclick={() => page++}>
-					{m.me_manual_older()}
+			{/if}
+
+			{#if p.setlists.length > 0 && shown.length === 0}
+				<p class="border-2 border-dashed border-line px-3 py-4 text-sm text-muted">
+					{m.me_manual_no_match()}
+				</p>
+			{:else}
+				<div class="flex flex-col gap-3">
+					{#each groups as group (group.year)}
+						<section aria-labelledby="{id}-y{group.year}" class="flex flex-col">
+							<h4
+								id="{id}-y{group.year}"
+								class="flex items-center gap-3 pb-1 font-display text-sm font-extrabold tracking-widest text-pink"
+							>
+								{group.year}<span aria-hidden="true" class="h-0.5 flex-1 bg-ink"></span>
+							</h4>
+							<ul class="flex flex-col divide-y divide-line border-b-2 border-ink bg-white">
+								{#each group.setlists as setlist (setlist.id)}
+									<ShowCheckRow
+										{setlist}
+										checked={list.has(setlist.id)}
+										ontoggle={(s) => list.toggle(s)}
+									/>
+								{/each}
+							</ul>
+						</section>
+					{/each}
+				</div>
+			{/if}
+
+			{#if p.hasOlder}
+				<Button
+					variant="outline"
+					size="sm"
+					class="self-start"
+					disabled={p.busy !== null}
+					onclick={() => p.older()}
+				>
+					{p.busy === 'older' ? m.loading() : m.me_manual_older()}
 				</Button>
-			</nav>
+			{/if}
 		{/if}
 	{/if}
 </div>
