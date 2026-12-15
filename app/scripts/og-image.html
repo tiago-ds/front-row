@@ -1,0 +1,111 @@
+<!doctype html>
+<!--
+	Source of static/og.png, the link-preview image (1200×630). Regenerate after a change with:
+	npx playwright screenshot --viewport-size=1200,630 app/scripts/og-image.html app/static/og.png
+	(run from the repo root; fonts come from the installed @fontsource packages).
+-->
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<style>
+			@font-face {
+				font-family: Rubik;
+				font-weight: 800;
+				src: url('../../node_modules/@fontsource/rubik/files/rubik-latin-800-normal.woff2');
+			}
+			@font-face {
+				font-family: Inter;
+				font-weight: 100 900;
+				src: url('../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2');
+			}
+			html,
+			body {
+				margin: 0;
+				width: 1200px;
+				height: 630px;
+				overflow: hidden;
+			}
+			body {
+				background: #f4f1ea;
+				color: #121212;
+				font-family: Inter, sans-serif;
+				position: relative;
+			}
+			.dot {
+				position: absolute;
+				border-radius: 50%;
+				mix-blend-mode: multiply;
+			}
+			.mark {
+				position: absolute;
+				left: 72px;
+				top: 150px;
+				font:
+					800 150px/0.9 Rubik,
+					sans-serif;
+				letter-spacing: -0.01em;
+				white-space: nowrap;
+			}
+			.tag {
+				position: absolute;
+				left: 76px;
+				top: 330px;
+				font-size: 38px;
+				font-weight: 500;
+			}
+			.bars {
+				position: absolute;
+				left: 76px;
+				top: 410px;
+				width: 520px;
+				display: grid;
+				gap: 12px;
+			}
+			.bars div {
+				height: 18px;
+				background: #2546d0;
+			}
+			.foot {
+				position: absolute;
+				left: 76px;
+				bottom: 44px;
+				font-size: 24px;
+				font-weight: 600;
+			}
+			.rule {
+				position: absolute;
+				left: 0;
+				right: 0;
+				bottom: 0;
+				height: 14px;
+				background: #121212;
+			}
+		</style>
+	</head>
+	<body>
+		<div
+			class="dot"
+			style="right: -110px; top: -140px; width: 560px; height: 560px; background: #ff3f9a"
+		></div>
+		<div
+			class="dot"
+			style="right: 150px; top: 170px; width: 380px; height: 380px; background: #2546d0"
+		></div>
+		<div
+			class="mark"
+			style="color: #ff3f9a; mix-blend-mode: multiply; transform: translate(8px, 8px)"
+		>
+			FRONT ROW
+		</div>
+		<div class="mark" style="mix-blend-mode: multiply">FRONT ROW</div>
+		<div class="tag">Live music, read like a setlist.</div>
+		<div class="bars">
+			<div style="width: 96%"></div>
+			<div style="width: 88%"></div>
+			<div style="width: 74%"></div>
+			<div style="width: 52%"></div>
+		</div>
+		<div class="foot">frontrow.tiago-campelo.dev</div>
+		<div class="rule"></div>
+	</body>
+</html>
